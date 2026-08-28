@@ -5,7 +5,7 @@
 
 # Chapter 1: The Sick Day
 
-Here is a fact about me: I am fifteen years old, I weigh approximately one hundred and eighty pounds, and on the night the world ended I was six hours into a *Civilization VI* marathon as Gilgamesh of Sumeria because his War-Cart is overpowered in the Ancient Era and I needed something in my life to go well.
+Here is a fact about me: I am fifteen years old, I weigh approximately one hundred and ninety-five pounds, and on the night the world ended I was six hours into a *Civilization VI* marathon as Gilgamesh of Sumeria because his War-Cart is overpowered in the Ancient Era and I needed something in my life to go well.
 
 I was home sick. I was not sick.
 
@@ -23,7 +23,7 @@ At the door she did the thing she always does on Fridays. She turned back and po
 
 She left.
 
-I've replayed that moment more times than I've replayed anything in my life. I was on the couch. Laptop open. Half-eaten bag of Doritos on the cushion next to me, orange dust on the trackpad. My mom said "Happy Friday, bud" and I said "Happy Friday" and I didn't look up.
+I've replayed that moment more times than I've replayed anything in my life. I was on the couch. Laptop open. Half-eaten bag of Doritos on the cushion next to me, orange dust on the trackpad. My mom said "Happy Friday, bud." I said "Happy Friday." I didn't look up.
 
 I didn't look up.
 
@@ -31,11 +31,11 @@ That's not the important part of the story. But it's the part I can't stop think
 
 ---
 
-By 11 PM I'd pushed past the Medieval Era and was working on a domination victory. Conquer everybody. It's all positioning and logistics and knowing when to push and when to consolidate. I'm going to be explaining a lot of things in detail going forward and you should probably get used to it.
+By 11 PM I'd pushed past the Medieval Era and was working on a domination victory. Conquer everybody. It's all positioning, logistics, knowing when to push and when to consolidate. I'm going to be explaining a lot of things in detail going forward. You should probably get used to it.
 
 The trailer was quiet the way it always is on Friday nights: just me and the furnace and the thin walls. I could hear Mr. Pembrook's TV two units down, the occasional car on Highway 21, and the dogs at the far end of the park who bark at everything.
 
-Our trailer is a 1998 Fleetwood, two bedroom, one bath, with wood-grain paneling that hasn't been wood-grain since Clinton was president and a kitchen where the counter is eighteen inches from the stove. The lot is gravel. The skirting is vinyl. The walls are charitably insulated. You can hear your neighbor sneeze but at least you can't feel the wind.
+Our trailer is a 1998 Fleetwood, two bedroom, one bath, with wood-grain paneling that stopped being wood-grain before I was born and a kitchen where the counter is eighteen inches from the stove. The lot is gravel. The skirting is vinyl. The walls are charitably insulated. You can hear your neighbor sneeze but at least you can't feel the wind.
 
 I'm describing this because later the geography of this park — seventeen occupied units in a U-shape off a gravel drive, community laundry building at the entrance, dumpster enclosure at the back, Highway 21 on one side and a wooded hillside on the other — becomes the most important map I ever study. I need you to see it now, while it's still just a place where people live cheap and keep to themselves.
 
@@ -47,23 +47,23 @@ My phone buzzed. AP News notification:
 
 I opened it. The article was three facts and twelve paragraphs of nothing, something about "unexplained behavioral episodes," the CDC "coordinating with state health departments," citizens advised to shelter in place. The rest was filler. "Experts are monitoring the situation." "The White House released a statement expressing concern." Journalist code for: we know as much as you do, which is nothing, but we have to keep typing or they'll make us go outside.
 
-I turned on the TV, which I should have done first, and which I'm telling you about second because I want to be honest about the order in which I processed the end of the world: phone, then Reddit, then television, because I am a child of my generation and the TV is my mom's thing and I literally had to look for the remote for three minutes before I found it under a couch cushion.
+I turned on the TV third, after the phone and Reddit. It took me three minutes to find the remote, because it was under a couch cushion and the TV was my mom's thing.
 
 Local news was running continuous coverage, which sounds dramatic but mostly meant two anchors sitting at a desk looking increasingly uncomfortable while repeating the same five facts in different arrangements. Schools closed in the morning. The hospital was on diversion: no new patients. The National Guard had been activated, which they illustrated with stock footage of Humvees that could have been from any year. Between repetitions, they cut to reporters in other cities, Atlanta, Chicago, Los Angeles, all saying the same thing: something is happening, it's happening everywhere, nobody knows what it is.
 
 One segment from a station in Dallas showed cell phone footage of a man in a Walmart parking lot eating raw ground beef out of the package, standing upright, methodical, his face blank. The anchors cut away from it quickly. Nobody commented on it. It was just one more piece of the montage of wrongness, and at the time I didn't realize it was the most important thing they'd shown all night.
 
-The global scope was the only real news, and it was staggering if you stopped to think about it. I didn't. At fifteen, "worldwide" is a word on a map. Three blocks is where you live.
+The global scope was the only real news, if you stopped to think about it. I didn't. At fifteen, "worldwide" is a word on a map. Three blocks is where you live.
 
 I switched to Reddit. The front page was already a disaster. A megathread on r/all — "What is happening? Reports of mass behavioral changes worldwide" — had 30,000 upvotes and climbing. I scrolled. It was the same report over and over: *My neighbor is standing in his yard and won't respond. There are people outside who aren't moving. I saw someone get chased and then they just stopped and joined them.* Identical accounts from Portland and Houston and London and Lagos, ten thousand variations on the same three sentences.
 
-A few posts were different. Stranger, harder to process. Someone in rural Oregon described affected individuals "gathering around a cattle trough and drinking from it like animals." A woman in suburban Atlanta posted that the man standing in her cul-de-sac had walked to her bird feeder, pulled out the seed tray, and eaten the contents, then gone back to standing. A man in rural Kentucky wrote that an affected person had broken through his kitchen window at 3 AM — not stumbled into it, not walked through an open door, but punched through the glass and climbed in over the sink and eaten everything in the refrigerator and then left through the same window. "It wasn't random," he wrote. "It was like he was looking for something." This one was downvoted. People didn't want it. It didn't fit the standing-still narrative, the passive narrative, the "just avoid them and they leave you alone" narrative that everyone was building because that narrative was the comfortable one. I scrolled past it too. I shouldn't have.
+A few posts were different. Stranger, harder to process. Someone in rural Oregon described affected individuals "gathering around a cattle trough and drinking from it like animals." A woman in suburban Atlanta posted that the man standing in her cul-de-sac had walked to her bird feeder, pulled out the seed tray, and eaten the contents, then gone back to standing. A man in rural Kentucky wrote that an affected person had broken through his kitchen window at 3 AM — not stumbled into it, not walked through an open door, but punched through the glass and climbed in over the sink and eaten everything in the refrigerator and then left through the same window. "It wasn't random," he wrote. "It was like he was looking for something." This one was downvoted to nothing. I scrolled past it too. I shouldn't have.
 
-The conspiracy theories were growing like mold. In the first two hundred comments I counted: Chinese bioweapon, Russian bioweapon, 5G activation, Bill Gates depopulation agenda, punishment from God for gay marriage, punishment from God for not allowing gay marriage, nanobots in the water supply, leaked government experiment, mass formation psychosis, aliens, something about immigrants, something about Elon Musk, and — this one I remember because it was all caps — "THIS IS WHAT HAPPENS WHEN YOU LET THEM TAKE THE GUNS." Everyone was explaining the thing they didn't understand by blaming the people they already hated. Nobody was describing what was actually happening because nobody knew what was actually happening, so they described their fears instead and called it information.
+The conspiracy theories were growing like mold. In the first two hundred comments I counted: Chinese bioweapon, Russian bioweapon, 5G activation, Bill Gates depopulation agenda, punishment from God for gay marriage, punishment from God for not allowing gay marriage, nanobots in the water supply, leaked government experiment, mass formation psychosis, aliens, something about immigrants, something about Elon Musk, and — this one I remember because it was all caps — "THIS IS WHAT HAPPENS WHEN YOU LET THEM TAKE THE GUNS." Everyone was explaining the thing they didn't understand by blaming the people they already hated.
 
 This is what people do when the world stops making sense: they fill it in with whatever was already in their heads. A blank coloring book, everyone with their own crayons.
 
-I wasn't any different. I had my own coloring book and my own crayons, and they were all labeled with things I'd absorbed from movies and games and late-night Wikipedia spirals. Some kind of virus, I figured. A fast-acting neurological thing. Prion disease, maybe, or a weaponized pathogen. The affected people were sick. They were confused. They'd be disoriented for a while and then the CDC would figure it out and there'd be a vaccine or a treatment and the news cycle would move on. That was my framework: this is a medical emergency, it's scary but temporary, the adults with the degrees and the hazmat suits will handle it. Shelter in place meant wait it out. The system was overwhelmed but the system was still there.
+I wasn't any different. I had my own coloring book and my own crayons. They were all labeled with things I'd absorbed from movies, games, late-night Wikipedia spirals. Some kind of virus, I figured. A fast-acting neurological thing. Prion disease, maybe, or a weaponized pathogen. The affected people were sick. They were confused. They'd be disoriented for a while and then the CDC would figure it out and there'd be a vaccine or a treatment and the news cycle would move on. Shelter in place meant wait it out. The system was overwhelmed but the system was still there.
 
 I held onto that framework for about thirty-six more hours. It was wrong in every particular, but it was comfortable, and comfort is the thing you give up last.
 
@@ -71,7 +71,7 @@ I didn't find anything useful. I went back to my game.
 
 Twenty minutes later I heard gunshots.
 
-Not close. Maybe a mile, maybe more, past Highway 21 toward the interstate. But distinct: the flat crack of a handgun, rapid, five or six shots. Then nothing. Then, from a different direction, more: a heavier sound, a rifle, three deliberate pops. In Arkansas you hear guns. Hunting season, target practice, someone shooting a copperhead in their yard. It's background noise. But this wasn't the right pattern. Hunting rifles are spaced: one shot, pause, one shot. Target practice is rhythmic. This was urgent. This was someone shooting at something they were afraid of, which is a different sound entirely, and I knew the difference even though I'd never consciously thought about it before.
+A mile off, maybe more, past Highway 21 toward the interstate. But distinct: the flat crack of a handgun, rapid, five or six shots. Then nothing. Then, from a different direction, more: a heavier sound, a rifle, three deliberate pops. In Arkansas you hear guns. Hunting season, target practice, someone shooting a copperhead in their yard. It's background noise. But this wasn't the right pattern. Hunting rifles are spaced: one shot, pause, one shot. Target practice is rhythmic. This was somebody shooting at a thing they were afraid of. I had never once thought about the difference. I knew it anyway.
 
 My brain went straight to the movies. Barricade the doors. Find weapons. Head for the roof. Shoot anything that shuffles. That's the playbook for this, right? That's what you do when the sick people start walking around and the government says shelter in place. You board up and hold out and eventually the National Guard rolls in with Humvees and bullhorns. I'd seen this movie. Everybody's seen this movie.
 
@@ -81,7 +81,7 @@ I paused the game. I went to the kitchen window. Our trailer faces the gravel dr
 
 The gunshots didn't repeat. The dogs eventually stopped: not wound down, not tapered off. Stopped. All of them, within a few seconds of each other, mid-bark, as if something had arrived at their end of the park that was worse than whatever they'd been barking at.
 
-The silence after was a different kind of silence. The hair on my arms stood up, all of it, at once, and my stomach turned over slow and heavy. I stood at the kitchen window and didn't move and barely breathed. I couldn't have told you what I was afraid of. But my body knew.
+The hair on my arms stood up, all of it, at once. My stomach turned over slow and heavy. I stood at the kitchen window, didn't move, barely breathed. I couldn't have told you what I was afraid of.
 
 I went back to the couch.
 
@@ -89,6 +89,6 @@ On my desk, under the Doritos bag, was last month's issue of *Popular Science*. 
 
 I should not have forgotten about it.
 
-But that comes later. Right now it's 2 AM on a Saturday morning in October in Arkansas, and I'm falling asleep on a couch with a laptop on my chest and a mouth that tastes like Doritos, and outside, past the gravel lot and the dark tree line, the world is quietly ending, and I don't know yet.
+Right now it's 2 AM on a Saturday morning in October in Arkansas, I'm falling asleep on a couch with a laptop on my chest, my mouth tasting like Doritos, and outside, past the gravel lot and the dark tree line, the world is quietly ending, but I don't know yet.
 
 ---
