@@ -178,6 +178,8 @@ Great long novels have room in them for things that don't fit — a digression, 
 
 That's the book's most literary move and it reads as though it happened by accident. Whatever instinct produced it should be trusted more often.
 
+> **UPDATE 2026-08-26 — addressed.** See §11. Note that the Charlene interstitial does *not* close this item, despite being a voice that appears once and never returns: **she serves.** She is the moral argument the roadblock needed. This section was asking for something that refuses to work, and Charlene works hard. The radio thread is the actual answer.
+
 ---
 
 ## 4. What the book has that genuinely is literary
@@ -343,25 +345,27 @@ This manuscript is currently a very strong upper-tier genre novel with literary 
 
 Ranked by leverage, not by effort. The first four are the ones that would change what kind of book this is.
 
-**1. Cut a hundred explanatory paragraphs.** Not for length — for trust. Every place the narrative stops to tell the reader what the preceding scene meant. Pure subtraction, almost none of it plot. Target −6,000 to −8,000, and if you took the touchstones seriously the real target is closer to −25,000, because *Lord of the Flies* is 62,000 words and *Flowers for Algernon* is 60,000 and neither of them contains a single paragraph explaining itself.
+**Status as of 2026-08-26 — four done, one substantially retracted, five outstanding.** See §11 for what the radio thread settled and §12 for what actually remains.
 
-**2. Make the journal register the mind that wrote it.** *(Algernon.)* Twenty-two entries written across six weeks of escalating psychological damage, all in the same voice at the same competence. #16 proves the fix works — one sentence, three clauses, the best entry in the book. #15 should not be the longest and most articulate entry in the manuscript; it should be four lines written by someone who couldn't speak that afternoon. The Ch30 frame makes this free: the memoir is written later, the entries are quoted artifacts, and the gap between how he writes now and how he wrote then is a formal instrument you already own and aren't using. **Highest ratio of effect to effort in this document.**
+**1. ✅ DONE — Cut a hundred explanatory paragraphs.** Not for length — for trust. Every place the narrative stops to tell the reader what the preceding scene meant. Pure subtraction, almost none of it plot. Target −6,000 to −8,000, and if you took the touchstones seriously the real target is closer to −25,000, because *Lord of the Flies* is 62,000 words and *Flowers for Algernon* is 60,000 and neither of them contains a single paragraph explaining itself.
 
-**3. Turn Phil into the book's real antagonist and let him win.** Give him a return — a second broadcast, a survivor from his group, a voice on the CB. Let him hear *"nobody else gets to put you through it"* and answer it, and let the answer be good. The material is already there: Nate's group survives by chemical and dissociative suppression of the fear response, Phil's survives by chemical suppression of the fear response, and the only difference is consent, which Nate has already admitted on the page that he cannot be trusted with. **Do not resolve it.** One unresolved argument would give the novel the ambiguity it currently has none of.
+**2. ⚠️ MOSTLY RETRACTED — see §12 — Make the journal register the mind that wrote it.** *(Algernon.)* Twenty-two entries written across six weeks of escalating psychological damage, all in the same voice at the same competence. #16 proves the fix works — one sentence, three clauses, the best entry in the book. #15 should not be the longest and most articulate entry in the manuscript; it should be four lines written by someone who couldn't speak that afternoon. The Ch30 frame makes this free: the memoir is written later, the entries are quoted artifacts, and the gap between how he writes now and how he wrote then is a formal instrument you already own and aren't using. **Highest ratio of effect to effort in this document.**
 
-**4. Break the group.** *(Golding.)* Maria's arithmetic has been loaded since Chapter 8 and never fires. Reach the day when the food math and the decency math give opposite answers and somebody good says the unforgivable thing and is **right**. Right now the only moral distance between Nate's group and Craig Lyle's is that Nate's had better information, and Golding would not have allowed that.
+**3. ❌ NOT DONE — Turn Phil into the book's real antagonist and let him win.** Give him a return — a second broadcast, a survivor from his group, a voice on the CB. Let him hear *"nobody else gets to put you through it"* and answer it, and let the answer be good. The material is already there: Nate's group survives by chemical and dissociative suppression of the fear response, Phil's survives by chemical suppression of the fear response, and the only difference is consent, which Nate has already admitted on the page that he cannot be trusted with. **Do not resolve it.** One unresolved argument would give the novel the ambiguity it currently has none of.
 
-**5. Make a decent person die badly, on the page, for being decent.** Not Jim; Jim's death is right as it stands. Somebody the reader is attached to, without preparation, without last words, because they did the human thing. Piggy dies mid-sentence. The book has asserted for 130,000 words that this is how the world works and has never once let it happen to anyone we love.
+**4. ❌ NOT DONE — Break the group.** *(Golding.)* Maria's arithmetic has been loaded since Chapter 8 and never fires. Reach the day when the food math and the decency math give opposite answers and somebody good says the unforgivable thing and is **right**. Right now the only moral distance between Nate's group and Craig Lyle's is that Nate's had better information, and Golding would not have allowed that.
 
-**6. Let one of Nate's cruelties stand unforgiven.** *(Algernon.)* Every instance — the eagerness at the tree stand, the pleasure of the position resolving on the hillside — is regretted within a paragraph and converted into growth. Keyes lets Charlie be genuinely awful to Alice and never gives it back. Pick one and don't absolve it.
+**5. ❌ NOT DONE — Make a decent person die badly, on the page, for being decent.** Not Jim; Jim's death is right as it stands. Somebody the reader is attached to, without preparation, without last words, because they did the human thing. Piggy dies mid-sentence. The book has asserted for 130,000 words that this is how the world works and has never once let it happen to anyone we love.
 
-**7. Let the epilogue's contradiction be Nate's problem, not the book's.** One paragraph admitting he could never write about the thing without giving it a personality, and doesn't know whether that's a failure of language or an observation.
+**6. ✅ DONE — Let one of Nate's cruelties stand unforgiven.** *(Algernon.)* Every instance — the eagerness at the tree stand, the pleasure of the position resolving on the hillside — is regretted within a paragraph and converted into growth. Keyes lets Charlie be genuinely awful to Alice and never gives it back. Pick one and don't absolve it.
 
-**8. Find one image for eight billion.** The Little Rock warehouse is the right instinct and it arrives on page 400. Something of that order needs to land in Act One, once, and never be referred to again.
+**7. ❌ NOT DONE — Let the epilogue's contradiction be Nate's problem, not the book's.** One paragraph admitting he could never write about the thing without giving it a personality, and doesn't know whether that's a failure of language or an observation.
 
-**9. Give Nate one thing he is wrong about at the end, and don't correct it.** He is wrong early and right late; all three touchstones do the reverse. Let the final journal entry contain a confident claim the reader can see through.
+**8. ❌ NOT DONE — Find one image for eight billion.** The Little Rock warehouse is the right instinct and it arrives on page 400. Something of that order needs to land in Act One, once, and never be referred to again.
 
-**10. Put something in it that doesn't belong.** A chapter, a digression, a character who serves nothing. Jim's dreams prove the instinct exists. Trust it twice more.
+**9. ✅ DONE — Give Nate one thing he is wrong about at the end, and don't correct it.** He is wrong early and right late; all three touchstones do the reverse. Let the final journal entry contain a confident claim the reader can see through.
+
+**10. ✅ DONE — Put something in it that doesn't belong.** A chapter, a digression, a character who serves nothing. Jim's dreams prove the instinct exists. Trust it twice more.
 
 ---
 
@@ -468,9 +472,86 @@ Which means the book already contains three sustained demonstrations that this a
 
 That is a much better diagnosis, and it makes §8.1 tractable in a way it wasn't. The instruction is not *learn to write differently.* It is: **write Nate's narration the way you already write everything he isn't in.**
 
+
 ---
 
-## 11. Closing
+## 11. Addendum three — the radio, and what it settles
+
+Four insertions, ~1,900 words, across Ch20, Ch21, Ch27 and Ch33. A woman on a CB channel, eight-forty every night, reading obituaries she wrote that day for people from a town she never names.
+
+**This closes §3.7 and §8.10, and it does something neither of them asked for.**
+
+**Why it qualifies where Charlene doesn't.** She has no information. She never identifies herself, never asks whether anyone is receiving, and **never once addresses a listener.** She does not know the group exists. Nothing she says helps anybody survive anything. The book's central object is a radio that delivers survival data — Channel 9's dead loop, Moss on 21 — and she is on another channel refusing to be useful.
+
+**What it does that wasn't in the plan.** Nate is compiling a record of how people died. **She is compiling a record of how people lived.** Same impulse, opposite direction, and the novel never says so. It is the only structural rhyme in the book that is never named by the narrator, which makes it the only one the reader gets to find.
+
+**The payload is an absence.** Ch33, four seconds before he transmits: *"I do not know when she stopped."* Then the inventory that indicts his own method — he has the day Ruth ran out of atenolol, the hour the Lyle house fell, the number of primes he reached in a septic tank, and not this. **The one thing that mattered most to him is the only thing he never recorded**, and `playlist.md` — the notebook as physical artifact — is conspicuously silent about her. That absence is the most literary use the book makes of its own central device.
+
+**Where it is placed matters more than what it says.** The first encounter is on night eight, *before* the tree-stand kill, so the book's first killing happens with her already in it. The second is four nights after the roadblock, when she cannot console because she does not know what happened. The third is the night between the wolf-knife proposal and the wire, when she breaks her own rule and reads about a stranger at a bus stop instead of a name — *"I never learned one of their names and I never will and I am putting it in anyway"* — and Sienna's only response is to count the hours until dawn.
+
+**One craft note for the file.** She required three passes to stop sounding like Nate. The failure mode each time was the same: **the antithesis flip** — a concrete detail pivoted into portable wisdom (*"the grass knows the difference even if you don't"*; *"She did not say good. She said, again."*). That construction is Nate's signature and it is the default reach of anyone writing a line meant to land. Her rule is: **build the room, give the action, say the name, stop.** No verdicts. The emotion lives in the delivery failing — a six-second silence, a sentence restarted, one piece she cannot finish — not in the prose, because the prose is what she wrote down in order to get through it.
+
+
+---
+
+## 12. What actually remains
+
+Ranked by what it would cost the book to leave undone.
+
+### The one I would do next: §8.4, break the group
+
+**Maria's arithmetic has been loaded since Chapter 8 and it has still never fired.** She says *"I'm not saying don't help people. I'm saying know the cost"* and the book agrees with her every single time. The food math and the decency math have never once given opposite answers in a way that forced somebody to choose out loud, in front of everyone, and be resented for it.
+
+This is the largest unfired gun in the manuscript. Golding's whole method is that decent people under pressure do not stay a group, and this book has eight people walk sixty miles through a slaughter and arrive still liking each other. **The roadblock should have cost the group something internally and it cost them nothing but Nate.**
+
+The material is already there: Ruth's atenolol countdown, Maria's three-month food number landing in March, and now the winter dormancy question in the notebook. One scene, probably at the university, where the arithmetic says leave somebody or ration somebody and Maria is the one who has to say it.
+
+### §8.2, the journal — **substantially retracted 2026-08-26**
+
+**The original framing was wrong and I am striking it.** I invoked *Flowers for Algernon* and the analogy does not hold: Charlie's journal changes because his **cognitive capacity** changes. Nate's does not. He is fifteen, already literate, already writes in this register, across **fifty-three days.** Prose style does not transform in seven weeks, and a version in which it visibly evolved would be a false note, not a fix. ~~Twenty-one entries all in the same voice at the same competence.~~ **Same person, same intelligence, short window — the uniformity is largely correct.**
+
+**What survives is narrower and is not about voice.** It is about the **physical conditions of composition** — not how well he writes but whether he can finish a sentence, how long he lasts, whether the entry is written or abandoned.
+
+**The book already demonstrates this twice, and both are among its best pages.** Entry **#16**, the day he sees his mother, is **fourteen words.** Entry **#15** breaks off mid-clause — *"People because I don't know what else to"* — and resumes twenty-two days later. Neither reads as a different Nate. Both read as the same Nate at a moment he could not sustain.
+
+**Measured against that standard, one entry fails: #9, the septic tank.**
+
+Ch14 establishes his state on return — *"the machinery of speech had been offline for six hours and I didn't know how to restart it"* — his hands still shaking, the pages wrinkled and stinking. Two paragraphs later he produces **505 words in eight numbered lessons**, each a complete argued paragraph. It is the second-longest entry in the book and it is tidier than the ones he wrote at a folding table in a church basement.
+
+**That is not a voice problem. It is a scene contradicting the entry that follows it.** The fix is not to degrade his prose; it is to let the entry be as long as a boy in that state could actually make it, and stop where he stopped.
+
+Possible second case: **#11's private page** the night the Lyles fell, 378 words. Weaker; he was frightened, not incapacitated.
+
+**Every other entry was written in ordinary conditions and should stay exactly as it is.**
+
+### §8.3, Phil — the book's only unrefuted argument
+
+He is still never answered. Nate's private verdict is *"the distance between what I'd done and what Phil was doing was a matter of dosage and consent"* — which concedes the point and then walks away from it. A return costs one scene and would give the book an antagonist it currently does not have.
+
+### §8.5, a decent person dying badly
+
+Every death in this book is either a stranger or Jim, and Jim's is prepared, attended, meaningful, and arguably the best chapter in the manuscript. **Nobody the reader loves has died pointlessly.** The novel's thesis is that the world stopped rewarding virtue; its plot has never once charged a named character for being good.
+
+### §8.8, one image for eight billion
+
+Scale still never lands in Act One. The Little Rock warehouse arrives on page 400 and is the right instinct 380 pages late.
+
+### §8.7, the epilogue contradiction
+
+Unaddressed. The January work strengthened the epilogue considerably but did not make Nate's inability to write about the organism without giving it a personality into *his* problem.
+
+---
+
+### What is no longer worth doing
+
+**§8.1 is done and I would stop.** 137 cuts, roughly 4,000 words of exegesis removed. My original target was −6,000 and I stopped at −3,549 because past that point it stopped being *"the scene already did this"* and became taste. The remaining candidates are defensible either way.
+
+**One thing to watch.** The branch has now *added* about 5,600 words of new prose — Ch7 rebuilt, the physical, the radio — against 4,000 cut. Net the book is longer than when the trust-the-reader work started. That is fine, and every addition is dramatised rather than explained, but the original diagnosis was *"a novel of ideas that explains its ideas,"* and the cure for that is not more pages. **Anything further should be subtraction.**
+
+
+---
+
+## 13. Closing
 
 The honest summary is this. You have written a novel with a genuinely original premise, executed with more discipline than most published work in the genre, containing at least six passages that are as good as anything being written in it, and one chapter — Jim's death — that is better than that.
 

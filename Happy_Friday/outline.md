@@ -1,6 +1,30 @@
-# HAPPY FRIDAY!
+# HAPPY FRIDAY! — Original Outline
 ### *Book One of a Series*
-#### A Novel Outline
+#### **A historic planning document. Not a description of the finished book.**
+
+---
+
+> ## ⚠️ Read this first
+>
+> **This file is the plan the novel was written *from*, preserved as a record of intent. It is not, and should no longer be treated as, an accurate description of the manuscript.**
+>
+> The book is finished — **35 chapters plus 2 interstitials, ~135,000 words** — and it diverged from this plan substantially from Chapter 20 onward. Chapters were cut, added, renumbered, retitled and rebuilt. **From Ch22 the numbering below runs two behind the manuscript.**
+>
+> **Where to look instead:**
+>
+> | For | Use |
+> |---|---|
+> | What chapters actually exist | **`AS BUILT`** table below, generated from the files |
+> | Cast — voice, register, ethnicity, continuity locks | **`characters.md`** — the authority, and it wins any disagreement with this file |
+> | Why the prose reads as it does | **`critique.md`**, **`recommendations2.md`**, **`recommendations3.md`** |
+> | What changed in the current revision | **`REVISION-NOTES.md`** |
+> | Illustration prompts | **`scene_illustrations.md`** |
+>
+> **Its remaining value is as a record of intent** — what was planned versus what the book became, which is often the more interesting document. The entries from Ch20 on are annotated in place with where each one actually landed, rather than deleted. Superseded material is marked **SUPERSEDED** and left standing.
+>
+> Chapters written during drafting that were never planned here are collected in **`WRITTEN BUT NEVER OUTLINED`** near the end — including the Charlene interstitial, which is the largest single addition to the book.
+>
+> *Audited against the manuscript 2026-08-26. Everything below this banner predates that audit except the `REVISION STATUS` and `AS BUILT` sections.*
 
 ---
 
@@ -16,25 +40,40 @@ The series is structured around a central irony: the traits that made Nate a "lo
 
 ---
 
-## REVISION STATUS — as of this pass
+## REVISION STATUS — audited 2026-08-26 against the manuscript at 135,020 words
 
-**Chapter count:** 31, restored. Ch23 "Nate Walks" is back and reframed (see its entry); "Sienna Stops," written during drafting and absent from this outline, is now Ch24. The planned Ch27 "Arrival" was folded into Ch26–27 during drafting. Net count unchanged.
+**This outline is a record of intent, not a map of the manuscript.** From Ch20 onward the book diverged and the entries below describe the *planned* versions, several of which were superseded. The as-built chapter map is in **STRUCTURE**; read that for what exists and these entries for what was meant.
 
-**Where the manuscript diverges from this outline:**
+**Chapter count:** the manuscript has **35 chapters plus 2 interstitials** (37 files). This outline lists 32 chapters and 1 interstitial. From Ch22 the numbering here runs **two behind** the manuscript.
 
-| Outline | Manuscript | Status |
+### Resolved since the last pass
+
+| Item | Was | Now |
 |---|---|---|
-| Ch7 "The Pattern" incl. **Journal #2** | 682-word stub, no journal entry | **Restore.** Journal #2's full text survives only here — its loss is why the manuscript's journal numbering skips from #1 to #3. |
-| Ch20 "The Other Group" (Phil's Walmart — forced sedation) | replaced by "The Trail" | **Not drafted.** Phil is the only encounter that attacks Nate's *own* doctrine rather than repeating the Lyles'; the Highway 71 gas station currently fills the slot and duplicates the Lyles. Restoration recommended. |
-| Ch21 "The Overpass" (collapsing structure) | "The Wolf Knife" (concertina wire, Eskimo wolf-knife principle) | Drafted differently; same function. Outline title updated. |
-| Four third-person interstitials — Delia's last shift, the Lyles' final hours, Marcus's three days in the cab, Moss's early research | **none written** | The book never once leaves Nate's knowledge. "Delia's Shift" is the highest-value single addition available; without it every later payoff asks the reader to grieve a character they met for four paragraphs. |
-| Pastor Jim **Ousley**, 67 | Jim **Whittaker**; "seventy," "late sixties," and "seventy-three" | Surname settled to Whittaker. **Age unsettled — pick one.** |
-| Dr. **Anya** Moss | Dr. **Eleanor** Moss | Settled to Eleanor. Note Jim's late wife is also Eleanor ("Not the same Eleanor") — deliberate. |
-| Delia Carver, 38 | 40s in `characters.md` | Unsettled; minor. |
+| **Journal #2 / numbering gap** | *"Journal #2's full text survives only here — its loss is why the numbering skips"* | **Fixed.** Entries run **#1–#21 with no gaps.** Ch7 carries one |
+| **Ch20 "The Other Group" — Phil** | *"Not drafted"* | **Drafted**, as **Ch23 "The Man With the Clipboard."** He is no longer at a Walmart and no longer folded into Ch21 |
+| **Ch21 "The Overpass"** | Collapsing structure | Written as **"The Wolf Knife"** — concertina wire, the Eskimo wolf-knife principle. Same function, different mechanism |
+| **Four third-person interstitials** | *"none written… the book never once leaves Nate's knowledge"* | **Two written.** `01b` **Delia's Shift** and `22b` **Charlene.** That claim is now false and the book is better for it |
+| **Pastor Jim's age** | *"unsettled — pick one"* | **Settled at seventy-three**, consistent in Ch6 and Ch7. Ruth is seventy-two |
+| **Date anchor** | *"pending decision — Oct 24 2026 is a Saturday"* | **Settled.** Ch3 reads **"Friday, October 23rd,"** which is correct for 2026, and Charlene independently gives *"the twenty-third of October"* |
+| **Forward obligation** | *"Ch23 ends on 'not her — the next one.' … never paid"* | **Paid**, in **Ch32**: *"On the highway two weeks ago I sat down on a center line and told myself that the only part still available to me was the next one."* |
 
-**Date anchor (pending decision):** the manuscript opens on "Friday, October 24th," but Moss's printout reads **Comet C/2026 Voss**, and October 24 2026 is a Saturday. Recommended fix is **October 23, 2026**, which is a Friday and preserves the comet designation, the September tail passage, and the Day 3 = Monday anchor. Consequence to track: the calendar crosses into **December at Day 39**, and the manuscript currently says "November" eight times at Day 37 or later.
+### Still open
 
-**Open forward obligation:** Ch23 ends on *"not her — the next one."* That is a promise. The nearest candidate for collecting it is Jim's declining heart, set up in Act Four and never paid.
+| Item | Status |
+|---|---|
+| **Ch7 "The Pattern"** | **Still a 699-word stub** — the shortest chapter in the book by ~500 words, under a tenth of its neighbours. It now carries a journal entry, so the numbering problem is gone, but the chapter itself was never restored |
+| ~~**Delia Carver's age**~~ | **Resolved.** Aligned to **40s**, matching `characters.md` |
+
+### Not reflected here at all
+
+Three later passes are recorded in their own files and have not been folded into this outline:
+
+- **`recommendations2.md`** — Ruth's atenolol as a *countdown* rather than a supply, which became the moral justification for the roadblock.
+- **`recommendations3.md`** — the **collapse branch** (tonic immobility) answering why Caleb survived sixteen days alone; the **Dale's-daughter** thread and its beagle payoff.
+- **`critique.md`** and the `trust-the-reader` branch — ~140 cuts to Nate's explanatory narration, plus the voice pass driven by `characters.md`.
+
+**`characters.md` is now the authority on cast**, including ethnicity, register and cadence. Where it and this file disagree, that one wins.
 
 ---
 
@@ -230,7 +269,7 @@ This trait is a double-edged gift. It makes him effective. It also means he's th
 
 By the end, he is someone who acts — but only after thinking, and only when the cost of inaction exceeds the risk of action. He has become, reluctantly, a person other people rely on. He hates this. He especially hates that the thing they rely on him for is his ability to look at a situation involving human bodies and calculate the math without looking away. He's fifteen. He should be looking away. The world won't let him.
 
-### Delia Carver — 38, Nate's Mother
+### Delia Carver — 40s, Nate's Mother *(was 38; aligned to `characters.md` 2026-08-26)*
 
 A night-shift nurse at the regional hospital. Exhausted, pragmatic, mildly depressed. She is on a low-dose SSRI, which is one of the reasons she survives the first wave. The other reason is that fifteen years of night shifts in an ER have burned out her panic response — she's seen too much to be shocked by anything.
 
@@ -273,6 +312,54 @@ Marcus has one desire he mentions exactly once, to Nate, on a quiet night during
 They serve as the novel's tragic foil: every decision they make is rational by the logic of every other disaster scenario. They board up, arm up, and prepare to defend. When the Turned come, they fight. When strangers approach, they threaten. When things go wrong, they escalate. They are a case study in how the wrong mental model kills you even when you execute it flawlessly.
 
 Their fate — which Nate witnesses — is where Nate learns the book's most important lesson.
+
+---
+
+## AS BUILT — the manuscript as it actually stands
+
+Generated from the chapter files 2026-08-26. **This is the authority for what exists.** The act-by-act entries that follow are the original plan.
+
+| File | Title | Words | |
+|---|---|---|---|
+| `01` | Ch 1: The Sick Day | 2,156 |
+| `01b_interstitial_delia` | Interstitial: Delia's Shift | 1,343 |
+| `02` | Ch 2: The View from the Window | 3,766 |
+| `03` | Ch 3: The Thing Mr. Pembrook Did | 4,733 |
+| `04` | Ch 4: The Knock | 1,653 |
+| `05` | Ch 5: The Playlist | 2,453 |
+| `06` | Ch 6: Day Four, or How I Met Sienna | 2,598 |
+| `07` | Ch 7: The Pattern | 699 | **← still a 699-word stub; never restored**
+| `08` | Ch 8: The Church of Whoever's Left | 5,313 |
+| `09` | Ch 9: The Asset | 3,580 |
+| `10` | Ch 10: The Lyles | 2,170 |
+| `11` | Ch 11: What the Radio Said | 4,032 |
+| `12` | Ch 12: The Shoe on the Doorstep | 5,358 |
+| `13` | Ch 13: The Pharmacy Run | 5,177 |
+| `14` | Ch 14: The Septic Tank | 5,522 |
+| `15` | Ch 15: Sienna Runs | 4,911 |
+| `16` | Ch 16: The Night the Lyles Fell | 6,320 |
+| `17` | Ch 17: Committee Meeting | 3,374 |
+| `18` | Ch 18: The Map | 7,693 |
+| `19` | Ch 19: The First Mile | 5,968 |
+| `20` | Ch 20: The Trail | 7,540 | **← replaced the planned "The Other Group"**
+| `21` | Ch 21: The Wolf Knife | 6,373 |
+| `22` | Ch 22: What It Cost | 2,872 | **← never outlined**
+| `22b_interstitial_charlene` | Interstitial: Charlene | 3,629 | **← not in this outline**
+| `23` | Ch 23: The Man With the Clipboard | 2,403 | **← Phil; never outlined**
+| `24` | Ch 24: Mom | 1,504 |
+| `25` | Ch 25: Nate Walks | 3,017 |
+| `26` | Ch 26: Sienna Stops | 1,559 |
+| `27` | Ch 27: What Dale Learned | 1,960 |
+| `28` | Ch 28: The Herd | 5,832 |
+| `29` | Ch 29: The Frequency | 3,346 |
+| `30` | Ch 30: The Archive | 1,868 |
+| `31` | Ch 31: Inventory | 4,588 |
+| `32` | Ch 32: A Fearful Heart | 4,122 |
+| `33` | Ch 33: The Broadcast | 1,836 |
+| `34` | Ch 34: The Journal | 1,194 |
+| `35_epilogue` | Epilogue | 2,558 | **← not in this outline**
+
+**Total: 35 chapters + 2 interstitials, 135,020 words.**
 
 ---
 
@@ -636,7 +723,8 @@ The question doesn't go away. It resurfaces every time Ruth stumbles, every time
 
 *Establishes the pace and texture of the trail section: physically brutal but psychologically safer than the lowlands. The horror shifts from immediate threat to the slow grind of endurance, the knowledge that the world below is lost, and the question of whether what's ahead is any better. Ruth's physical limits become the walk's defining constraint and its moral compass — the group moves at the speed of its most vulnerable member, and that choice costs them time they may not have.*
 
-### Chapter 20: "The Other Group" *(drafted — Phil relocated into Ch21, replacing the Highway 71 gas station)*
+### Chapter 20: "The Other Group" — **SUPERSEDED**
+> **As built:** this chapter was not written. Manuscript **Ch20 is "The Trail."** Phil survived the cut and became his own chapter, **Ch23 "The Man With the Clipboard"** — not at a Walmart, and not folded into Ch21. The plan below is why he exists; the execution differs.
 The group's medication is running low. The trail is remote — that's its virtue and its limitation. After five days in the wilderness, they descend along a forest service road to a small highway town to resupply. The town is mostly dead, but a Walmart on the outskirts is occupied — lights in the windows, vehicles arranged as barricades, figures moving on the roof.
 
 They encounter this survivor group cautiously. What they find is not the Lyles redux — not armed bravado and wrong-headed courage. Phil's group has figured out the adrenaline mechanism. They know calm keeps you alive. And they've drawn a monstrous conclusion from it.
@@ -653,7 +741,8 @@ The church group doesn't stay. They trade some of their excess medication for fo
 
 **JOURNAL ENTRY #12:** *"The Lyles were wrong about everything. Phil is wrong about one thing — the most important thing — and right about all the rest, and that's worse. He knows it's adrenaline. He knows calm saves you. He just decided that the fastest way to calm is a needle, and once you accept that, the rest follows like math. I keep thinking about where the line is. We teach breathing exercises. We practice meditation. Jim gives sermons about peace. How is that different from what Phil does? I think the answer is consent. I think the answer is that our people choose to be calm and Phil's people have calm done to them. But I'm not sure that distinction will hold up when someone in our group can't stop screaming at 3 AM and the Turned are outside. I'm not sure about anything anymore."*
 
-### Chapter 21: "The Wolf Knife" *(drafted as; outlined as "The Overpass")*
+### Chapter 21: "The Wolf Knife" — **partly superseded**
+> **As built:** matches at Ch21, but the mechanism changed. The plan below is a **collapsing overpass**; the manuscript uses **concertina wire and the Eskimo wolf-knife principle**, and the death toll is ~300 rather than ~30. Journal numbering below is also stale.
 **The chapter where Nate crosses a line.**
 
 Day 30. The OHT descends from the Boston Mountains to cross a state highway — one of the places where the trail drops from wilderness into the real world before climbing back up the other side. These road crossings are the group's most vulnerable moments: they have to leave the forest, cross open lowland, and get back up into cover.
@@ -694,7 +783,8 @@ That night he writes:
 
 **JOURNAL ENTRY #13:** *"We killed approximately thirty people today. I say 'approximately' because I couldn't get an accurate count and I say 'people' because I don't know what else to call them and I say 'we' because it was my idea. Jim wouldn't look at me during dinner. Sienna looked at me too much. Marcus gave me a glass of water and said 'drink this' the way you talk to someone in shock, and I think maybe I am. Here is what I know: we are all alive, including Caleb, including Ruth, and we are one day closer to the university. Here is what I don't know: whether that math justifies what we did. Here is what I'm afraid of: that I'll get used to it. Here is what I'm more afraid of: that I need to."*
 
-### Chapter 22: "Mom"
+### Chapter 22: "Mom" — **now Ch24**
+> **As built:** manuscript **Ch22 is "What It Cost"** — the aftermath of the roadblock, never outlined — followed by the **`22b` Charlene interstitial**. "Mom" is **Ch24.**
 The chapter everyone has been dreading.
 
 Day 32. The group is passing through the outskirts of the next town when Nate sees a cluster of Turned near the regional hospital — his mom's hospital. Among them, in scrubs, is a woman with his mother's build, his mother's hair.
@@ -709,7 +799,7 @@ He doesn't write in the journal that night. The next entry, two days later, is a
 
 **JOURNAL ENTRY #14:** *"She would have been scared. At the end. She would have been so scared."*
 
-### Chapter 23: "Nate Walks"
+### Chapter 23: "Nate Walks" — **now Ch25**
 **First person, Nate. Restored and reframed — see revision note at the end of this entry.**
 
 Night of Day 39, a pulloff on Highway 71. Nate gets up during Dale's watch, takes the binoculars, takes the hatchet off the top of his pack, and walks south. Dale is facing north, because north is where the group is going and north is where a threat comes from. Nobody watches the ground behind you — the one flaw in a protocol Nate wrote himself, exploited by its author.
@@ -742,7 +832,7 @@ He puts the hatchet back on his pack. It is still there. Then two days he cannot
 
 ---
 
-### Chapter 24: "Sienna Stops"
+### Chapter 24: "Sienna Stops" — **now Ch26**
 **Third person, following Nate.**
 
 Two nights later. Nate wakes because the silence changed — six sleepers breathing instead of seven. Marcus, on watch, tilts his head south: ten minutes, walking the shoulder, took nothing.
@@ -759,7 +849,7 @@ She leans on his shoulder. Marcus finds them an hour later and his face does som
 
 ---
 
-### Chapter 25: "What Dale Learned"
+### Chapter 25: "What Dale Learned" — **now Ch27**
 Dale Soto — the recovering addict — has a breakthrough. He realizes that his years of addiction recovery have given him an unusual skill set: he knows how to manage cravings, which are biochemically similar to panic responses. He knows about triggers, about sitting with discomfort, about not reacting to the first impulse.
 
 He begins teaching the group recovery techniques reframed as survival skills: the HALT method (don't make decisions when Hungry, Angry, Lonely, or Tired), urge surfing, radical acceptance.
@@ -768,7 +858,7 @@ The irony — and Dale laughs about it, bitterly — is that his addiction was t
 
 *This chapter embodies the novel's philosophy: the lessons that save you are learned from failure, often someone else's failure, and they rarely look like strengths until the context changes.*
 
-### Chapter 26: "The Herd"
+### Chapter 26: "The Herd" — **now Ch28**
 The group's most dangerous encounter. The trail descends from a ridgeline into a broad river valley — one of the places where the OHT drops a thousand feet to cross the water before climbing back up the other side. Marcus warned them about valleys and water. They approach carefully, Nate glassing the valley floor from a bluff overlook.
 
 The valley is full of Turned. Hundreds, maybe thousands. A city's worth of people, standing in the bottomland along the river like cattle at a watering hole, swaying slightly, oriented toward nothing. The water drew them here — the same instinct that made people settle river valleys for ten thousand years brought the Turned to this one. The flat terrain and open floodplain allowed the herding behavior to operate at a scale the forest ridgelines never could.
@@ -797,7 +887,7 @@ They make it through. Ruth has to be carried the last hundred yards — not beca
 
 **JOURNAL ENTRY (unnumbered — Nate writes it with shaking hands that night):** *"Everything I thought I knew about the threshold was wrong. Or maybe not wrong — maybe just small. Thirty of them in a parking lot go berserk. A thousand of them in a valley go quiet. I've been thinking about this like a volume knob that only goes up, but it's not that. It's more like — you turn it past ten and it distorts, but you turn it past a hundred and it becomes something else entirely. A frequency so high it's not sound anymore. They weren't frenzied. They were* aware. *I don't know what that means yet and I don't want to find out and I think I'm going to have to."*
 
-### Chapter 27: "The Frequency"
+### Chapter 27: "The Frequency" — **now Ch29**
 Approaching the university, the group encounters something new: a sound. Low, rhythmic, almost subliminal — coming from the direction of the campus. The Turned seem agitated by it. They avoid it. For the first time, something is repelling them rather than attracting them.
 
 The sound, they will learn, is the radio woman's work — a frequency she reverse-engineered from the organism's own communication patterns. It disrupts the collective coordination of the Turned, breaking them back down to confused individuals. She found it by studying the organism's structure — which, she noted, responds to acoustic and electromagnetic stimuli in ways no terrestrial biology does.
@@ -818,14 +908,14 @@ The deeper implication, planted lightly for the series: if the organism communic
 ### *"I survived. I wish that felt like enough."*
 #### Chapters 28–32 | Days 44–53
 
-### Chapter 28: "The Archive"
+### Chapter 28: "The Archive" — **now Ch30**
 Nate gives Dr. Moss his journal. She reads it — all fifteen entries, plus the private one he hesitates over and then hands her anyway — and tells him it's one of the most valuable documents she's received. Not because his analysis is correct (it's often not), but because it's a *record of learning*: each entry shows what he thought, why he was wrong, and what he figured out next.
 
 She asks him to keep writing. Not for himself — for other survivors. She wants to compile a guide, a manual for how to stay human in a world that punishes humanity's best instincts. Nate's journal, with its corrections and revisions and incremental understanding, is the model for how that guide should work.
 
 "The people who survive this," she says, "won't be the ones who get it right the first time. They'll be the ones who write down what they got wrong."
 
-### Chapter 29: "Inventory"
+### Chapter 29: "Inventory" — **now Ch31**
 A quiet chapter. The group settles into the campus. Nate takes stock — of their supplies, of their losses, of themselves.
 
 From the campus perimeter, Nate can see the Turned in the distance, kept at bay by the frequency emitter. He notices something he first observed during the walk: the oldest Turned are deteriorating. The ones from the first days — five, six weeks out now — move slower, look worse. Untreated injuries, exposure, dehydration. They're mortal. They're dying. Not fast enough to matter in the short term, but the math is there if you're patient enough to calculate it. The organism keeps them going longer than an untreated human body should last, but it can't keep them going forever. This is, in its grim way, hopeful — and it informs the exploitation calculus. Time is on the survivors' side, if they can survive long enough for time to work.
@@ -834,7 +924,7 @@ Jim's health is declining. The walk took more out of him than he admits. Ruth is
 
 And Nate is... different. He's lost weight (not much, but some — walking fifty miles will do that). He's talking to people, which he didn't used to do. He's making decisions, which he actively dislikes. He is not a hero. He is a fifteen-year-old who has been given a responsibility he did not want and a grief he cannot process, and who is dealing with it the only way he knows how: by writing it down and trying to figure out what it means.
 
-### Chapter 30: "A Fearful Heart"
+### Chapter 30: "A Fearful Heart" — **now Ch32.** Jim dies here
 **Written. Act Four's cost, and the payoff for Ch23's "not her — the next one."**
 
 Day 48. Nate tells Jim in a corridor that his heart is failing, having counted his steps between the dormitory and the lab for six days and said nothing. Asked why he waited: *"Because saying it makes it mine."* Jim's reply — that it's the truest thing anyone has said to him on that campus — and his request: that Nate be the one to say the hard thing out loud when it comes, because nobody else in the building will.
@@ -851,7 +941,7 @@ Day 51: buried inside the perimeter. Ruth reads Isaiah 35 and stops for four sec
 
 ---
 
-### Chapter 31: "The Broadcast"
+### Chapter 31: "The Broadcast" — **now Ch33**
 Day 52. Nate reads his revised rules into a microphone on the third floor of the science building, on a transmitter Moss's engineering student boosted to fifty miles.
 
 **Revised since Jim's death.** He opens with the funeral rather than with himself — *"We buried a man yesterday. His name was Jim Whittaker… He did not turn. His heart gave out and he stayed himself the whole way down, and I am going to come back to why, because it is the most useful thing I have ever had to tell anybody."* The metoprolol and the thirty years of practice are given equal weight and left unadjudicated: if you are sitting somewhere with a rosary in one hand and a pill bottle in the other, keep both.
@@ -864,7 +954,7 @@ A voice answers out of the static. Twelve people, thirty miles south, with a pha
 
 ---
 
-### Chapter 32: "The Journal"
+### Chapter 32: "The Journal" — **now Ch34**
 Day 53. Final chapter. Short. Nate on the roof of the science building at dusk, the emitter humming, the campus below.
 
 Sienna running laps. Marcus under the truck. Ruth in the library. Dale carving. Maria back at the whiteboard, having stopped for two days and started again on the third, which nobody mentions. **Caleb counting breaths on the education building steps, alone, at the time they used to do it together** — and a raw place in the grass between two buildings that will be grass again by spring.
@@ -874,6 +964,32 @@ The final journal entry states the thesis plainly: he survived because he was sl
 It also names what Jim left him, and it isn't the notebook: *saying the thing nobody in the room wants to hear, out loud, on time, to their faces — and not getting to like it.* He has been doing the first half since Day 2. The rest of it Jim had to die to teach him.
 
 Ends on the last line of the book, unchanged: he goes downstairs to help Marcus with the truck. He doesn't know anything about trucks. He'll learn.
+
+---
+
+
+---
+
+## WRITTEN BUT NEVER OUTLINED
+
+Five pieces of the manuscript have no entry above. They were written during drafting and revision and are recorded here so the outline covers the whole book.
+
+### Chapter 20: "The Trail"
+Replaced the planned "The Other Group." Five days of walking as its own subject — food that is never enough, feet, Dale's finished fox and his ruined one, Jim checking everyone's feet each evening, the tree-stand kill Nate does not forgive himself for. No encounter, no antagonist. The chapter that earns the roadblock by making the walk cost something first.
+
+### Chapter 22: "What It Cost"
+The aftermath of the roadblock, and structurally the hinge of the book. Sienna finds Nate in the woods and sits with him without speaking. The next morning the group walks north through the wire — blood through the soles of their shoes, viscera on the concertina — and Nate makes himself look at **a Turned woman caught in the wire, still alive.** Journal #15 breaks off mid-thought and resumes twenty-two days later.
+
+### Interstitial: "Charlene" (`22b`)
+**The book's largest single addition and the answer to its central objection.** ~3,600 words in first person from inside the woman Nate saw in the wire — Charlene Doss, 41, cut hair in Alma for nineteen years, daughter Josie in the car forty feet back. Retained consciousness, no control, full pain, five weeks of it. She sees the trap, understands it in two seconds, walks into it anyway, and reads Nate as the monster: *"He didn't face a damn thing. **He came back to see if it worked.**"*
+
+**It refutes Ch22 directly.** Nate: *"she didn't react to the cutting because the organism didn't process pain the way a person would."* Charlene: *"Wire moves when you breathe. That's the thing nobody would ever know."* Both lines must stay flat and unhedged.
+
+### Chapter 23: "The Man With the Clipboard"
+Phil, drafted at last, in his own chapter rather than as a stop on the trail. His group keeps everyone sedated below the threshold and has lost nobody in four weeks after losing eleven in nine days. He is courteous, complete, and never refuted — the shortest average speech in the book. **critique.md §8.3 proposes bringing him back to win the argument; that remains unwritten.**
+
+### Epilogue
+**Delia Carver's POV**, January, roughly Day 81. Barefoot in an inch of snow, soles split, the rooted around her with their clothes folded on the hoods and the snow not melting on any of them — except on her, because she is the only thing warm enough to melt anything. Charlene's fragment surfaces in the noise. The organism has Nate's face, and it got it from the four seconds Charlene spent looking at him. She ends the book **running.**
 
 ---
 
