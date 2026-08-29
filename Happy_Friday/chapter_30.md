@@ -9,7 +9,7 @@ On Day 44, I gave Dr. Moss my journal.
 
 I hadn't planned to. The notebook was mine. Private, wrinkled, stained with septic residue that no amount of airing could fully remove. It contained my mistakes in chronological order, and the thought of a scientist reading my fifteen-year-old's approximations of biochemistry felt like handing a crayon drawing to a museum curator.
 
-But Moss asked. She'd heard Marcus describe the journal on the CB. She wanted primary source data. Eyewitness observations from the first six weeks, documented in real time, uncorrected by hindsight. "Everyone who comes in tells me what they remember," she said. "Memory is reconstruction. Memory edits. What I need is what someone wrote down while it was happening, including the parts they got wrong."
+But Moss asked. She'd heard Marcus describe the journal on the radio. She wanted primary source data. Eyewitness observations from the first six weeks, documented in real time, uncorrected by hindsight. "Everyone who comes in tells me what they remember," she said. "Memory is reconstruction. Memory edits. What I need is what someone wrote down while it was happening, including the parts they got wrong."
 
 I handed it over. She sat in her office: a small room off the main lab, cluttered with printouts and specimen jars and a poster of the periodic table that someone had annotated with hand-drawn sad faces over the elements whose lab stocks were exhausted. The comet printout was on the wall behind her. I did not ask about it. *Incubation window* is a phrase with a start and an end, and I had worked out on the stairs that a woman who writes it down with a question mark already has a guess, and I did not want her guess in my head while I was still learning how to sleep. She read.
 
@@ -95,7 +95,7 @@ That evening, in the seminar room, I opened the journal to the entry about the f
 
 *Maybe that's enough. Maybe a survival guide for the end of the world is just a record of someone being wrong, over and over, and not dying of it.*
 
-*Tomorrow I'm going to try something. Moss has a broadcast transmitter: more powerful than the CB, campus radio equipment, range of fifty miles or more. She's been using it for scientific bulletins. She's going to let me use it for something else.*
+*Tomorrow I'm going to try something. Moss has a broadcast transmitter: more powerful than anything Marcus carried, campus radio equipment, range of fifty miles or more. She's been using it for scientific bulletins. She's going to let me use it for something else.*
 
 *I'm going to talk. Into a microphone. To whoever is out there. I'm going to tell them what I know and what I've learned, and I'm going to start with the thing nobody wants to hear: the thing that's killing you isn't the monsters. It's the fear. And the fear is manageable. Not easy. But manageable.*
 

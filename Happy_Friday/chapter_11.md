@@ -2,7 +2,7 @@
 
 On Day 12, Dr. Moss gave us a longer broadcast.
 
-Marcus had been working the CB every evening, scanning Channel 21, catching fragments. Most were static. Some were repetitions of things we'd already heard: the endocrine mechanism, the beta-blocker protocol. But on this evening, the atmospheric conditions aligned or her transmitter was running better or whatever variables govern radio propagation decided to cooperate, and we got twelve unbroken minutes.
+Marcus had been working the ham set every evening, hunting her up and down two bands, catching fragments. Most were static. Some were repetitions of things we'd already heard: the endocrine mechanism, the beta-blocker protocol. But on this evening, the atmospheric conditions aligned or her transmitter was running better or whatever variables govern radio propagation decided to cooperate, and we got twelve unbroken minutes.
 
 Everyone gathered in the basement. Jim in his chair. Ruth on a folding chair with her novel closed on her lap. Dale carving. He'd finished the beagle and was starting something new, a bird of some kind, though it was too early to tell what species. Maria standing by the pantry closet with her arms crossed. Sienna sitting on the floor with her back against the wall, legs extended, the posture of an athlete at rest, which still looked more alert than most people standing up. And me, at the table, with the notebook open and a pen in my hand, writing as fast as I could.
 
@@ -30,7 +30,7 @@ A pause.
 
 "If you are hearing this and you are weighing whether to move: the risk of staying increases every day. The risk of moving can be managed. I recommend low-density routes. Avoid highways, interchanges, and urban corridors. The Ozark National Forest is largely depopulated. The ridgeline trails offer —"
 
-Static swallowed her. The signal broke. Marcus adjusted the antenna, scanned, found nothing. Channel 21 was empty.
+Static swallowed her. The signal broke. Marcus walked the dial up and back, found nothing. The band was empty.
 
 ---
 

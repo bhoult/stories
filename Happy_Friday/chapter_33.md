@@ -6,7 +6,7 @@ The microphone was a desktop model, silver, old. The kind they used for campus r
 
 I had meant to do this a week earlier. Then Thursday happened, and Saturday, and Sunday morning between the science building and the education building with Howard and Marcus taking turns on a shovel neither would give up. Moss asked me twice whether I wanted to wait longer. I said no both times, and the second time I told her why: there were people out there who had somebody in the room with them who was going grey and quiet, and every day I sat on this was a day one of them didn't know what I knew.
 
-Moss was in the doorway. "The transmitter is live. You'll be on the frequency I've been using for the scientific bulletins. Anyone with a CB or shortwave will hear you."
+Moss was in the doorway. "The transmitter is live. You'll be on the frequency I've been using for the scientific bulletins. Anyone with a shortwave receiver will hear you."
 
 "How many people is that?"
 
@@ -84,7 +84,7 @@ I sat there for a while. My hands were shaking: not fear this time. The kind tha
 
 Through the window, the campus was quiet in the early evening light. The track, empty. Sienna had finished her laps. Caleb's drawings taped to a bulletin board on the quad. Marcus's wrench audible even from the third floor.
 
-The CB on the desk crackled. Static. Then a voice. Distant, broken, a man's voice from somewhere south, maybe thirty miles out, maybe more:
+The set on the desk crackled. Static. Then a voice. Distant, broken, a man's voice from somewhere south, maybe thirty miles out, maybe more:
 
 "— heard you. We heard you. There are twelve of us. We have a pharmacy. We didn't know about the beta-blockers. We're —"
 

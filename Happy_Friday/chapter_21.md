@@ -26,9 +26,9 @@ Caleb asked what they were and Marcus said "deer" without hesitating and the lie
 
 We passed the food truck by climbing the embankment on the right side, hauling the carts up through the gravel and weeds, and coming back down on the other side. The Turned in the area — four of them, drifting among the wreckage — didn't follow. They stayed near the truck, near the bones, near the residual smell of what had once been food. The organism's caloric drive, operating at the most basic level. Stay near the food source. Wait.
 
-That evening, at camp, Marcus got a response on the CB.
+That evening, at camp, Marcus got a response.
 
-He'd been trying every night since the trail, sitting apart from the fire, the handheld CB from the church pressed to his ear, cycling through channels, listening to static. On the trail the mountains had blocked the signal. On the highway the terrain opened up, and seven miles north of Lake Fort Smith, with a clear line of sight down the valley toward Fayetteville, the static broke.
+He'd been trying every night since the trail, sitting apart from the fire with the headphone against one ear, walking the dial across both bands, listening to static. Nine nights of it. Then, seven miles north of Lake Fort Smith, with the wire strung between two pines and the sun long down, the static broke.
 
 "— repeat, this is University of Arkansas research station, Dr. Moss speaking. If you are receiving this broadcast —"
 
@@ -46,7 +46,7 @@ The pause was three seconds. It felt longer.
 
 Another pause. Then: "We have an emitter running. Eighty-meter radius. When you reach the campus, approach from the north. Razorback Road. The emitter covers the life sciences building and the surrounding quad. Stay calm, keep your heart rates down, and come straight to us. I'll have the door open."
 
-Marcus looked at me across the fire. The CB crackled with static and the faint hum of the frequency. Audible even through the tiny speaker, a sound I'd never heard but that Jim had dreamed about on Day 7. A tuning fork pressed against the bones of the earth.
+Marcus looked at me across the fire. The radio crackled with static and the faint hum of the frequency. Audible even through the tiny speaker, a sound I'd never heard but that Jim had dreamed about on Day 7. A tuning fork pressed against the bones of the earth.
 
 "Copy," Marcus said. "We'll be there."
 
@@ -54,7 +54,7 @@ He told her about the journal. Brief, factual: the way Marcus told everything. A
 
 "Bring the journal," she said. "Bring everything."
 
-The CB went to static. Marcus clipped it to his belt and came back to the fire and didn't say anything for a while. Then he said, "She sounds tired."
+The set went to static. Marcus killed the power and came back to the fire and didn't say anything for a while. Then he said, "She sounds tired."
 
 "She's been broadcasting for six weeks," I said.
 
