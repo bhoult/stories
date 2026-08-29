@@ -166,7 +166,7 @@ I went.
 
 The Lyles' house was exactly what I'd seen from the steeple, but worse up close. Plywood over every window, screwed in, professional. The generator behind the house hummed: a Honda EU2200i, the quiet model, but quiet is relative and in the silence of a dead world even a quiet generator was a beacon. The American flag hung limp in the still morning air. The yard had been raked. The porch had been swept. Someone, Tammy, probably, had placed a potted plant by the front door, a chrysanthemum in a clay pot, orange and blooming. The normalcy of it hurt.
 
-Turned were visible. I counted nine in the yard and the road directly out front, standing in the street, in the neighbor's yard, on the sidewalk across the road. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 78 BPM. Elevated but manageable.
+Turned were visible. I counted nine in the yard and the road directly out front, standing in the street, in the neighbor's yard, on the sidewalk across the road. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 90 BPM. Elevated but manageable.
 
 I knocked on the door. The plywood vibrated.
 
@@ -224,7 +224,7 @@ The man in the trucker cap spoke from the wall. "The interchange," he said. "I c
 
 "My friend was there. She saw it."
 
-"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe four days." He paused. "On the fourth day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got," He stopped. "The ones who ran survived. The ones who fought didn't."
+"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe two days." He paused. "On the second day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got," He stopped. "The ones who ran survived. The ones who fought didn't."
 
 The couple at the table hadn't moved. The woman's knuckles were white on her mug. She'd heard this before. She was hearing it again and it was not getting easier.
 

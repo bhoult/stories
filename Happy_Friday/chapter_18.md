@@ -341,4 +341,4 @@ Tomorrow we walked.
 
 *There is something else. Not grief. Something with edges. I expected sadness and I got that, but underneath the sadness is something harder, something that does not sit still the way grief sits still. I am not going to write about that either. Not yet. It is useful in a way that frightens me.*
 
-*I am terrified. My resting heart rate is 68. The gap between those two facts is the only thing keeping me alive.*
+*I am terrified. My resting heart rate is 78. The gap between those two facts is the only thing keeping me alive.*
