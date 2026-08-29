@@ -4,7 +4,7 @@ I woke on the hallway floor with a dead arm and a fever. The bite on my hand was
 
 I was at the kitchen window eating peanut butter from the jar when the back door opened.
 
-No knock. No warning. The handle turned and a girl was standing in the doorway with her hands raised, palms out. She was tall, lean, dark-skinned, hair pulled back in a knot, wearing track pants and a CLARKSVILLE PANTHERS hoodie. Her eyes were wide and her breath was fast but controlled. Scared, not panicking.
+No knock. No warning. The handle turned and a girl was standing in the doorway with her hands raised, palms out. She was tall, lean, dark-skinned, hair pulled back in a knot, wearing track pants and a CLARKSVILLE PANTHERS hoodie. Her eyes were wide. Her breath was fast but controlled. Scared, not panicking.
 
 "Don't scream," she whispered.
 
@@ -14,7 +14,7 @@ I was holding a spatula. I had grabbed it instinctively when the door opened, be
 
 "Yeah."
 
-My voice cracked. I'm being honest about everything in this journal, so: my voice cracked when a girl spoke to me on Day 4 of the apocalypse, because puberty doesn't pause for the end of the world.
+My voice cracked. My voice cracked when a girl spoke to me on Day 4 of the apocalypse, because puberty doesn't pause for the end of the world.
 
 She came in and closed the door. Quietly, pressing it shut so the latch didn't click. We looked at each other and neither of us knew what to say because there is no social protocol for meeting your neighbor during the extinction of the human species.
 
@@ -30,9 +30,9 @@ She came in and closed the door. Quietly, pressing it shut so the latch didn't c
 
 Sienna Okafor was seventeen. She ran the 400 and 800 for Clarksville High. State finals good, scholarship-talk good. Her parents had driven to Oklahoma City to get her brother Jaylen on Friday night. They hadn't come back.
 
-She'd done what I'd done: watched. But she'd watched with different eyes. She could read the Turned's gait, which ones had been athletes, which ones were new arrivals based on coordination changes. She saw transitions where I saw positions. We were the same instrument tuned to different frequencies.
+She'd done what I'd done: watched. But she'd watched with different eyes. She could read the Turned's gait, which ones had been athletes, which ones were new arrivals based on coordination changes. She saw transitions where I saw positions.
 
-She was also the most distractingly present person I had ever been in a room with. My brain, which had been functioning as a passable survival computer for four days, immediately downgraded to a calculator with a dead battery. She moved through my kitchen with the economy of someone who'd spent her life in motion and I kept losing my train of thought mid-sentence because she'd turn her head or shift her weight and some useless ancient part of my brain would say *hey notice this* and I'd forget what I was saying and have to start over and she'd look at me like she knew exactly what was happening and was choosing not to comment on it, which was worse.
+She was also the most distractingly present person I had ever been in a room with. My brain, which had been functioning as a passable survival computer for four days, immediately downgraded to a calculator with a dead battery. She moved through my kitchen with the economy of someone who'd spent her life in motion. I kept losing my train of thought mid-sentence, because she'd turn her head or shift her weight and some useless ancient part of my brain would say *hey notice this* and I'd forget what I was saying and have to start over and she'd look at me like she knew exactly what was happening and was choosing not to comment on it.
 
 I am fifteen. I have never been on a date or kissed anyone or had a conversation with a girl that lasted more than two minutes without me finding a reason to leave. There are monsters outside and my mother is missing and something I don't understand is turning people into blank-faced herding machines. None of it matters to the part of my brain that has noticed that Sienna Okafor has very nice collarbones. I would like that part of my brain to shut up. It will not shut up. I am going to ignore it and focus on survival and hope that nobody ever reads this paragraph.
 
@@ -44,9 +44,9 @@ She had supplies from a Dollar General run. First aid, batteries, canned food. A
 
 "That's what I've been —"
 
-"I know. I saw your notebook through the window. You're measuring the wrong things. You're tracking their positions. You should be tracking ours."
+"I know. I saw your notebook through the window. You're measuring the wrong things. Every page is their positions. Not one number on us."
 
-She was right. And she'd arrived at it faster than me from less information, which produced a feeling I recognized from game theory: discovering that your model of the board is incomplete. In the prisoner's dilemma, the first move is to cooperate. Sienna was my first cooperator. The smart play was obvious. It was also terrifying because cooperation meant proximity, and proximity meant she would see me clearly, and that was a threat that had nothing to do with the Turned.
+She was right, and she'd got there faster than me from less. Sienna was my first cooperator. The smart play was obvious. It was also terrifying, because cooperation meant proximity, and proximity meant she was going to see me clearly, and that was a threat that had nothing to do with the Turned.
 
 "Your hand," she said.
 
@@ -62,35 +62,41 @@ She wasn't wrong about this either and I hated it.
 
 ---
 
-We argued. About everything. She paced while we argued: three steps to the counter, three steps back, her hands adjusting things that didn't need adjusting, unable to have a disagreement while stationary. She wanted to leave. Find help, the National Guard, anyone with a plan. I wanted to stay and understand.
+We argued. About everything. She paced while she did it: three steps to the counter, three steps back, her hands adjusting things that didn't need adjusting, unable to have a disagreement while stationary. She wanted to leave. Find help, the National Guard, anyone with a plan. I wanted to stay and understand.
 
 "We can't just sit here," she said. "The food runs out, the power's failing, and there's eleven of them out there and the number is going up."
 
 "We leave and we die faster. You saw what happened to —"
 
-"I saw. I also saw Jim walking around like it's Sunday morning. Whatever keeps him safe, we need to figure it out, and we're not going to figure it out in your kitchen."
+"I saw. I also saw Jim walking around like it's Sunday morning. Whatever keeps him safe, we need to figure it out. Not in your kitchen."
 
 "I am figuring it out. The textbook —"
 
 "You've been *hiding.* There's a difference."
 
-That landed. I'd been on the wrong side of the line between observing and hiding for four days and calling it strategy.
+That landed. Four days of it, and I had been calling it strategy.
 
-But the landing didn't stick. I had a reflex for this: a well-practiced move that deflected the blow before it could bruise. I did it without thinking: *I'm a hundred and eighty pounds. I can't run. I'm fifteen. What am I supposed to do — waddle out there and reason with them?* The self-deprecation was instant and complete and it felt like honesty, because it *was* honest — I really was fat, I really couldn't run, I really was fifteen — and the fact that it was honest made it invisible as a defense. You can't argue with someone's accurate self-assessment. You can only watch them use it as a reason to stay still.
+It didn't stick. I had a move for this. I made it without thinking: *I'm a hundred and ninety-five pounds. I can't run. I'm fifteen. What am I supposed to do — waddle out there and reason with them?*
+
+Every word of that was true. You can only watch somebody use an accurate self-assessment as a reason to stay still.
 
 She saw it on my face and didn't apologize. I respected that even as I wanted to crawl under the sink.
 
-"I want to go back to the highway interchange," she said. "The military blockade. There were vehicles, equipment —"
+"I want to go back to the interchange," she said. "Where 21 meets the interstate. There was a checkpoint — barricades, Humvees, forty-some of them in uniform. I got close enough on Sunday to watch it from the treeline."
 
-"There were forty dead soldiers."
+The gunfire the first night. A mile off, past Highway 21, toward the interstate. I had written it down as *small arms, sustained, direction of I-40* and left it there, because there was nothing I could do with a sound.
 
-"There were forty *Turned* soldiers. And the vehicles they came in. Radios. Weapons. Medical supplies. We need those things."
+"So they're dead," I said.
+
+"They're *Turned.* Standing in the road in body armor." She let that sit. "One of them threw his rifle in the ditch and sat down on the guardrail with his hands on his head, and they walked past him like he was a mailbox. He was still sitting there when I left."
+
+I didn't say anything. I was already writing it down in my head.
+
+"And the vehicles they came in," she said. "Radios. Weapons. Medical supplies. We need those things."
 
 "The interchange is a concentration point. You said it yourself — the highways funnel —"
 
 "I said the perimeter collapsed. I didn't say the equipment disappeared."
-
-This was Sienna's blind spot, and I would see it again: she defaulted to action the way I defaulted to analysis. Her instinct when trapped was to move, and moving was the thing most likely to kill her. She knew this. She'd watched it kill soldiers. But her body was built for the 400-meter sprint, not for sitting in a kitchen with a fat kid arguing about risk assessment while the world ended outside.
 
 "Not yet," I said. "Not until we know more."
 
@@ -112,7 +118,7 @@ She told me about the soldiers. I wanted to hear this. Part of me, the part stil
 
 "Six Humvees, two trucks. They set up at the interchange. Floodlights, barriers. Maybe forty soldiers."
 
-Her hands were on the counter. I noticed they were shaking. She had stopped analyzing. This was memory, and it was costing her.
+Her hands were on the counter. I noticed they were shaking. She had stopped analyzing. This was memory. It was costing her.
 
 "They engaged. Short bursts, disciplined. The Turned kept coming. You can hit one and it flinches and keeps walking. But the shooting was turning the soldiers. One dropped his weapon and stood there. Then another. Then three more. The combat was spiking their stress past whatever the line is, and the more they fought, the faster they crossed it. Twenty minutes. Forty soldiers. Gone."
 
@@ -120,13 +126,15 @@ She paused. Looked at the counter.
 
 "The last one, a sergeant, he stopped shooting. Just stood there. Watched them walk toward him. And they walked right past him. He'd stopped fighting and they lost interest."
 
-I sat with this. The last thread snapped. Forty soldiers with training and weapons and discipline, and the weapons were worse than useless: the combat itself turned them. The cavalry wasn't late. The cavalry was already gone. Nobody was coming. The people most equipped to fight were the most vulnerable, because fighting was the trigger.
+I sat with this.
+
+The cavalry wasn't late. The cavalry was already gone.
 
 "That sergeant figured it out," I said. "Under fire, in real time, he figured out that fighting was the problem. That takes —" I didn't have a word for what that took. Something harder than courage. Abandoning every instinct you have in the moment when those instincts are loudest.
 
 Sienna was quiet for a while. Then she said something that had nothing to do with soldiers.
 
-"I can't sit still. You know that. I'm a runner. My whole life is about moving, about doing, about, and now the thing that kills people is the thing my body is built for. The activation, the adrenaline, the physical intensity. My strengths are all liabilities. Everything I'm good at is trying to kill me."
+"I can't sit still. You know that. I'm a runner, my whole life is moving, my whole life is — and now the thing that kills people is the thing my body is *for.* Like. My whole body. Everything I'm good at is trying to kill me."
 
 She said this without self-pity. Factually, with irritation. But underneath it I recognized something I'd felt from the opposite direction: the vertigo of discovering that the person you've been is the wrong person for the world you're in.
 
@@ -134,13 +142,11 @@ She said this without self-pity. Factually, with irritation. But underneath it I
 
 "It's not," she said. "Sitting still keeps you alive. It doesn't keep anyone else alive. You need to move eventually. You just need to figure out how to move without dying."
 
-This was the beginning of us. Not the way I wanted it to be, but the way that actually mattered: two people with opposite broken pieces figuring out that the breaks fit together.
-
 I handed her the blood pressure cuff.
 
 "Test yourself," I said.
 
-She strapped it on. Heart rate: 82. Blood pressure: 126/80. Higher than mine. The athlete's resting rate should have been lower than the couch potato's, but stress heart rate and resting heart rate are different systems, and Sienna was carrying a weight I wasn't: Jaylen, her parents, the fury of a body caged.
+She strapped it on. Heart rate: 96. Blood pressure: 126/80. Higher than mine. The athlete's resting rate should have been lower than the couch potato's, but stress heart rate and resting heart rate are different systems. Sienna was carrying a weight I wasn't: Jaylen, her parents, the fury of a body caged.
 
 "We need to get that down," I said.
 
@@ -158,15 +164,15 @@ Outside, the sun was going down. The Turned shifted their positions in that slow
 
 ---
 
-We stayed up long into the night. I'm not going to narrate the whole conversation because some things are worth more as memories than as transcripts, but I want you to know it happened.
+We stayed up long into the night.
 
-I talked about my mom. Not the ER nurse on night shift during the outbreak, not the probability calculation I'd been running since Saturday morning. The version where she lines up Saltines next to a Sprite before she leaves. Where she stumbles over her own last name on a voicemail and I never mention it. I told Sienna about the fears I'd been carrying. That the world was going to stay like this, that the systems weren't coming back, that every strategy I could think of ended in a timeline I couldn't survive alone. I told her this because that is what a strategist does when the map runs out: he names the dark squares so they stop being infinite.
+I talked about my mom. Not the ER nurse on night shift during the outbreak, not the probability calculation I'd been running since Saturday morning. The version where she lines up Saltines next to a Sprite before she leaves. Where she stumbles over her own last name on a voicemail and I never mention it. I told Sienna about the fears I'd been carrying. That the world was going to stay like this, that the systems weren't coming back, that every strategy I could think of ended in a timeline I couldn't survive alone.
 
-She talked about Jaylen. The dinosaur quizzes. How he'd correct her with this gravity that only seven-year-olds can pull off, like the relative size of a Giganotosaurus was the most important fact in the universe. She talked about her parents and the drive to Oklahoma City and how she'd told her mom to text when they got there and her mom hadn't texted. She talked about running. How the 400-meter was her event because it was the perfect distance, long enough to require strategy but short enough to require fury, and how everything she'd built her life around was now the thing most likely to kill her. She said this without self-pity, the same way she said everything, but her hands were wrapped around her mug and they were tight.
+She talked about Jaylen. The dinosaur quizzes. She talked about her parents and the drive to Oklahoma City and how she'd told her mom to text when they got there and her mom hadn't texted. She talked about running. How the 400-meter was her event because it was the perfect distance, long enough to require strategy but short enough to require fury, and how everything she'd built her life around was now the thing most likely to kill her. She said it the way she said everything, but her hands were wrapped around her mug. They were tight.
 
-We drank Nesquik mixed with canned evaporated milk, because that was what was left in the cabinet and neither of us wanted water. It was too sweet and slightly gritty and we both drank it slowly, not because it was good but because drinking it slowly meant the conversation lasted longer, and the conversation was the first interruption in the isolation either of us had felt in days, and we were not ready for it to end.
+We drank Nesquik mixed with canned evaporated milk, because that was what was left in the cabinet and neither of us wanted water. It was too sweet and slightly gritty. We both drank it slowly, not because it was good but because drinking it slowly meant the conversation lasted longer.
 
-I'm not going to tell you what time we finally stopped talking. When we did, the trailer was less empty than it had been since Friday, and that's worth recording even if I can't measure it.
+When we finally stopped, the trailer was less empty than it had been since Friday.
 
 She took the couch. I took the hallway floor: my spot now, no windows, the narrowest part of the trailer where the walls were close enough to touch both sides. I lay there listening to the trailer settle and to the new sound layered over it: another person breathing.
 
