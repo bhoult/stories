@@ -14,7 +14,7 @@ She paused. I could hear her turning a page.
 
 "I want to address a misconception that may be costing lives. Many survivor groups have adopted a fortification strategy, boarding windows, arming perimeters, concentrating in defensible positions. This strategy is counterproductive. The organism's collective behavior is drawn to human activity. Noise, light, electromagnetic output, and particularly the biochemical signatures of stress: all of these attract the Turned. Fortification concentrates these signals. Every defended position I have observed or received reports about has followed the same trajectory: the defenses attract Turned, the Turned accumulate, and when the local density exceeds a critical threshold, what I'm calling the density threshold, the collective behavior destabilizes."
 
-She said it the way a scientist reads from data. Measured, and entirely without opinion.
+She said it the way a scientist reads from data.
 
 "Below the threshold, the Turned exhibit patient herding behavior. Targeted social manipulation. Voice mimicry. They are coordinated, strategic, and nonviolent. Above the threshold, the coordination collapses into undirected destruction. The patient predator becomes a demolition event. The threshold varies. I do not yet have reliable numbers, and I want to stress that I do not have reliable numbers, because giving you a number that's wrong could get you killed. What I can tell you is that the threshold appears to depend on spatial density, not raw count. Thirty Turned spread across a square mile are below threshold. Thirty in a parking lot may not be."
 
@@ -22,7 +22,7 @@ I was writing as fast as I could. Sienna was watching me write. Marcus had his h
 
 "The implications for survival are these: stay small. Stay quiet. Do not concentrate. Do not rely on fortification to save you. Do not engage. If you are receiving this and you are alive, it is because your biochemistry is below the activation threshold. Do not do anything that raises it. Every fortress is a countdown. Every act of defense is an invitation."
 
-Static intruded for a few seconds. Then she came back, and her voice had shifted: less clinical, more human, as if she'd looked up from her notes and was speaking directly to whoever was listening.
+Static intruded for a few seconds. Then she came back. Her voice had shifted: less clinical, more human, as if she'd looked up from her notes and was speaking directly to whoever was listening.
 
 "There is more to communicate. The organism's adaptation rate is accelerating. The Turned I observe on campus are more coordinated, more efficient, and more physically resilient than the Turned from week one. This is not a static threat. It is improving. I have data on this, spectrographic analysis, behavioral timelines, that I cannot transmit by radio. If you can reach this facility, I can share what I know. And what I know may, I want to be careful about promising, may include countermeasures."
 
@@ -54,7 +54,7 @@ Nobody decided that. Nobody in that pit wanted it. It was just what happens when
 
 That is not what Dr. Moss said. It is what she meant, and I understood it faster in my own words than I had in hers, and I am recording that because I spent six weeks assuming her vocabulary was better than mine at the thing her vocabulary was for.
 
-"I've been counting," I said. "The Walmart cluster hit twenty-five and I saw behavioral changes. Twitchiness, agitation. The Lyles have maybe twenty in their perimeter and the count is growing." I wrote the number in the notebook and circled it. The most important number was the one nobody could give us.
+"I've been counting," I said. "The Walmart cluster hit twenty-five and I saw behavioral changes. Twitchiness, agitation. The Lyles have maybe twenty-five in their perimeter and the count is growing." I wrote the number in the notebook and circled it. The most important number was the one nobody could give us.
 
 **JOURNAL ENTRY #6:**
 
@@ -68,7 +68,7 @@ That is not what Dr. Moss said. It is what she meant, and I understood it faster
 
 Dale's knife had stopped moving.
 
-This was notable because Dale's knife never stopped moving. In the week I'd known him, his hands had been in constant motion, carving, whittling, shaping. The beagle. The bird. Small abstract things he didn't name. The motion kept his brain from spinning into the places it went when it was idle.
+Dale's knife never stopped moving, not once, in a week. The beagle, the bird, small shapes he didn't name.
 
 The knife was still.
 
@@ -86,19 +86,19 @@ The question hung in the air. I looked at Dale and saw terror behind it: the spe
 
 "It could."
 
-Dale picked up the knife. Started carving again. The strokes were tighter, faster, removing more material than necessary. He was making a new shape and he was making it angry.
+Dale picked up the knife. Started carving again. The strokes were tighter, faster, removing more material than necessary. He was making a new shape. He was making it angry.
 
 Maria, from the pantry closet, said: "How much Suboxone do we have?"
 
-"Eighteen days," Dale said. Without looking up. He'd been counting. Of course he'd been counting. "And then I find out whether twelve years of sobriety and six months of yoga are enough to keep my nervous system below whatever the line is." He looked up. His eyes were flat. "I'll let you know."
+"Sixteen days," Dale said. Without looking up. He'd been counting. Of course he'd been counting. "And then I find out whether twelve years of sobriety and six months of yoga are enough to keep my nervous system below whatever the line is." He looked up. His eyes were flat. "I'll let you know."
 
 ---
 
-That evening nobody wanted to be alone and nobody wanted to talk about what Moss had said, so we didn't. Jim made coffee — the last of the good grounds, not the instant — and didn't apologize for the extravagance. Ruth read aloud from her romance novel, not because anyone asked but because the silence needed filling, and she chose to fill it with a scene involving a Scottish duke and an heiress and a misunderstanding about a horse, and it was so absurdly, magnificently irrelevant that we all just listened. Maria corrected a plot point. Dale said the horse breed was wrong. Marcus said he'd driven through Scotland once and the roads were terrible. These observations had nothing to do with anything and that was the entire point.
+That evening nobody wanted to be alone and nobody wanted to talk about what Moss had said, so we didn't. Jim made coffee — the last of the good grounds, not the instant — and didn't apologize for the extravagance. Ruth read aloud from her romance novel, not because anyone asked but because the silence needed filling. She chose a scene involving a Scottish duke, an heiress, and a misunderstanding about a horse. It was so absurdly, magnificently irrelevant that we all just listened. Maria corrected a plot point. Dale said the horse breed was wrong. Marcus said he'd driven through Scotland once and the roads were terrible.
 
-Sienna was sitting on the floor near the stairs, stretching: a habit from her old life that she maintained the way Dale maintained his carving, a way of telling her body it still existed for a reason. At one point she caught my eye and made a face — a small, private expression that meant *this is ridiculous and I'm grateful for it* — and I made a face back that meant approximately the same thing, and the exchange lasted half a second and contained more communication than anything I'd written in the notebook all week.
+Sienna was sitting on the floor near the stairs, stretching. She did it the way Dale carved, and for the same reason. At one point she caught my eye and made a face — a small, private expression that meant *this is ridiculous and I'm grateful for it* — and I made a face back that meant approximately the same thing. The exchange lasted half a second, it contained more communication than anything I'd written in the notebook all week.
 
-We didn't solve anything that evening. We didn't plan or strategize or calculate. We just occupied the same room and let the room be enough. I am recording this because the journal is supposed to be a survival document, and this was survival: the kind where you remind yourself that the people around you are people and not just assets on a board.
+I am recording this because the journal is supposed to be a survival document. This was survival: the kind where you remind yourself that the people around you are people and not just assets on a board.
 
 Marcus broke the quiet. He was sitting on his pew, back against the wall, flask between his knees.
 
@@ -114,7 +114,7 @@ The room changed. Ruth's novel lowered an inch. Dale's knife paused mid-stroke. 
 
 "They're standing in a parking lot in the rain using dead people's voices to scare other people into joining them. That's not people behavior, Jim."
 
-Nobody had an answer. The question hung in the basement like smoke. Nobody answered it. Nobody put it away, either.
+The question hung in the basement like smoke. Nobody answered it. Nobody put it away, either.
 
 That night Marcus woke the basement.
 
@@ -126,7 +126,7 @@ Marcus said nothing. After a minute his breathing slowed. He lay back down. The 
 
 In the morning nobody mentioned it. But the silence was different: the silence of people who'd all been awake in the dark thinking the same thing and waiting for someone else to say it.
 
-I said it. Over breakfast, the cold oatmeal, Ruth's insistence, I said: "What happens if someone turns from a nightmare?"
+I said it over breakfast — the cold oatmeal, Ruth's insistence. "What happens if someone turns from a nightmare?"
 
 The oatmeal got very quiet.
 
@@ -136,7 +136,11 @@ The oatmeal got very quiet.
 
 "Would we know?" Ruth asked. Her hands were steady on her coffee mug but her knuckles were white. "If someone turned in their sleep. Would we know immediately, or would they — would the organism —"
 
-"Mimic," I said. "The organism mimics. That's what herding *is.* It uses the host's voice, the host's face. If someone turned in the dark, alone, among sleepers —" I stopped. The image was there: one of us, lying still, eyes open in the dark, the grin spreading, listening to the others breathe. Using our names. *Hey, you okay?* in a voice you'd been trusting for two weeks. "We might not know until it was too late."
+"It wouldn't need to bother," I said. "The voices are for people who can still get away from it. Nobody in this room can get away from it."
+
+Ruth put the mug down.
+
+"Six of us asleep on a floor in the dark," I said. "Every one of us is the man on Cedar Street."
 
 The basement was very still.
 
@@ -168,7 +172,7 @@ Nobody answered. The word *kill* sat on the table like something physical.
 
 "We should say it now," Maria said. She put down the can she was holding. "Each of us. What we want done if it happens to us. On the record. So nobody has to guess, and nobody has to carry the guilt of choosing for someone else."
 
-The room went very quiet. Jim opened his mouth, I could see him reaching for a way to steer us away from this, but Maria was already looking at him.
+Jim opened his mouth, I could see him reaching for a way to steer us away from this, but Maria was already looking at him.
 
 "I'll go first," she said. "If I turn, you restrain me. Tie me to something solid. Wait twenty-four hours. If nothing changes, if I'm not coming back, you put me outside and you walk away. You do not waste food or water keeping something alive that isn't me anymore."
 
@@ -204,9 +208,9 @@ We set up the rotation that morning. Two-hour shifts, midnight to six. Jim took 
 
 I wrote it in the notebook: *We are now watching ourselves the way we watch the Turned. The perimeter is inside the room.*
 
-And separately: *Marcus dreams about Ava. The phone screen going dark. Three days in the cab with nothing but bourbon and a dead phone and the sound of Turned walking past the windows. He carries the dream the way he carries the phone, something broken he won't put down.*
+And separately: *Marcus dreams about Ava. The phone screen going dark. Three days in the cab with nothing but bourbon, a dead battery, the sound of Turned walking past the windows. He carries the dream the way he carries the phone, something broken he won't put down.*
 
-I went up to the steeple after the broadcast. I needed to think, and thinking happened better with the binoculars and the long view: the park, the road, the Lyles' compound to the north, the Walmart across the interstate to the south. The November sun was low, casting long shadows across the parking lot. The Turned stood in their positions, faces angled toward the light.
+I went up to the steeple that afternoon. I needed to think, and thinking happened better with the binoculars and the long view: the park, the road, the Lyles' compound to the north, the Walmart across the interstate to the south. The November sun was low, casting long shadows across the parking lot. The Turned stood in their positions, faces angled toward the light.
 
 Jim came up the stairs about twenty minutes later. He didn't say anything at first: just stood at the louvers, looking out at the parking lot with the expression of a man conducting a service for people who couldn't hear him.
 
@@ -216,11 +220,11 @@ I found him through the binoculars. A heavyset man in a flannel shirt, face tilt
 
 "He directed the choir," Jim said. "Twenty-two years. Every Sunday, Wednesday rehearsal, Christmas cantata. He had this thing he did" — Jim raised his right hand, fingers together, making a small scooping motion — "when the sopranos came in. Like he was pulling the sound out of the air."
 
-I looked again. Tom Hadley's hands were at his sides. Then, so subtle I would have missed it without the binoculars, his right hand moved. Fingers together, a small scooping motion, the ghost of a cue to singers who would never sing again. The motion lasted two seconds. Then his hand dropped and he was still.
+I looked again. Tom Hadley's hands were at his sides. Then, so subtle I would have missed it without the binoculars, his right hand moved. Fingers together, a small scooping motion, the ghost of a cue to singers who would never sing again. The motion lasted two seconds. Then his hand dropped. He was still.
 
 "That's not the organism," Jim said. "The organism doesn't know how to conduct a choir. That's Tom."
 
-I lowered the binoculars. Jim was watching Hadley the way a father watches a sleeping child. With tenderness and with the specific grief of seeing someone present and unreachable at the same time.
+I lowered the binoculars. Jim was watching Hadley the way a father watches a sleeping child.
 
 "Marcus asked if we could kill them," I said.
 
@@ -240,12 +244,12 @@ I lowered the binoculars. Jim was watching Hadley the way a father watches a sle
 
 He went back downstairs. I stayed in the steeple and watched Tom Hadley conduct his empty choir, and I didn't know which possibility unsettled me more. That he was still in there, or that he wasn't and the organism was borrowing his hands for a purpose I couldn't fathom.
 
-I was revising assumptions. You observe. You form a model. The model predicts behavior. When the behavior deviates, you revise. You don't get attached to the model.
+Four modes now. Herding needs us to panic. The collapse needs us to gather. The feeding needs us to already be dead.
 
-What Moss had done was add a floor under the thing I already suspected and a ceiling I hadn't imagined. The herding I understood. The density threshold I had felt coming and had no name for. The hunger was new, and it was the one that scared me, because the first two require us to do something wrong and the third one only requires them to be hungry.
+The fourth needs nothing from us at all, except that we be somewhere we cannot leave. I had it in the notebook as hunger for two days. It is not hunger. It is hunting — and it does not need us to be frightened when it starts, because it can see to that part itself.
 
 Ruth would have called it the Red Queen hypothesis. She had a Lewis Carroll reference for everything, thirty-nine years of teaching lodged in her brain like sediment. "It takes all the running you can do, to keep in the same place." In evolutionary biology, the idea is simple: in an arms race, you have to keep adapting just to maintain your position. The organism adapts, so you adapt, so it adapts again, and the race never ends.
 
-We were in a Red Queen race and we were losing. Not because we weren't adapting. We were. But our adaptation was cognitive, social, slow. The organism's adaptation was biological, collective, fast. We were playing chess against something that was rewriting the rules between moves.
+We were in a Red Queen race and we were losing it.
 
 The sun went down. The Turned shifted. Sixteen faces turned toward the last of the light. Pembrook's skin, in the steeple binoculars, was visibly green now: not the grey-green of week one but a darker, almost vegetal shade, concentrated on his face and forearms. The sun-exposed surfaces. I wrote it in the notebook and drew an arrow connecting it to the sunflower observation from week one and didn't write what I thought it meant because I wasn't ready.
