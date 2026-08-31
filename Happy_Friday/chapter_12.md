@@ -10,7 +10,11 @@ On Day 12, while the Moss broadcast was still settling into everyone's models, S
 
 I tossed a hymnal page. Crumpled, golf-ball-sized. It hit the gravel two feet from the Turned. Nothing. A gust could have done it. The Turned's eyes didn't move.
 
-Sienna pulled off her shoe — a canvas sneaker, one of the church donation pairs — and threw it. Not at the Turned. Near her. The shoe landed with a soft thud in the gravel, three feet from the woman's bare toes.
+Sienna went down to the office and came back with something out of the donation box. A child's canvas sneaker, size four or five, no laces in it, one of a pair nobody in that building was ever going to wear.
+
+I had been about to suggest my own shoe. I am glad I didn't get there first, because we were nine days from walking sixty miles and I would have thrown a shoe into a parking lot to find out a thing about a woman in a housecoat.
+
+She threw it. Not at the Turned — near her. It landed with a soft thud in the gravel, three feet from the woman's bare toes.
 
 The Turned looked down.
 
@@ -26,7 +30,7 @@ Sienna and I looked at each other.
 
 Sienna stared at the shoe on the doorstep. "She didn't come inside. She didn't try the door. She just... gave it back."
 
-"Because we're not a threat. We're below threshold. The organism has *filed* us." I wrote it in the notebook. My hand was shaking slightly. Not from fear. From the implications. "They know exactly where we are. They've known since Jim put the sign up. And they're choosing not to act because we're more useful alive, they are not hungry. We're fear batteries they're not able to harvest yet."
+"Because we're not a threat. We're below threshold. The organism has *filed* us." I wrote it in the notebook. My hand was shaking slightly. Not from fear. From the implications. "They know exactly where we are. They've known since Jim put the sign up. And they're choosing not to act because we're more useful alive than eaten. We're fear batteries they haven't worked out how to harvest yet."
 
 We spent the next hour testing proximity. From the steeple we watched Jim's morning walk: his daily circuit of the parking lot, slow, calm, passing within ten feet of three Turned. No reaction. We watched a stray cat cross the lot: the Turned tracked it, the head-turn, but didn't pursue. The cat was too small to be worth the caloric effort, apparently. Or the organism didn't categorize cats as food yet.
 
@@ -38,7 +42,7 @@ Before I could ask what she meant, she was climbing out through the louver openi
 
 "Talk to?"
 
-"We tested objects. We tested proximity. We haven't tested conversation." She swung her legs over the sill and lowered herself onto the roof. The shingles were old and gritty and she moved on her stomach, spreading her weight, inching toward the edge on her elbows. I watched from the louver with my heart rate doing exactly what it shouldn't.
+"We tested objects. We tested proximity. We haven't tested conversation." She swung her legs over the sill and lowered herself onto the roof. The shingles were old and gritty. She moved on her stomach, spreading her weight, inching toward the edge on her elbows. I watched from the louver with my heart rate doing exactly what it shouldn't.
 
 The Turned below was a woman in a housecoat: one of the regulars, someone who'd been standing in the church parking lot since before I'd started counting. She faced the morning sun with the standard herding posture: vacant eyes, the faint smile, hands loose at her sides.
 
@@ -82,25 +86,23 @@ I wrote it down. *Turned produce verbal fragments. Social phrases, habitual sent
 
 "And what? We don't know what happens. We don't know if killing one activates the others. We don't know if the organism has a defense mechanism we haven't seen."
 
-"We don't know," I agreed. But the shoe on the doorstep was bothering me in a way I couldn't articulate. The Turned didn't flinch from objects. They didn't react to proximity. They passively allowed you to approach. It was like walking up to a machine that was turned off. Until you remembered that the machine was watching you, had filed you, and had returned your shoe to your door with the casual precision of something that understood property and territory and the relationship between the two.
+"We don't know," I agreed. But the shoe on the doorstep was bothering me in a way I couldn't articulate. The Turned didn't flinch from objects. They didn't react to proximity. They passively allowed you to approach. It was like walking up to a machine that was switched off, if the machine had already put your shoe back on your doorstep.
 
-The passivity wasn't weakness. It was strategy. And strategy implies a response to deviation.
+The passivity was strategy. And a strategy has a response to deviation.
 
 ---
 
 I decided to go to the Lyles on Day 13.
 
-I need to explain what this meant because "decided to go" sounds small and it was the largest thing I'd done in my life. For thirteen days I had been a watcher. An observer. A recorder of other people's actions and other people's deaths. I had theories and data and a notebook full of patterns and I had done exactly nothing with any of it except survive. Jim put a sign in the window and saved lives. I put observations in a notebook and saved myself.
-
-And every time someone suggested I do more, I had the same ready answer: *I'm fifteen. I weigh a hundred and eighty pounds. I'm the strategy kid, not the action kid.* It came out as humor. It sounded like self-awareness. It was the most comfortable lie I owned: the one that said my limitations were fixed properties, like height or eye color, rather than choices I was making every day.
+"Decided to go" sounds small. For thirteen days I had been a watcher. An observer. A recorder of other people's actions and other people's deaths. I had theories, data, a notebook full of patterns and I had done exactly nothing with any of it except survive. Jim put a sign in the window and saved lives. I put observations in a notebook and saved myself.
 
 The Moss broadcast changed things. She'd confirmed the density threshold. She'd said fortification was a countdown. The Lyles' perimeter was at twenty-seven Turned, I'd counted that morning, and the behavior was changing. More restless. More circling. The patient herding was giving way to something tighter, more compressed, and I could feel the threshold approaching.
 
-Jim had tried and failed. Marcus had tried and failed. They'd tried as adults, with authority and diplomacy, and Craig had listened respectfully and dismissed them because his mental model was stronger than their words. But Jim and Marcus didn't have the data. They had a principle, stay calm, and a principle without evidence is just an opinion, and Craig Lyle had plenty of opinions of his own.
+Jim had tried and failed. Marcus had tried and failed. They'd tried as adults, with authority and diplomacy. Craig had listened respectfully and dismissed them because his mental model was stronger than their words. But Jim and Marcus didn't have the data. They had a principle, stay calm. A principle without evidence is just an opinion, and Craig Lyle had plenty of opinions of his own.
 
 I had the data. I had the notebook. I had Moss's broadcast transcribed in my handwriting. And I had the specific, granular, observation-by-observation record of every pattern I'd tracked for two weeks: the herding mechanics, the density changes, the behavioral shifts at concentration. I couldn't make Craig *believe.* But I could make it harder for him to dismiss.
 
-There was something else, too. I'm writing this journal to be honest, so: I wanted to go because I thought my framework was better. Jim had tried faith. Marcus had tried authority. Neither had worked. And there was a part of me — the part that had spent thirteen years being the smartest kid in the room and the least useful person in it — that thought *data* would work where faith and authority hadn't, because data was *mine*, and mine was better. The ugly word for this is vanity. The comfortable word is confidence. The honest word is somewhere between them.
+There was something else. I wanted to go because I thought my framework was better. Jim had tried faith. Marcus had tried authority. Neither had worked. And there was a part of me — the part that had spent thirteen years being the smartest kid in the room and the least useful person in it — that thought *data* would work where faith and authority hadn't, because data was *mine*, and mine was better. The ugly word for this is vanity. The comfortable word is confidence. The honest word is somewhere between them.
 
 "I'm going to the Lyles," I told the group at breakfast. Cold oatmeal, no milk. Ruth had insisted on oatmeal because "it's a proper breakfast" and nobody argued with Ruth about propriety.
 
@@ -132,9 +134,9 @@ Sienna was watching me. She had the expression she got when I did something she 
 
 "I know you do. I'm saying it because —"
 
-"Because you care about what happens to me. I know." She said this flatly, factually, the way she said most things, and I felt my face get hot and looked at my oatmeal.
+"Because you care about what happens to me. I know." She said this flatly, factually, the way she said most things. I felt my face get hot and looked at my oatmeal.
 
-"Be back before noon," Jim said. "And Nate. Be kind. Craig is wrong but he's not stupid and he's scared. Scared people need kindness more than data."
+"Be back before noon," Jim said. "And Nate." He waited until I turned around. "Be kind. Craig is wrong, but he is not stupid and he is scared, and a scared man needs kindness a good deal more than he needs your data."
 
 I nodded. I didn't tell Jim that I had no idea how to be kind under pressure. Kindness was a skill I'd never practiced. Data I could do.
 
@@ -146,7 +148,7 @@ At the corner of Cedar, Sienna stopped. She had a rock in her hand: a smooth lan
 
 "If they move toward you," she said, "I bang the rock on the mailbox. Hard, continuous. They orient to the noise. Thirty seconds, maybe more. Enough time for you to move. I stop, walk back. They lose interest."
 
-The hymnal experiment. She'd been in the steeple when I dropped it. She'd been watching, and she'd built a tactic from what I'd observed, and she'd brought a rock.
+The hymnal experiment. She'd been in the steeple when I dropped it. She'd been watching. She'd built a tactic from what I'd observed. And she'd brought a rock.
 
 "You planned this."
 
@@ -164,9 +166,9 @@ I went.
 
 ---
 
-The Lyles' house was exactly what I'd seen from the steeple, but worse up close. Plywood over every window, screwed in, professional. The generator behind the house hummed: a Honda EU2200i, the quiet model, but quiet is relative and in the silence of a dead world even a quiet generator was a beacon. The American flag hung limp in the still morning air. The yard had been raked. The porch had been swept. Someone, Tammy, probably, had placed a potted plant by the front door, a chrysanthemum in a clay pot, orange and blooming. The normalcy of it hurt.
+The Lyles' house was exactly what I'd seen from the steeple, but worse up close. Plywood over every window, screwed in, professional. The generator behind the house hummed: a Honda EU2200i, the quiet model, but quiet is relative and in the silence of a dead world even a quiet generator was a beacon. The American flag hung limp in the still morning air. The yard had been raked. The porch had been swept. Someone, Tammy, probably, had placed a potted plant by the front door, a chrysanthemum in a clay pot, orange and blooming.
 
-Turned were visible. I counted nine in the yard and the road directly out front, standing in the street, in the neighbor's yard, on the sidewalk across the road. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 90 BPM. Elevated but manageable.
+Turned were visible. I counted nine in the yard and the road directly out front — standing in the street, on the neighbor's lawn, on the sidewalk opposite. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 90 BPM. Elevated but manageable.
 
 I knocked on the door. The plywood vibrated.
 
@@ -194,7 +196,7 @@ She opened the chain. Before I stepped inside, she looked at me: not my face, bu
 
 "Come in."
 
-Two questions. That was Tammy's protocol: a threat assessment, not a mimicry check. *Are you armed, are you sick.* Sensible and wrong. Craig's house was checking for weapons. Jim's church was checking for humanity. Only one of those approaches accounted for what the organism actually did.
+Two questions. That was Tammy's protocol: a threat assessment, not a mimicry check. *Are you armed, are you sick.* Sensible and wrong. Craig's house was checking for weapons. Jim's church was checking for humanity.
 
 The living room surprised me. Brett was on the couch cleaning a shotgun. I'd expected that. What I hadn't expected were the other people. A couple in their fifties sat at the dining table, the woman holding a mug with both hands, the man staring at the plywood-covered windows with the hollow look of someone who'd been staring at plywood for days. And near the kitchen doorway, a thin man in a trucker cap leaned against the wall with his arms crossed. Young, maybe mid-twenties, with road dust on his jeans and a wariness that said he'd walked a long way to get here.
 
@@ -208,15 +210,15 @@ Craig Lyle was exactly the man I'd expected from the steeple: big, capable, comp
 
 "I came on my own. I have information from a radio broadcast: a scientist at the University of Arkansas. She's studying the organism. She's describing what she's found, and some of it is relevant to your situation."
 
-"My situation." Not defensive. Curious. The way a cop listens to a witness. I respected this. I also recognized it as a framework about to collide with data it couldn't accommodate.
+"My situation." Not defensive. Curious. The way a cop listens to a witness. I respected this.
 
-I opened the notebook. I showed him the count: the Turned in his perimeter, plotted by day, the number climbing from fifteen on Day 8 to twenty-seven today. I showed him the behavioral observations: the shift from passive positioning to active circling, the increased restlessness, the tightening of the perimeter.
+I opened the notebook. I showed him the count: the Turned in his perimeter, plotted by day, the number climbing from twenty-one on Day 10 to twenty-seven today. I showed him the behavioral observations: the shift from passive positioning to active circling, the increased restlessness, the tightening of the perimeter.
 
-"They're drawn to the noise," I said. "The generator, the bullhorn. Every broadcast brings more. The count has been rising by two to three per day. At this rate, in a week you'll have thirty-five to forty."
+"They're drawn to the noise," I said. "The generator, the bullhorn. Every broadcast brings more. The count has been rising by two to three per day. At this rate, in a week you'll have forty or more."
 
-"Thirty-five. And?"
+"Forty. And?"
 
-"There's a threshold. When enough of them gather in a small enough space, the behavior changes. The patient herding breaks down into: the scientist calls it a 'density threshold.' Below it, they're strategic. Above it, they become destructive. Physically destructive. They've been observed tearing through structures. Plywood, drywall, framing."
+"There's a threshold. When enough of them gather in a small enough space, the behavior changes. The patient herding breaks down. The scientist calls it a 'density threshold.' Below it, they're strategic. Above it, the coordination collapses. Her words for what's on the other side of it were 'a demolition event.'"
 
 Craig's expression didn't change. He was listening. He was evaluating. Brett looked up from the shotgun when I mentioned the threshold. He didn't look impressed. The couple at the table were watching me with a different expression: not dismissal but recognition. They'd seen enough to know what I was describing. The trucker had turned his face to the plywood-covered window, arms still crossed.
 
@@ -224,7 +226,7 @@ The man in the trucker cap spoke from the wall. "The interchange," he said. "I c
 
 "My friend was there. She saw it."
 
-"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe two days." He paused. "On the second day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got," He stopped. "The ones who ran survived. The ones who fought didn't."
+"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe two days." He paused. "On the second day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got—" He stopped. "The ones who ran survived. The ones who fought didn't."
 
 The couple at the table hadn't moved. The woman's knuckles were white on her mug. She'd heard this before. She was hearing it again and it was not getting easier.
 
@@ -240,27 +242,39 @@ Craig's jaw tightened. He turned to me fully.
 
 "It's not hiding. It's understanding the mechanism. The organism responds to biochemistry. To your stress hormones. When you fight, when you use the bullhorn, when Brett fires the shotgun, you're broadcasting exactly the signal that draws them in and pushes the count toward the threshold. Every act of defense is accelerating the countdown."
 
-"Every act of defense is keeping my family alive."
+"Every act of defense is keeping my family alive." He wasn't finished. "And you're telling me they're patient. Strategic. That they read fear off a person." He tipped his head toward the plywood. "Tammy's twelve feet from where you're standing. If they want her scared, what stops one of them walking up and putting hands on her? That'd do it. That'd do it in a second."
 
-"For now. The count is growing. The threshold exists. When it tips —"
+I had thought about this. I had not thought about it well enough to say it out loud to a man asking about his wife.
+
+"Because she can run," I said. "That's the whole of it. The scientist on the radio said *sustained.* Not a spike. It needs a few minutes with somebody who cannot get up off the ground. If one of them puts hands on Tammy in this kitchen it does not get a few minutes — it gets thirty seconds, and then she is fighting, or she is through the back door, or she is dead. And dead, she is only calories to it."
+
+Craig didn't say anything.
+
+"I watched one do it right, Monday morning, from the church steeple. A man on Cedar sat down because he couldn't go any further, and it knelt on his arms and spent four minutes taking his face apart without once touching anything that would have killed him. Then he got up and walked away with it." I made myself finish it, because it was the reason I had walked over here. "They don't take people who can run. They take people who can't. Everybody in this house is asleep eight hours a night behind boards you screwed on yourself."
+
+Tammy, in the kitchen doorway, had stopped moving.
+
+"And the count is still growing. The threshold exists. When it tips —"
 
 "If it tips."
 
-"When." I held his eyes. This was the hardest thing I'd ever done. Harder than the crossing, harder than Henderson's trailer, harder than the septic tank I didn't know was coming. Because this wasn't about my body surviving. This was about making another person hear something their brain was built to reject. "Craig, you're not wrong about any of the individual pieces. The boards work. The guns work. The perimeter works. But the system you've built is a magnet for the thing that overwhelms the system. The better your defenses, the more they come. The more they come, the closer to threshold. The closer to threshold —"
+"When." I held his eyes. This wasn't about my body surviving. It was about making another person hear something their brain was built to reject. "Craig, you're not wrong about any of the individual pieces. The boards work. The guns work. The perimeter works. But the system you've built is a magnet for the thing that overwhelms the system. The better your defenses, the more they come. The more they come, the closer to threshold. The closer to threshold —"
 
 "I heard you." His voice had an edge now. Not anger: the frustration of a competent man being told by a child that competence is the problem. "And I hear what you're not saying, which is that you want me to take down the boards and turn off the generator and put away the guns and just. Sit in the dark. Like your church group."
 
 "I want you to stop drawing them to your house. Turn off the generator at night. Stop the bullhorn. Reduce the signals. If the count drops below —"
 
-"And if it doesn't drop? If they stay? If more come anyway? Then I've given up my power and my light and my ability to defend my family and I'm sitting in the dark with nothing. Is that what you're recommending?"
+"And if it doesn't drop? If they stay? If more come anyway? Then I've given up my power, my light, my ability to defend my family and I'm sitting in the dark with nothing. Is that what you're recommending?"
 
 Brett racked the shotgun's slide: not loading it, just cycling the action, the mechanical sound of a statement being made. "This is the kid from the trailer park. The one who plays video games." He said "video games" as one says "finger-painting." "He's here to tell us how to survive? Dad, come on."
 
-I looked at Brett. He was everything the apocalypse was supposed to reward: strong, brave, young, capable. He could run faster than me, fight harder, lift more, endure more. In every survival scenario except this one, Brett Lyle would outlive me by decades. In this one, his strengths were what opened the trapdoor under him.
+I looked at Brett. In every survival scenario ever written except this one, Brett Lyle outlives me by forty years.
+
+In this one his strengths were the trapdoor.
 
 "I'm not telling you how to survive," I said to Craig. "I'm telling you what's happening to your perimeter. What you do with the information is your decision."
 
-Tammy had been standing in the kitchen doorway, listening. She hadn't said a word. She looked at me now with a specific kind of attention I'd seen on Sienna's face: someone evaluating something she hadn't decided about yet.
+Tammy still hadn't said a word. She looked at me now with a specific kind of attention I'd seen on Sienna's face: someone evaluating something she hadn't decided about yet.
 
 "The count," Tammy said. "You said twenty-seven. You've been tracking it?"
 
@@ -306,7 +320,7 @@ The trucker went quiet.
 
 Craig turned back to me. The anger had shifted. Still there, but underneath it now was something rawer. "And what if they're sick? What if this is a disease, and somewhere out there somebody's working on a cure? What if six months from now there's a treatment, and you've already gone out with your knife and your threshold and your *math*, and the people you thinned could have been saved?" His voice cracked on the last word. He caught it. "You want to put a number on Verna Rydell? She taught Sunday school for thirty years. She's standing in my yard right now. And you're telling me to go cut her throat because your spreadsheet says the number's too high."
 
-I had no answer. Not because he was wrong. He might not be wrong. We didn't know. Moss hadn't said the conversion was irreversible. She hadn't said it was reversible either. The absence of data cut both ways, and Craig was standing in the gap where the data should be and filling it with hope, which was the most human thing you could do and possibly the most dangerous.
+I had no answer. Not because he was wrong. He might not be wrong. We didn't know. Moss hadn't said the conversion was irreversible. She hadn't said it was reversible either. The absence of data cut both ways, and Craig was standing in the gap where the data should be and filling it with hope.
 
 Tammy was standing in the kitchen doorway. She hadn't spoken. She was looking at me with an expression I couldn't read: not anger, not agreement. Something more complicated. The look of a woman who'd already done the math I was proposing and arrived at the same answer and hated herself for it.
 
@@ -314,9 +328,9 @@ Tammy was standing in the kitchen doorway. She hadn't spoken. She was looking at
 
 He opened the door. I walked through it. The door closed behind me hard enough to rattle the chrysanthemum pot.
 
-I stood on the porch and my hands were shaking. Not from fear. From the collision between knowing I was right and knowing Craig was also right, and that both things being true meant there was no good answer, only less terrible ones. I'd proposed killing people. I'd done it calmly, with data, in a man's living room, to his face. Craig had called it murder and I couldn't argue because the only difference between what I'd described and murder was a spreadsheet.
+I stood on the porch and my hands were shaking. It was not fear that time either.
 
-This was exactly how Craig had felt when Jim tried. The vanity I'd carried here — *my data is better than your faith, my framework is sharper than your training* — had produced something worse than the same result. Jim had been dismissed politely. I'd been thrown out. And I deserved it, not because I was wrong about the numbers but because I'd said the unsayable thing out loud in the wrong room and expected math to make it clean.
+I'd proposed killing people. I'd done it calmly, with data, in a man's living room, to his face. He called it murder and I couldn't argue, because the only difference between what I'd described and murder was a spreadsheet.
 
 ---
 
@@ -330,7 +344,7 @@ I walked back to the corner of Cedar. Sienna was there, leaning against a mailbo
 
 "I pushed too hard. Said something I shouldn't have."
 
-She waited for more. I didn't give her more. After a few seconds she stopped waiting, and that was one of the things I was learning about Sienna. She could hear the silence where the words should be and she didn't try to fill it.
+She waited for more. I didn't give her more. After a few seconds she stopped waiting. She could hear the silence where the words should be and she didn't try to fill it.
 
 We walked back to the church. She walked beside me and the space between us was comfortable in a way it hadn't been a week ago. I noticed this and filed it and did not examine it because examining it would raise my heart rate.
 
