@@ -82,7 +82,23 @@ Jim: "He's always known where we are."
 
 "Jim has thirty days of metoprolol at current dose. Ruth has eighteen days of atenolol. The pharmacy run bought time, but not enough, and there isn't another pharmacy in safe range. Dale's Suboxone is at three days. When it runs out, his withdrawal will spike his catecholamines and he'll need to be managed with propranolol and benzodiazepines, which are stopgaps, not solutions. The medications are a bridge. We need the bridge to reach somewhere."
 
-I closed the notebook.
+I closed the notebook. Then I opened it again, because there was a fifth thing and I had been sitting on it for nine days.
+
+"There's one more. I worked it out the night Marcus killed the man in the parking lot and I didn't tell you, and I want to say first that not telling you was the wrong call and I knew it at the time."
+
+Nobody said anything. Jim put his coffee down.
+
+"Nothing touched Lisa Anderson. Nothing touched Mr. Pembrook. On the first night there was nothing in this town yet that could have touched anybody, and fourteen people went over anyway. It isn't passed to you. It's already in you. It has been since September, since the comet, in every person in this building, and all the walls have ever done is keep out the thing that frightens us into switching it on."
+
+Ruth said, "In all of us."
+
+"In all of us. Right now."
+
+Maria was the first one to follow it all the way down, because Maria always is. "Then there is no such thing as a safe room."
+
+"There's no such thing as a safe room. There's only a room where nothing has happened yet." I made myself keep going. "We boiled a hatchet. I stood there and let you do it."
+
+---
 
 "Dr. Moss is in Fayetteville. She has data. She has medication. She's mentioned a supply in her broadcasts. She has a frequency that disrupts the Turned's coordination. She has the one thing we don't have: a plan beyond next week. Every day we stay here, every clock gets closer to zero. The density rises. The food depletes. The medications diminish. The organism adapts. We can stay and watch the numbers converge, or we can go."
 
