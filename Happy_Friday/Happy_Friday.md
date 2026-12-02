@@ -5,7 +5,7 @@
 
 # Chapter 1: The Sick Day
 
-Here is a fact about me: I am fifteen years old, I weigh approximately one hundred and eighty pounds, and on the night the world ended I was six hours into a *Civilization VI* marathon as Gilgamesh of Sumeria because his War-Cart is overpowered in the Ancient Era and I needed something in my life to go well.
+Here is a fact about me: I am fifteen years old, I weigh approximately one hundred and ninety-five pounds, and on the night the world ended I was six hours into a *Civilization VI* marathon as Gilgamesh of Sumeria because his War-Cart is overpowered in the Ancient Era and I needed something in my life to go well.
 
 I was home sick. I was not sick.
 
@@ -23,7 +23,7 @@ At the door she did the thing she always does on Fridays. She turned back and po
 
 She left.
 
-I've replayed that moment more times than I've replayed anything in my life. I was on the couch. Laptop open. Half-eaten bag of Doritos on the cushion next to me, orange dust on the trackpad. My mom said "Happy Friday, bud" and I said "Happy Friday" and I didn't look up.
+I've replayed that moment more times than I've replayed anything in my life. I was on the couch. Laptop open. Half-eaten bag of Doritos on the cushion next to me, orange dust on the trackpad. My mom said "Happy Friday, bud." I said "Happy Friday." I didn't look up.
 
 I didn't look up.
 
@@ -31,11 +31,11 @@ That's not the important part of the story. But it's the part I can't stop think
 
 ---
 
-By 11 PM I'd pushed past the Medieval Era and was working on a domination victory. Conquer everybody. It's all positioning and logistics and knowing when to push and when to consolidate. I'm going to be explaining a lot of things in detail going forward and you should probably get used to it.
+By 11 PM I'd pushed past the Medieval Era and was working on a domination victory. Conquer everybody. It's all positioning, logistics, knowing when to push and when to consolidate. I'm going to be explaining a lot of things in detail going forward. You should probably get used to it.
 
 The trailer was quiet the way it always is on Friday nights: just me and the furnace and the thin walls. I could hear Mr. Pembrook's TV two units down, the occasional car on Highway 21, and the dogs at the far end of the park who bark at everything.
 
-Our trailer is a 1998 Fleetwood, two bedroom, one bath, with wood-grain paneling that hasn't been wood-grain since Clinton was president and a kitchen where the counter is eighteen inches from the stove. The lot is gravel. The skirting is vinyl. The walls are charitably insulated. You can hear your neighbor sneeze but at least you can't feel the wind.
+Our trailer is a 1998 Fleetwood, two bedroom, one bath, with wood-grain paneling that stopped being wood-grain before I was born and a kitchen where the counter is eighteen inches from the stove. The lot is gravel. The skirting is vinyl. The walls are charitably insulated. You can hear your neighbor sneeze but at least you can't feel the wind.
 
 I'm describing this because later the geography of this park — seventeen occupied units in a U-shape off a gravel drive, community laundry building at the entrance, dumpster enclosure at the back, Highway 21 on one side and a wooded hillside on the other — becomes the most important map I ever study. I need you to see it now, while it's still just a place where people live cheap and keep to themselves.
 
@@ -47,23 +47,23 @@ My phone buzzed. AP News notification:
 
 I opened it. The article was three facts and twelve paragraphs of nothing, something about "unexplained behavioral episodes," the CDC "coordinating with state health departments," citizens advised to shelter in place. The rest was filler. "Experts are monitoring the situation." "The White House released a statement expressing concern." Journalist code for: we know as much as you do, which is nothing, but we have to keep typing or they'll make us go outside.
 
-I turned on the TV, which I should have done first, and which I'm telling you about second because I want to be honest about the order in which I processed the end of the world: phone, then Reddit, then television, because I am a child of my generation and the TV is my mom's thing and I literally had to look for the remote for three minutes before I found it under a couch cushion.
+I turned on the TV third, after the phone and Reddit. It took me three minutes to find the remote, because it was under a couch cushion and the TV was my mom's thing.
 
 Local news was running continuous coverage, which sounds dramatic but mostly meant two anchors sitting at a desk looking increasingly uncomfortable while repeating the same five facts in different arrangements. Schools closed in the morning. The hospital was on diversion: no new patients. The National Guard had been activated, which they illustrated with stock footage of Humvees that could have been from any year. Between repetitions, they cut to reporters in other cities, Atlanta, Chicago, Los Angeles, all saying the same thing: something is happening, it's happening everywhere, nobody knows what it is.
 
 One segment from a station in Dallas showed cell phone footage of a man in a Walmart parking lot eating raw ground beef out of the package, standing upright, methodical, his face blank. The anchors cut away from it quickly. Nobody commented on it. It was just one more piece of the montage of wrongness, and at the time I didn't realize it was the most important thing they'd shown all night.
 
-The global scope was the only real news, and it was staggering if you stopped to think about it. I didn't. At fifteen, "worldwide" is a word on a map. Three blocks is where you live.
+The global scope was the only real news, if you stopped to think about it. I didn't. At fifteen, "worldwide" is a word on a map. Three blocks is where you live.
 
 I switched to Reddit. The front page was already a disaster. A megathread on r/all — "What is happening? Reports of mass behavioral changes worldwide" — had 30,000 upvotes and climbing. I scrolled. It was the same report over and over: *My neighbor is standing in his yard and won't respond. There are people outside who aren't moving. I saw someone get chased and then they just stopped and joined them.* Identical accounts from Portland and Houston and London and Lagos, ten thousand variations on the same three sentences.
 
-A few posts were different. Stranger, harder to process. Someone in rural Oregon described affected individuals "gathering around a cattle trough and drinking from it like animals." A woman in suburban Atlanta posted that the man standing in her cul-de-sac had walked to her bird feeder, pulled out the seed tray, and eaten the contents, then gone back to standing. A man in rural Kentucky wrote that an affected person had broken through his kitchen window at 3 AM — not stumbled into it, not walked through an open door, but punched through the glass and climbed in over the sink and eaten everything in the refrigerator and then left through the same window. "It wasn't random," he wrote. "It was like he was looking for something." This one was downvoted. People didn't want it. It didn't fit the standing-still narrative, the passive narrative, the "just avoid them and they leave you alone" narrative that everyone was building because that narrative was the comfortable one. I scrolled past it too. I shouldn't have.
+A few posts were different. Stranger, harder to process. Someone in rural Oregon described affected individuals "gathering around a cattle trough and drinking from it like animals." A woman in suburban Atlanta posted that the man standing in her cul-de-sac had walked to her bird feeder, pulled out the seed tray, and eaten the contents, then gone back to standing. A man in rural Kentucky wrote that an affected person had broken through his kitchen window at 3 AM — not stumbled into it, not walked through an open door, but punched through the glass and climbed in over the sink and eaten everything in the refrigerator and then left through the same window. "It wasn't random," he wrote. "It was like he was looking for something." This one was downvoted to nothing. I scrolled past it too. I shouldn't have.
 
-The conspiracy theories were growing like mold. In the first two hundred comments I counted: Chinese bioweapon, Russian bioweapon, 5G activation, Bill Gates depopulation agenda, punishment from God for gay marriage, punishment from God for not allowing gay marriage, nanobots in the water supply, leaked government experiment, mass formation psychosis, aliens, something about immigrants, something about Elon Musk, and — this one I remember because it was all caps — "THIS IS WHAT HAPPENS WHEN YOU LET THEM TAKE THE GUNS." Everyone was explaining the thing they didn't understand by blaming the people they already hated. Nobody was describing what was actually happening because nobody knew what was actually happening, so they described their fears instead and called it information.
+The conspiracy theories were growing like mold. In the first two hundred comments I counted: Chinese bioweapon, Russian bioweapon, 5G activation, Bill Gates depopulation agenda, punishment from God for gay marriage, punishment from God for not allowing gay marriage, nanobots in the water supply, leaked government experiment, mass formation psychosis, aliens, something about immigrants, something about Elon Musk, and — this one I remember because it was all caps — "THIS IS WHAT HAPPENS WHEN YOU LET THEM TAKE THE GUNS." Everyone was explaining the thing they didn't understand by blaming the people they already hated.
 
 This is what people do when the world stops making sense: they fill it in with whatever was already in their heads. A blank coloring book, everyone with their own crayons.
 
-I wasn't any different. I had my own coloring book and my own crayons, and they were all labeled with things I'd absorbed from movies and games and late-night Wikipedia spirals. Some kind of virus, I figured. A fast-acting neurological thing. Prion disease, maybe, or a weaponized pathogen. The affected people were sick. They were confused. They'd be disoriented for a while and then the CDC would figure it out and there'd be a vaccine or a treatment and the news cycle would move on. That was my framework: this is a medical emergency, it's scary but temporary, the adults with the degrees and the hazmat suits will handle it. Shelter in place meant wait it out. The system was overwhelmed but the system was still there.
+I wasn't any different. I had my own coloring book and my own crayons. They were all labeled with things I'd absorbed from movies, games, late-night Wikipedia spirals. Some kind of virus, I figured. A fast-acting neurological thing. Prion disease, maybe, or a weaponized pathogen. The affected people were sick. They were confused. They'd be disoriented for a while and then the CDC would figure it out and there'd be a vaccine or a treatment and the news cycle would move on. Shelter in place meant wait it out. The system was overwhelmed but the system was still there.
 
 I held onto that framework for about thirty-six more hours. It was wrong in every particular, but it was comfortable, and comfort is the thing you give up last.
 
@@ -71,7 +71,7 @@ I didn't find anything useful. I went back to my game.
 
 Twenty minutes later I heard gunshots.
 
-Not close. Maybe a mile, maybe more, past Highway 21 toward the interstate. But distinct: the flat crack of a handgun, rapid, five or six shots. Then nothing. Then, from a different direction, more: a heavier sound, a rifle, three deliberate pops. In Arkansas you hear guns. Hunting season, target practice, someone shooting a copperhead in their yard. It's background noise. But this wasn't the right pattern. Hunting rifles are spaced: one shot, pause, one shot. Target practice is rhythmic. This was urgent. This was someone shooting at something they were afraid of, which is a different sound entirely, and I knew the difference even though I'd never consciously thought about it before.
+A mile off, maybe more, past Highway 21 toward the interstate. But distinct: the flat crack of a handgun, rapid, five or six shots. Then nothing. Then, from a different direction, more: a heavier sound, a rifle, three deliberate pops. In Arkansas you hear guns. Hunting season, target practice, someone shooting a copperhead in their yard. It's background noise. But this wasn't the right pattern. Hunting rifles are spaced: one shot, pause, one shot. Target practice is rhythmic. This was somebody shooting at a thing they were afraid of. I had never once thought about the difference. I knew it anyway.
 
 My brain went straight to the movies. Barricade the doors. Find weapons. Head for the roof. Shoot anything that shuffles. That's the playbook for this, right? That's what you do when the sick people start walking around and the government says shelter in place. You board up and hold out and eventually the National Guard rolls in with Humvees and bullhorns. I'd seen this movie. Everybody's seen this movie.
 
@@ -81,7 +81,7 @@ I paused the game. I went to the kitchen window. Our trailer faces the gravel dr
 
 The gunshots didn't repeat. The dogs eventually stopped: not wound down, not tapered off. Stopped. All of them, within a few seconds of each other, mid-bark, as if something had arrived at their end of the park that was worse than whatever they'd been barking at.
 
-The silence after was a different kind of silence. The hair on my arms stood up, all of it, at once, and my stomach turned over slow and heavy. I stood at the kitchen window and didn't move and barely breathed. I couldn't have told you what I was afraid of. But my body knew.
+The hair on my arms stood up, all of it, at once. My stomach turned over slow and heavy. I stood at the kitchen window, didn't move, barely breathed. I couldn't have told you what I was afraid of.
 
 I went back to the couch.
 
@@ -89,7 +89,7 @@ On my desk, under the Doritos bag, was last month's issue of *Popular Science*. 
 
 I should not have forgotten about it.
 
-But that comes later. Right now it's 2 AM on a Saturday morning in October in Arkansas, and I'm falling asleep on a couch with a laptop on my chest and a mouth that tastes like Doritos, and outside, past the gravel lot and the dark tree line, the world is quietly ending, and I don't know yet.
+Right now it's 2 AM on a Saturday morning in October in Arkansas, I'm falling asleep on a couch with a laptop on my chest, my mouth tasting like Doritos, and outside, past the gravel lot and the dark tree line, the world is quietly ending, but I don't know yet.
 
 ---
 
@@ -100,7 +100,9 @@ She packs the lunch she won't eat.
 
 Turkey on wheat, an apple, a Diet Coke that will still be cold at four in the morning because the break room fridge runs too hard and nobody has ever called anyone about it. She puts it in the insulated bag with the broken zipper. She has been meaning to replace the bag for two years.
 
-The boy is on the couch. He has been on the couch since seven this morning, when he told her his stomach hurt in a voice she recognized from her own childhood, and she put her hand on his forehead and felt nothing and let him have it anyway, because it is October and he is fifteen and the fight would have cost more than the day was worth. The Sprite and the sleeve of Saltines are still on the counter where she lined them up. He has not touched either one. He has eaten most of a bag of Doritos.
+The boy is on the couch. He has been there since seven this morning, when he told her his stomach hurt in a voice she recognized from her own childhood. She put her hand on his forehead, felt nothing, then let him have it anyway. It is October, he is fifteen. The fight would have cost more than the day was worth.
+
+The Sprite and Saltines are still on the counter where she lined them up. He has not touched either one. He has eaten most of a bag of Doritos.
 
 She does not say anything about the Doritos.
 
@@ -108,7 +110,7 @@ She does not say anything about the Doritos.
 
 "I won't."
 
-They both know this is a lie. It is a small one. She has a list of things worth spending a Friday on and this is not on it.
+They both know this is a lie. It is a small one. She has a list of things worth spending a Friday on. This is not on it.
 
 She checks her phone before she puts it in her scrub pocket. Nothing from Kevin. There has been nothing from Kevin for a long time now, in a way that stopped being an event and became a fact, the way weather becomes a fact. Her sister has texted about Thanksgiving. She will answer at some point tonight, in the hour between two and three when the waiting room empties out and the world holds still.
 
@@ -122,13 +124,13 @@ She leaves at five forty-five because she is always early.
 
 ---
 
-The drive is fifteen minutes of dark. She listens to half of a podcast about a woman who disappeared in Missouri in 1994. She parks in the third row because the second row floods when it rains and it has been raining all week.
+The drive is fifteen minutes of dark. She listens to half of a podcast about a woman who disappeared in Missouri in 1994. She parks in the third row because the second row floods. It has been raining all week.
 
-The lot is normal. The doors are normal. The sliding doors open the way they have opened ten thousand times and she goes in past the sign about visiting hours and the sign about masks that nobody has updated since whenever, and she clocks in at 5:52.
+The lot is normal. The doors are normal. The sliding doors open the way they have opened ten thousand times. She goes in past the sign about visiting hours and the sign about masks that nobody has updated since whenever. She clocks in at 5:52.
 
-Friday nights have a shape. Nothing happens until nine. Between nine and midnight it is the drunk-and-disorderly hours, the closing-time fractures, the man who put his hand through a window and cannot explain why. After two it is the chest pains, the old people whose bodies choose the middle of the night to make an announcement. She has been doing this for fifteen years and four of them here, and the shape of a Friday is as familiar to her as the shape of her own kitchen.
+Friday nights have a shape. Nothing happens until nine. Between nine and midnight it is the drunk-and-disorderly hours, the closing-time fractures, the man who put his hand through a window and cannot explain why. After two it is the chest pains, the old people whose bodies choose the middle of the night to make an announcement. She has been doing this for fifteen years, four of them here. The shape of a Friday is as familiar to her as the shape of her own kitchen.
 
-She checks the board. Six patients, none of them interesting. Janelle tells her that Dr. Kemper has cut his hair and that it is a serious problem, and they look at Dr. Kemper across the department for slightly too long, and Janelle says *see*, and Delia says *I see it*, and that is the whole conversation and it takes ninety seconds and it is the last ordinary thing.
+She checks the board. Six patients, none of them interesting. Janelle tells her that Dr. Kemper has cut his hair and that it is a serious problem. They look at Dr. Kemper across the department for slightly too long, and Janelle says *see*, and Delia says *I see it*. That is the whole conversation. It takes ninety seconds. It is the last ordinary thing.
 
 She eats half the turkey sandwich at eleven, standing in the break room, reading her sister's text about whether anyone still likes the sweet potato thing with the marshmallows on it. She types *nate does* and then deletes it and types *i do* and sends that instead, because it is true and because it is easier.
 
@@ -138,11 +140,11 @@ The first ambulance comes in at eleven fourteen.
 
 The man on the gurney is grinning.
 
-The paramedic bringing him in is a kid named Ruiz who has worked this route for three years and has seen what there is to see, and Ruiz's hands are not steady on the rail. He says the call came in as a possible stroke. He says the guy was standing in his driveway. He says the guy has not stopped doing that since they picked him up, and he tips his chin at the man's face in a way that Delia will think about later, in the small amount of later she gets.
+The paramedic bringing him in is a kid named Ruiz who has worked this route for three years and has seen what there is to see. Ruiz's hands are not steady on the rail. He says the call came in as a possible stroke. He says the guy was standing in his driveway. He says the guy has not stopped doing that since they picked him up. He tips his chin at the man's face in a way that Delia will think about later, in the small amount of later she gets.
 
 The grin is too wide. It uses muscles that a smile does not use. The eyes above it are not participating.
 
-Delia has seen facial droop and she has seen seizure and she has seen the particular blankness of a man whose brain has been interrupted, and this is none of those. She reaches for a penlight because that is what you do, and somewhere underneath the part of her that is reaching for a penlight, something older is standing up very slowly and paying attention.
+Delia has seen facial droop and she has seen seizure and she has seen the particular blankness of a man whose brain has been interrupted. This is none of those. She reaches for a penlight because that is what you do. Somewhere underneath the part of her that is reaching for a penlight, something older is standing up very slowly and paying attention.
 
 "Sir, can you tell me your name?"
 
@@ -152,11 +154,11 @@ It is eleven fourteen at night.
 
 ---
 
-By midnight there are four more. By twelve-thirty the triage line is out the doors and the doors keep opening for it. Two of the new ones are grinning and three of them are not, and the three who are not are the ones screaming, and Delia understands with a clarity that arrives all at once and without any evidence at all that the screaming ones are the ones in trouble.
+By midnight there are four more. By twelve-thirty the triage line is out the doors and the doors keep opening for it. Two of the new ones are grinning and three are not, and the three who are not are screaming. Delia understands with a clarity that arrives all at once and without any evidence at all that it is the screamers who are in trouble.
 
 She does not know why she believes this. She will not get time to find out.
 
-The department goes wrong the way a wave goes over a wall: not all at once, but in one direction only, and faster than anyone standing there can revise their plan. Someone pulls a fire alarm. Someone else silences it. A woman in a Razorbacks sweatshirt stands up in the waiting room and starts to howl and does not stop, and two of the grinning ones turn their heads toward her together, and Delia is running before she has decided to.
+The department goes wrong the way a wave goes over a wall: not all at once, but in one direction only, and faster than anyone standing there can revise their plan. Someone pulls a fire alarm. Someone else silences it. A woman in a Razorbacks sweatshirt stands up in the waiting room and starts to howl and does not stop, and two of the grinning ones turn their heads toward her together. Delia is running before she has decided to.
 
 She is a nurse. The room is full of frightened people. Somebody has to not be.
 
@@ -168,7 +170,7 @@ She thinks, very clearly and in words, about the pasta in the refrigerator, and 
 
 It rings.
 
-Her heart is going hard. She knows exactly how hard. She has counted ten thousand pulses with two fingers on other people's wrists and she does not need to count her own to know that it is high and climbing, and that she has been awake for seventeen hours, and that the sertraline she has taken every morning for six years is doing something for her right now, though she has no way of knowing what and no reason to think about it.
+Her heart is going hard. She knows exactly how hard. She has counted ten thousand pulses with two fingers on other people's wrists. She does not need to count her own to know that it is high and climbing, and that she has been awake for seventeen hours, and that the sertraline she has taken every morning for six years is doing something for her right now, though she has no way of knowing what and no reason to think about it.
 
 It rings.
 
@@ -178,44 +180,42 @@ It rings a fourth time.
 
 *You've reached Delia Carver.* The stumble on the last name, still there, four years on. *Leave a message and I'll call you back.*
 
-She hangs up before the tone, because a voicemail would frighten him, and she has one more thing to do out there, and the department is full of people who are afraid.
+She hangs up before the tone, because a voicemail would frighten him. She has one more thing to do out there. The department is full of people who are afraid.
 
 She puts the phone back in her pocket. She puts her hand on the door.
 
 
 # Chapter 2: The View from the Window
 
-I woke up because the laptop was overheating on my chest and the fan was making a noise like a small animal dying. The screen had gone to sleep. The game was paused. Sunlight was coming through the living room blinds in those horizontal stripes that mean mid-morning, and I lay there for a minute in that groggy state where you know you fell asleep somewhere you weren't supposed to, and my first thought was: *Mom's going to be annoyed about the couch.*
+I woke up because the laptop was overheating on my chest and the fan was making a noise like a small animal dying. The screen had gone to sleep. The game was paused. Sunlight was coming through the living room blinds in those horizontal stripes that mean mid-morning. I lay there for a minute in that groggy state where you know you fell asleep somewhere you weren't supposed to. My first thought was: *Mom's going to be annoyed about the couch.*
 
 My second thought was: *Mom's not here.*
 
-I sat up. The trailer had that specific quality it gets when no one else has been in it for a while. Still. But it was more than that: the trailer felt wrong. My mom's presence is what makes this place a home instead of a metal box. Her coffee mug on the counter. Her reading glasses on the arm of the chair. All of those things were still there, but they were artifacts now. Evidence of a person who should be here and wasn't.
+I sat up. The trailer had that specific quality it gets when nobody else has been in it for a while. Her coffee mug on the counter. Her reading glasses on the arm of the chair. All of it still there, and all of it artifacts now.
 
-The Sprite she'd left me was warm on the counter. The Saltines were still in their sleeve, lined up neat next to the Sprite because that's how she does things. She arranges. She lines things up for me before she goes. I looked at them sitting there and something behind my ribs contracted, and I had to look away.
+The Sprite she'd left me was warm on the counter. The Saltines were still in their sleeve, lined up neat next to the Sprite because that's how she does things. She arranges. She lines things up for me before she goes. I looked at them sitting there and something behind my ribs contracted. I had to look away.
 
-She should be here. That was the whole thought. A kid standing in a kitchen at 9:42 in the morning understanding that "should" doesn't mean anything anymore.
+She should have been home by seven. That was the whole thought. It was 9:42 in the morning, and *should* had stopped meaning anything.
 
 Her keys weren't on the hook by the door.
-
-She should have been home by seven. It was 9:42.
 
 My phone had one thing on it that wasn't news.
 
 **Missed call — Mom — 12:51 AM.**
 
-No voicemail. Four rings and then nothing, in the middle of a twelve-hour shift, from a woman who did not call me from work. That was a rule. Calling from work meant something had happened, and she had decided a long time ago that I was not going to be made to think something had happened unless something had.
+No voicemail. Four rings and then nothing, in the middle of a twelve-hour shift, from a woman who did not call me from work. That was a rule. Calling from work meant something had happened. She had decided a long time ago that I was not going to be made to think something had happened unless something had.
 
 I looked at it for a second and then I did what I did with everything else that morning, which was file it under the version I wanted. She'd had a minute. She'd thought of me. She'd come home and tell me about it.
 
-I have gone back to those four digits more often than to anything else I saw that week, and I did not understand one thing about them until Day Thirty-Nine.
+I have gone back to those four digits more often than to anything else I saw that week.
 
-I called her. Straight to voicemail. Her voicemail message is the one she recorded four years ago, and she says her name wrong — "You've reached Delia Carver" — except she stumbles on "Carver" because she'd only had the name back for six months after the divorce and it still felt new in her mouth. I've heard this voicemail probably three hundred times. I never mentioned the stumble.
+I called her. Straight to voicemail. Her voicemail message is the one she recorded four years ago. "You've reached Delia Carver" — except she stumbles on "Carver," because she'd only had the name back for six months after the divorce and it still felt new in her mouth. I've heard this voicemail probably three hundred times. I never mentioned the stumble.
 
 I called again. Voicemail.
 
 I texted: **u ok? still at work?**
 
-I put the phone down and went to the kitchen. Cereal. Frosted Mini-Wheats, same box as last night. I ate standing at the counter because I didn't want to go back to the couch: the couch was where Last Night Nate lived and I needed to be the version of myself who eats breakfast at the counter like a functioning person.
+I put the phone down and went to the kitchen. Cereal. Frosted Mini-Wheats, same box as last night. I ate standing at the counter because I didn't want to go back to the couch: the couch was where Last Night Nate lived. I needed to be the version of myself who eats breakfast at the counter like a functioning person.
 
 ---
 
@@ -225,15 +225,9 @@ Local news, continuous coverage. The morning team looked like they'd been called
 
 "The crisis has now been reported in over forty countries." Great. What crisis? "Authorities worldwide are urging calm." Wonderful. Calm about what?
 
-They cut to a reporter standing in front of a hospital in Little Rock. Behind her, the parking lot was full and there were people milling around the entrance in a way that looked wrong but that I couldn't articulate yet. She was saying something about "overwhelmed emergency departments" and "unprecedented patient volume" and then the camera shifted slightly and in the background, behind a parked ambulance, I saw two people standing perfectly still while everyone else moved around them. They were facing the camera. They weren't blinking. The reporter didn't notice them. The camera cut away.
+They cut to a reporter standing in front of a hospital in Little Rock. Behind her, the parking lot was full. People were milling around the entrance in a way that looked wrong but that I couldn't articulate yet. She was saying something about "overwhelmed emergency departments" and "unprecedented patient volume" and then the camera shifted slightly and in the background, behind a parked ambulance, I saw two people standing perfectly still while everyone else moved around them. They were facing the camera. They weren't blinking. The reporter didn't notice them. The camera cut away.
 
-I needed a word for them. My brain kept reaching for *zombie* — because that's the movie, that's the framework, that's the thing you've been trained to think when people start acting wrong. But they weren't zombies. Zombies are dead. Zombies rot. Zombies shamble and moan and you shoot them in the head and they fall down. Mr. Pembrook wasn't dead. He was drinking from a garden hose and standing in the sun and his body was working fine. Whatever was wrong with him wasn't decay. It was replacement. Something had moved in behind his eyes and the person who used to live there had moved out, or been evicted, or been absorbed into whatever was running the place now.
-
-They'd *turned.* Turned from what they'd always been into something I didn't understand. That was the word that stuck. Not "infected" — infection implies a body fighting back, immune response, fever, the war between self and invader. There was no war. Pembrook wasn't fighting anything. He'd just. Turned. The way a key turns in a lock. The way a page turns. One thing on one side, something else on the other, and no going back.
-
-The Turned. I didn't decide on it. It just became the word, the way all the right words become words. By being more accurate than the alternatives and refusing to leave.
-
-I stood there with my cereal and watched the TV and had the feeling you get when you're playing a game and you've just uncovered a section of the map and the fog of war has pulled back and what's underneath is worse than what you imagined, but also somehow less dramatic: not a massed army, just a landscape that's subtly, fundamentally wrong.
+I stood there with my cereal and watched the TV and felt the map get bigger and worse. Not a massed army. Just a landscape that was subtly, fundamentally wrong.
 
 ---
 
@@ -241,25 +235,33 @@ From the kitchen window I could see across the gravel drive to the other units. 
 
 Mr. Pembrook was standing in his lot.
 
-Mr. Pembrook lived three units down, a retired mail carrier, sixty-something, drank Busch Light on his steps and had opinions about the park management that he shared with anyone who came within range. My mom called him "harmless" in a tone that meant she'd considered the alternatives. Every morning he came out in his green terrycloth bathrobe, the one that was missing the belt, to get his mail or just stand there with a cigarette and squint at the sky like he was deciding whether to approve of the weather.
+Mr. Pembrook lived two units down, a retired mail carrier, sixty-something, drank Busch Light on his steps and had opinions about the park management that he shared with anyone who came within range. My mom called him "harmless" in a tone that meant she'd considered the alternatives. Every morning he came out in his green terrycloth bathrobe, the one that was missing the belt, to get his mail or just stand there with a cigarette and squint at the sky like he was deciding whether to approve of the weather.
 
-He was wearing the bathrobe now. Nothing else: just the robe, open, no shirt, no undershirt, nothing beneath it. He was standing in the gravel between his trailer and the next one, in the sunniest part of the lot: the one spot where the morning light came between the two units without shadow. I want to be clear about this because it mattered and I noticed: Mr. Pembrook was standing outside in October with his bathrobe hanging open and he was completely exposed, and it was not something he would ever have done: not because he was modest but because Mr. Pembrook was a man with a very specific sense of what was and wasn't acceptable in a public space. Standing naked in the lot was not acceptable. The fact that he was doing it anyway meant that the part of him that knew the difference was gone.
+He was wearing the bathrobe now. Nothing else: just the robe, open, no shirt, no undershirt, nothing beneath it. He was standing in the gravel between his trailer and the next one, in the sunniest part of the lot: the one spot where the morning light came between the two units without shadow. Earl Pembrook once knocked on our door at nine in the morning to tell my mother that a man across the drive was cutting his grass without a shirt on and that there were *children* in this park. He was standing in the gravel in October with the robe hanging open and everything showing.
 
-He was just standing there. Not getting his mail. Not smoking. Both hands at his sides. Facing the drive. Not moving. The bathrobe flapped a little in the breeze and he didn't reach for it.
+The part of him that knew the difference was gone.
+
+He was just standing there. Not getting his mail. Not smoking. Both hands at his sides, facing the drive. The bathrobe flapped a little in the breeze and he didn't reach for it.
 
 I watched him for maybe a minute, chewing cereal, waiting for him to do something. He didn't do anything. My first thought was that he was sick. Whatever was overwhelming the hospital had gotten to Pembrook. Some kind of neurological thing, a fugue state, maybe a stroke. He'd stand there for a while and then he'd snap out of it or collapse, and when the ambulances started running again someone would take him to Johnson Regional and they'd figure out what was wrong. That was the frame I put around it: a sick old man in a bathrobe. Temporary. Fixable.
 
-But there was evidence around him that he'd done something during the night. The spigot on the side of his trailer was dripping: not broken-dripping, turned-on-and-not-quite-closed dripping. There was a wet streak on the gravel below it. And his garbage can, which had been upright by his steps yesterday, was on its side, the bag torn open, contents scattered. It could have been raccoons. We got raccoons sometimes. But the bag wasn't shredded the way raccoons shred things. It was pulled open from the top, the way a person would open it, and some of the contents were missing and others were spread across the gravel as if someone had sorted through them. I noticed this. I didn't understand it yet.
+But there was evidence around him that he'd done something during the night. The spigot on the side of his trailer was dripping: not broken-dripping, turned-on-and-not-quite-closed dripping. There was a wet streak on the gravel below it. And his garbage can, which had been upright by his steps yesterday, was on its side, the bag torn open, contents scattered. It could have been raccoons. We got them sometimes. But the bag wasn't shredded the way raccoons shred things. It had been pulled open from the top, the way a person does it. Some of the contents were missing, others spread across the gravel as if someone had sorted through them. I noticed this. I didn't understand it yet.
 
-The lot across from his: empty. The Garcias' truck was gone. They'd left, or they were already at work when it started, or something else. Two units down from Pembrook, Mrs. Watts's door was closed, curtains drawn. Sienna Okafor's place, two lots over from ours: porch light on, no movement. The laundry building at the park entrance: door ajar, lights off. Highway 21 beyond it: nothing.
+I needed a word for them. My brain kept reaching for *zombie* — because that's the movie, that's the framework, that's the thing you've been trained to think when people start acting wrong. But they weren't zombies. Zombies are dead. Zombies rot. Zombies shamble and moan and you shoot them in the head and they fall down. Mr. Pembrook wasn't dead. He was standing in the sunniest part of the lot and his body was working fine. He had gotten himself water in the night. He had gone through his own garbage and sorted it. Whatever was wrong with him wasn't decay. Something had moved in behind his eyes.
+
+They'd *turned.* Turned from what they'd always been into something I didn't understand. Not "infected" — infection implies a body fighting back, immune response, fever, the war between self and invader. There was no war. Pembrook wasn't fighting anything. He'd just. Turned. The way a key turns in a lock. The way a page turns. One thing on one side, something else on the other, and no going back.
+
+The Turned. I didn't decide on it. It just wouldn't leave.
+
+The lot across from his: empty. The Garcias' truck was gone. They'd left, or they were already at work when it started, or something else. Next door to us, Mrs. Watts's door was closed, curtains drawn. Sienna Okafor's place, two lots over from ours: porch light on, no movement. The laundry building at the park entrance: door ajar, lights off. Highway 21 beyond it: nothing.
 
 I stood at the window and catalogued all of this without knowing I was cataloguing it. In *Civ*, the beginning of every playthrough is the same: you have one settler, one warrior, and a circle of visible terrain surrounded by fog of war. Everything outside that circle is unknown. The first thing you do — always, before you build, before you commit to anything — is remove the fog. You explore. You figure out what's around you. Because committing before you understand the map is how you lose the game in fifty turns.
 
-I wasn't consciously applying this. I was eating cereal and looking out a window. But part of me was already doing it: noting anomalies, filing them, building a picture from fragments. The fog was pulling back, and what was underneath was very wrong, and I was the only one looking.
+I wasn't consciously applying this. I was eating cereal and looking out a window.
 
-My lower back was killing me. I'd been standing at the window for over an hour, which doesn't sound like much except that I weigh a hundred and eighty pounds and my body is not designed for sustained anything: not standing, not walking, not sitting in one position. I shifted. I leaned against the counter.
+My lower back was killing me. I'd been standing at the window for over an hour, which doesn't sound like much except that I weigh a hundred and ninety-five pounds and my body is not designed for sustained anything: not standing, not walking, not sitting in one position. I shifted. I leaned against the counter.
 
-I needed to pee but I didn't want to leave the window, leaving meant losing data, and the bathroom has no window, and being in a room where I couldn't see outside had become terrifying. I held it for another twenty minutes and then gave up because biology beats strategy every time. Forty-five seconds in the bathroom and my heart was hammering the whole time. When I got back to the window nothing had changed, but the relief was physical. I hated that I needed a window this much already.
+I needed to pee but I didn't want to leave the window. Leaving meant losing data. The bathroom has no window, and being in a room where I couldn't see outside had become terrifying. I held it for another twenty minutes and then gave up because biology beats strategy every time. Forty-five seconds in the bathroom and my heart was hammering the whole time. When I got back to the window nothing had changed, but the relief was physical. I hated that I needed a window this much already.
 
 ---
 
@@ -271,7 +273,7 @@ Someone had posted cell phone video from what looked like a suburb in Ohio, a wo
 
 The news sites were worse. Not because the servers were failing but because the reporters had nothing new to say and were required to keep saying it. CNN had updated its main article six times. Each update was longer and less informative than the last, bulked out with quotes from officials saying "we're monitoring the situation" in increasingly creative ways. The pattern was global: same reports from every continent, same behavioral descriptions, same total absence of explanation. The world's entire information infrastructure was functioning perfectly, and the information it was transmitting was: *We don't know. We don't know. We don't know.*
 
-I am not a person who panics. I want to be clear about this because I think people imagine that when something bad happens, everyone either panics or doesn't, and the people who don't are brave and the people who do are weak. That's not how it works. I didn't panic because panicking wasn't what my body wanted to do. My body wanted to sit and gather information and wait for the picture to clarify, because that's what my body always wants to do. I am built for observation the way some people are built for action. In normal life this looks like laziness. In a crisis it still looks like laziness.
+I am not a person who panics. Not because I'm brave. Panicking isn't what my body wants to do. My body wants to sit and gather information and wait for the picture to clarify. In normal life this looks like laziness. In a crisis it still looks like laziness.
 
 But I was scared. I was scared the way you get scared when you're watching a loading bar stuck at 83% and you know something's wrong but you can't figure out what. My mom wasn't home. My mom was always home by seven.
 
@@ -279,7 +281,7 @@ And there was the thought I wasn't letting myself think. The one that sat at the
 
 She was probably one of them. The math said so. An ER nurse on the night it started, in the building that was already on diversion before midnight. Probably.
 
-But probably isn't certainly. And I held onto that gap — the space between "probably" and "definitely" — like a ledge with my fingers slipping off it. She could have gotten out. She could have locked herself in a supply closet. She was smart and she was calm and she'd spent four years managing emergencies in that building and she knew every exit and every closet and every room with a lock. She could have made it. I didn't believe she had. But I hadn't seen her turn, and until I saw it, the door stayed open. A crack. Enough to breathe through.
+But probably isn't certainly. And I held onto that gap like a ledge with my fingers slipping off it. She could have gotten out. She could have locked herself in a supply closet. She was smart. She was calm. She'd spent four years managing emergencies in that building and she knew every exit, every closet, every room with a lock. She could have made it. I didn't believe she had. But I hadn't seen her turn, and until I saw it, the door stayed open. A crack. Enough to breathe through.
 
 I tried her one more time. Voicemail.
 
@@ -291,37 +293,33 @@ At 2:15 my phone buzzed hard: an emergency alert, the kind that overrides Do Not
 
 I checked the locks. Front door. Locked, already locked, Mom always locks it. Back door. Locked. The windows were the cheap crank kind that barely sealed when they were closed; I cranked them tight. I closed the blinds in the bedroom and bathroom. In the living room I left them cracked just enough to see the drive.
 
-I sat on the couch. The TV was still running its loop. Mr. Pembrook was still in his lot. The afternoon light was going flat and grey.
-
-Then I noticed something that made my stomach clench. A figure I didn't recognize had come in off Highway 21 and was standing near the laundry building, and over the course of an hour it had drifted closer. Not toward me specifically. Toward this end of the park, toward the row of trailers where mine was. And I thought about what I'd been observing all day: how they oriented toward sound, how their heads tracked noise. The TV had been on for hours. It wasn't loud — my mom kept the volume low because the walls are thin and she was considerate about that — but it was the only sound in the park besides the wind and the occasional creak of siding. In this silence, even a low murmur of newscasters carried.
-
-I turned it off. The click of the power button was the loudest thing in the trailer. The screen went dark and the silence rushed in like water filling a hole, and I sat there in the quiet and felt the absence of the one thing that had been connecting me to a world where people still talked and explained and tried to make sense of things. The TV had been a tether. Cutting it was the first time I chose the world outside the window over the world I wanted to still be living in.
-
-The stranger by the laundry building stopped drifting. After a few minutes she turned and walked back toward the entrance. I couldn't prove causation. But I didn't turn the TV on again.
-
-And the trailer was doing the thing again: the wrongness that had nothing to do with the Turned and everything to do with absence. My mom should have been asleep in her bedroom by now, blackout curtains drawn, white noise machine running. Instead: nobody to be quiet for. Her bedroom door was open and the bed was made. She'd made it Friday morning before her shift and no one had touched it since. It looked like a display bed. A bed nobody sleeps in.
-
-I was fifteen years old and alone in a trailer and the world outside was broken and the world inside was empty. Old enough to understand what was happening. Not old enough to do anything about it.
-
----
+I sat on the couch. The TV was still running its loop. Mr. Pembrook was still in his lot. The light was going flat and grey.
 
 The afternoon passed. The TV stopped looping and started getting worse.
 
-By 2 PM the local anchors were gone. Replaced by a national feed pulling in footage from everywhere. Most of it was the same: empty streets, Turned standing in clusters, the eerie synchronization of their movements. But some of it was different, and the different stuff was what stuck.
+By four o'clock the local anchors were gone. Replaced by a national feed pulling in footage from everywhere. Most of it was the same: empty streets, Turned standing in clusters, the eerie synchronization of their movements. But some of it was different, and the different stuff was what stuck.
 
 A traffic camera in Houston showed a group of Turned gathered around a fire hydrant that had been knocked open: one of them crouching, face in the stream of water, drinking. Not cupping their hands. Not bending to a fountain. Drinking the way an animal drinks, face-down, sustained. The anchor talked over it without mentioning it, as if the footage was just B-roll and the drinking wasn't the point. A news helicopter in Phoenix filmed what appeared to be Turned inside a grocery store. Visible through the shattered front windows, moving between aisles, pulling things off shelves and consuming them standing up. The helicopter footage ran for maybe forty seconds before they cut away to an expert panel that had nothing to say.
 
-I was watching. I was building a picture I didn't want to see. They drank. They ate. They were not statues. They were not frozen. They were something. Organisms. Things with needs. The standing, the stillness, the blank faces. That was their resting state, their default. But they had other states. They got thirsty. They got hungry. They maintained themselves.
+I was building a picture I didn't want. They drank. They ate. The standing was a resting state, and a resting state means there are other ones.
 
 Mr. Pembrook had moved. Not far. He'd drifted about ten feet from his previous position and was now closer to the spigot on the side of his trailer. As I watched, he reached out and turned the handle. Water ran. He bent to it, put his mouth to the stream, and drank for about fifteen seconds. Then he turned the handle back — not all the way, leaving it dripping — and returned to his position. The whole sequence was mechanical, purposeful, utterly without the self-consciousness that a human being would bring to the act of drinking from a garden hose in their front yard in an open bathrobe. He needed water. He got water. He went back to waiting.
 
 I'd been telling myself they were deteriorating. Confused, disoriented, running on fumes. They'd wander around for a day or two and then collapse, and the CDC or whoever would come through and clean it up. That was the comfortable version. The version where this was a medical crisis with a timeline and an ending.
 
-Pembrook at the spigot killed that version. This was the moment I understood, without having the language for it yet, that these things were not going to just stop. They were not going to stand there until they fell over. They were taking care of themselves, the way any living thing takes care of itself, and whatever was running them had figured out, already, within the first twenty-four hours, how to keep the machinery going.
+Pembrook at the spigot killed that version. Twenty-four hours in and it had already worked out plumbing.
 
 I ate Frosted Mini-Wheats and monitored the drive through the blinds and thought about this.
 
-At some point in the afternoon I heard more gunshots. Closer this time, maybe half a mile, the direction of the subdivisions down toward Highway 64. A burst of rapid handgun fire, then a gap, then two heavier rifle shots, then shouting that I could hear but not understand, and then nothing. The dogs at the far end of the park had been silent all day. They hadn't barked since last night, when they'd all stopped at once. I didn't see any dogs in the park. I didn't see any dogs anywhere. I tried not to think about what that meant.
+Then I noticed something that made my stomach clench. A figure I didn't recognize had come in off Highway 21 and was standing near the laundry building, and over the course of an hour it had drifted closer. Not toward me specifically. Toward this end of the park, toward the row of trailers where mine was. And I thought about what I'd been observing all day: how they oriented toward sound, how their heads tracked noise. The TV had been on for hours. It wasn't loud — my mom kept the volume low because the walls are thin — but it was the only sound in the park besides the wind and the occasional creak of siding. In this silence, even a low murmur of newscasters carried.
+
+I turned it off. The click of the power button was the loudest thing in the trailer. The screen went dark and the silence rushed in like water filling a hole. I sat there in the quiet and felt the absence of the one thing that had been connecting me to a world where people still talked and explained and tried to make sense of things.
+
+The stranger by the laundry building stopped drifting. After a few minutes she turned and walked back toward the entrance. I couldn't prove causation. But I didn't turn the TV on again.
+
+And the trailer was doing the thing again: the wrongness that had nothing to do with the Turned and everything to do with absence. My mom should have been asleep in her bedroom by now, blackout curtains drawn, white noise machine running. Instead: nobody to be quiet for. Her bedroom door was open and the bed was made. She'd made it Friday morning before her shift and no one had touched it since. It looked like a display bed.
+
+Later in the afternoon I heard more gunshots. Closer this time, maybe half a mile, the direction of the subdivisions down toward Highway 64. A burst of rapid handgun fire, then a gap, then two heavier rifle shots, then shouting that I could hear but not understand, and then nothing. The dogs at the far end of the park had been silent all day. They hadn't barked since last night, when they'd all stopped at once. I didn't see any dogs in the park. I didn't see any dogs anywhere. I tried not to think about what that meant.
 
 At 7 PM, with the light almost gone, I checked the news one more time. The FEMA website had posted an updated advisory:
 
@@ -331,7 +329,7 @@ At 7 PM, with the light almost gone, I checked the news one more time. The FEMA 
 
 I didn't figure it out that night. But I remembered it. And remembering it, later, kept me alive.
 
-The movie in my head was still running: the one where you board up, hold out, and the cavalry arrives. But the movie was starting to skip. In the movie, FEMA tells you to shelter in place because help is coming. They don't tell you to manage your stress level. In the movie, the sick people shamble and deteriorate and fall down eventually. They don't eat from gardens and drink from hoses and sort through garbage with the efficiency of someone who plans to be here next week. The movie was wrong. I didn't know how wrong yet.
+The movie in my head was still running: the one where you board up, hold out, and the cavalry arrives. But the movie was starting to skip. In the movie, FEMA tells you to shelter in place because help is coming. They don't tell you to manage your stress level. In the movie, the sick people shamble and deteriorate and fall down eventually. They don't eat off grocery shelves and drink from spigots and sort through garbage with the efficiency of someone who plans to be here next week. The movie was wrong. I didn't know how wrong yet.
 
 I ate the leftover pasta cold, standing at the kitchen counter in the dark. My mom's recipe. Garlic, tomatoes, the cheap pasta from Dollar General that she insists tastes the same as the expensive kind. She's right. It tasted like Tuesday. Four days ago. A different century.
 
@@ -350,11 +348,11 @@ The FEMA site had posted a new advisory at 4 AM. The crawl read: **AFFECTED INDI
 
 *Do not assume they will become incapacitated.* I read that three times. It meant: don't wait for them to fall over. It meant someone at FEMA had realized what I was starting to realize. That these things were eating and drinking and maintaining themselves, and waiting them out was not a plan.
 
-I'd slept in my mom's bed. Her room is at the back of the trailer, away from the drive, with the one window that faces the wooded hillside where nobody goes, that was tactical. I took her pillow because it smelled like her shampoo, the coconut kind from Dollar General, and that was sentimental and I'm not going to apologize for it.
+I'd slept in my mom's bed. Her room is at the back of the trailer, away from the drive, with the one window that faces the wooded hillside where nobody goes, that was tactical. I took her pillow because it smelled like her shampoo, the coconut kind from Dollar General. That was sentimental and I'm not going to apologize for it.
 
-The trailer was worse in the morning. Not structurally worse: the same thin walls, the same vinyl floor, the same countertop with the burn mark from when I put a hot pan down without a trivet and she didn't yell at me, just looked at the mark and sighed and said, "Well, now it has character." All of that was still there. But the systems that made it a home were unwinding. The coffee maker hadn't run because nobody set it. The bathroom smelled like my soap, not hers. Her reading glasses were on the arm of the chair at the exact angle she'd left them, and they would stay at that angle forever now, or until I moved them, and either option felt like a violation.
+The trailer was worse in the morning. Not structurally worse: the same thin walls, the same vinyl floor, the same countertop with the burn mark on it. I'd put a hot pan down without a trivet. She didn't yell. She looked at the mark and sighed and said, "Well, now it has character." All of that was still there. But the systems that made it a home were unwinding. The coffee maker hadn't run because nobody set it. The bathroom smelled like my soap, not hers. Her reading glasses were still on the arm of the chair, at the exact angle she'd left them. They would stay at that angle forever now, or until I moved them, and either option felt like a violation.
 
-The trailer was becoming a museum of Friday, October 23rd, the last day someone lived here instead of just surviving here, and every unchanged object was a timestamp marking the moment the world split.
+The trailer was becoming a museum of Friday, October 23rd.
 
 I ate cereal. I went to the window.
 
@@ -362,7 +360,7 @@ I ate cereal. I went to the window.
 
 Mr. Pembrook was in the same spot. I don't mean he'd gone inside and come back out. I mean he had been standing in the gravel between his unit and the next one, in his open bathrobe, in the same position, for what was now approaching twenty hours. A human being does not stand in one place for twenty hours. I knew this. My brain tagged it and filed it in the box where I was keeping things that didn't make sense yet.
 
-The park had changed overnight. Two more figures had appeared. Strangers, nobody I recognized, standing near the laundry building at the park entrance. Same posture as Pembrook: still, hands at sides, facing inward. They'd come from Highway 21, maybe, drawn to the park as water is drawn to low ground. Three of them now, spaced across the park in a triangle that I didn't recognize as geometry yet but that some part of my brain was already noting.
+The park had changed overnight. Two more figures had appeared. Strangers, nobody I recognized, standing near the laundry building at the entrance. Same posture as Pembrook: still, hands at sides, facing inward. They'd come from Highway 21, maybe, drawn to the park as water is drawn to low ground. Three of them now, spaced across it in a triangle that I didn't recognize as geometry yet but that some part of my brain was already noting.
 
 I had my mom's bird-watching binoculars. She'd bought them three years ago during a brief and unsuccessful attempt to develop a hobby that wasn't work. They were good binoculars — 10x42, the kind that pull in a lot of light — and through them I could see details.
 
@@ -372,23 +370,23 @@ The two by the laundry building had the same quality. I panned the binoculars ac
 
 One other thing. All three of them, Pembrook and the two strangers, were facing the same direction. East. Toward the morning sun. Their faces were tilted up slightly, like people at a beach, and the sunlight was falling directly on their skin. As I watched over the next hour, they shifted. Not their positions: their orientation. As the sun moved, they turned with it. Not dramatically, not all at once. Just a slow, collective reorientation, like sunflowers on a time-lapse.
 
-I wrote this down in my notebook: *They face the sun. Don't know why.* I still don't know why. But Dr. Moss, when I eventually told her about it, put her pen down and stared at me for a long time and then said, "How early did you notice that?" and when I said "Day two," she said something under her breath that I think was "Jesus Christ" but might have been something else.
+I wrote this down in my notebook: *They face the sun. Don't know why.*
 
-I was removing the fog of war. I didn't like what was underneath.
+I was removing the fog of war.
 
 I panned the binoculars across the park. Slow. Methodical. Taking inventory.
 
-One of the strangers by the laundry building had moved. Not far. She'd drifted maybe twenty feet toward the Garcias' empty trailer, and she was crouched. Not sitting. Crouched low over something on the ground. I focused.
+One of the strangers by the laundry building had moved. She'd drifted maybe twenty feet toward the Garcias' empty trailer. She was crouched, low over something on the ground. I focused.
 
 She was eating.
 
-The Garcias had a garden: a small one, three raised beds along the side of their unit, tomatoes and peppers mostly, the kind of thing you grow when you're trying to save money on groceries. The plants were still producing in late October, the last ragged tomatoes hanging on the vine. The woman was pulling them off and eating them whole: not biting, not chewing with any apparent process, just putting them into her mouth and working her jaw. Green ones, ripe ones, it didn't matter. She ate methodically, without pleasure or haste, the way a machine processes fuel. When the tomatoes were gone she moved to the pepper plants and ate those too. Then she stood up, turned, and walked back to her position near the laundry building. Resumed standing. The whole thing had taken about four minutes.
+The Garcias had a garden: a small one, three raised beds along the side of their unit, tomatoes and peppers mostly, the kind of thing you grow when you're trying to save money on groceries. The plants were still producing in late October, the last ragged tomatoes hanging on the vine. The woman was pulling them off and eating them whole: not biting, not chewing with any apparent process, just putting them into her mouth and working her jaw. Green ones, ripe ones, it didn't matter. She ate methodically, without pleasure or haste, the way a machine processes fuel. When they were gone she moved to the pepper plants and ate those too. Then she stood up, turned, and walked back to her position near the laundry building. Resumed standing. The whole thing had taken about four minutes.
 
-But the way she'd moved to the garden was different from Pembrook's drift. She'd approached low, almost crouching, with the directness of a predator approaching a food source. Something purposeful, acquisitive. And her shoes. She'd been wearing shoes at the laundry building. Now they were off, placed neatly on the curb, side by side. The neatness was worse than the barefoot.
+She hadn't drifted over there the way Pembrook drifted. She'd come at it low and direct, the way you go at a thing you mean to have. And her shoes. She'd been wearing shoes at the laundry building. Now they were off, placed neatly on the curb, side by side. The neatness was worse than the barefoot.
 
 They weren't statues. They were organisms with needs. They ate, they drank, and between the eating and drinking they stood in their positions and waited. Waited for us.
 
-The fact that they ate was the part that scared me most. A thing that eats plans to keep going. A thing that plans to keep going is not going to stop.
+A thing that eats plans to keep going. A thing that plans to keep going is not going to stop.
 
 ---
 
@@ -398,21 +396,21 @@ Ricky was mid-twenties, worked at the Tyson plant, drove a black F-150 with a Co
 
 All three Turned moved at once.
 
-Not toward Ricky. Toward the sound. Their heads swiveled in unison, smooth, tracking, the way a security camera follows motion. Then they began walking. Toward the truck. Not fast. The same steady, unhurried pace, maybe two miles an hour, that I would come to understand was their default when unstimulated. They conserve. They don't waste movement.
+Not toward Ricky. Toward the sound. Their heads swiveled in unison, smooth, tracking, the way a security camera follows motion. Then they began walking. Toward the truck, at the same steady unhurried pace, maybe two miles an hour, that I would come to understand was their default when unstimulated. They conserve. They don't waste movement.
 
 Ricky saw them. He did what Ricky would do: he revved the engine, threw it in reverse, and peeled out of his lot in a spray of gravel. The truck fishtailed on the drive, straightened, and blew past the laundry building toward Highway 21. The two by the entrance didn't try to block him. They turned their heads and watched him go.
 
 He made it. He was gone. The three Turned stood in the positions they'd drifted to during their walk toward the noise, and after about a minute they drifted back to their original spots, like balloons returning to rest after a breeze.
 
-I stored this: they oriented toward noise. They moved toward it. They didn't pursue a fast-moving target. They returned to positions afterward.
+I wrote down four things and drew a box around the fourth one, which was that they went back.
 
-One more thing from that sequence. When the truck engine roared, before the Turned started walking, Pembrook's face changed. I had the binoculars on him and I saw it: a grin. Not a smile: a *grin*, sudden and wide and wrong, too many teeth, the corners of his mouth pulled back further than a mouth should go. It lasted maybe five seconds, from the moment the engine noise spiked to the moment Ricky's truck was already accelerating away. Then it faded. Smoothed back to the blank, the neutral, the nothing. It happened fast enough that I almost convinced myself I'd imagined it. I hadn't imagined it. I would see that grin again, much closer, much worse, in about two hours.
+One more thing from that sequence. When the truck engine roared, before the Turned started walking, Pembrook's face changed. I had the binoculars on him. I saw it: a grin. Not a smile: a *grin*, sudden and wide and wrong, too many teeth, the corners of his mouth pulled back further than a mouth should go. It lasted maybe five seconds, from the moment the engine noise spiked to the moment Ricky's truck was already accelerating away. Then it faded. Smoothed back to the blank, the neutral, the nothing. It happened fast enough that I almost convinced myself I'd imagined it. I hadn't imagined it. I would see that grin again, much closer, much worse, in about two hours.
 
 The next two hours were quiet. I watched the park through the binoculars and scrolled my phone between observations. The news sites were updating less frequently now — fewer reporters, fewer updates, the same information reshuffled — but social media was still churning. A video from Chicago had gone viral overnight: a group of Turned moving through what looked like an open-air market, pulling food from stalls, eating standing up. One of them carried a whole watermelon under its arm for about thirty seconds, then stopped, smashed it on the pavement, and crouched over the pieces. The video was forty seconds long and had eleven million views and the top comment was just "what the fuck" with two hundred thousand upvotes, which was about right.
 
 In the park, Mr. Pembrook had moved to the dumpster enclosure and was going through the communal garbage. I watched through the binoculars as he pulled out a trash bag, tore it open with both hands, and sorted through the contents. He ate something — I couldn't tell what, the angle was wrong — and discarded the rest.
 
-In the morning light, with the binoculars at full magnification, I noticed something about his skin that I hadn't seen the day before. On his face and forearms, the sun-exposed skin, there was a faint discoloration. Not bruising. Not sunburn. More like a stain under the surface, a dull greenish-grey that I might have mistaken for a trick of the light except that it was only on the parts of him that had been facing the sun. I didn't know what to do with that information so I wrote it down in my notebook and drew a circle around it, which is what I do when something seems important but I can't explain why. It didn't mean anything to me yet. It meant something to Dr. Moss, later, and what it meant was the worst news anyone had ever received, but I'm getting ahead of myself.
+In the morning light, with the binoculars at full magnification, I noticed something about his skin that I hadn't seen the day before. On his face and forearms, the sun-exposed skin, there was a faint discoloration. Not bruising. Not sunburn. More like a stain under the surface, a dull greenish-grey that I might have mistaken for a trick of the light except that it was only on the parts of him that had been facing the sun. I didn't know what to do with that information so I wrote it down in my notebook and drew a circle around it, which is what I do when something seems important but I can't explain why. It didn't mean anything to me yet.
 
 He walked back to his lot, that steady two-mile-an-hour pace, and resumed standing. The two by the laundry building hadn't moved.
 
@@ -420,15 +418,15 @@ They were on Day Two of existing, and they'd already figured out garbage.
 
 At one point, one of the strangers by the laundry building drifted toward Sienna Okafor's trailer: two lots over from mine, porch light still on, curtains drawn. The Turned walked to the edge of her lot, stopped, and stood there for maybe thirty seconds. Head tilted slightly, the way they tilt when they're processing something. Listening, maybe. Then it turned and drifted back to the laundry building, losing interest, returning to its position as if nothing had registered.
 
-Her curtains didn't move. I didn't know if she was in there. I knew her from school. Sienna Okafor, junior, ran the 400 and 800 for the Panthers, the kind of person who existed in a different atmospheric layer than I did. We'd never spoken. She was fast and visible and I was slow and furniture. Her family's blue Honda was gone and her porch light had been on for two days and I hoped she'd made it out. Out where, I didn't know. There was no "out" anymore. But the alternative was worse, so I hoped it anyway, and I noted the Turned's behavior, approached, assessed, lost interest, returned, and filed it with everything else. Another data point. Another person behind a wall who might or might not still be a person.
+Her curtains didn't move. I didn't know if she was in there. I knew her from school. Sienna Okafor, junior, ran the 400 and 800 for the Panthers, the kind of person who existed in a different atmospheric layer than I did. We'd never spoken. She was fast and visible. I was slow and furniture. Her family's blue Honda was gone. Her porch light had been on for two days. I hoped she'd made it out. Out where, I didn't know. There was no "out" anymore. But the alternative was worse, so I hoped it anyway. And I noted the Turned's behavior — approached, assessed, lost interest, returned — and filed it with everything else. Another data point. Another person behind a wall who might or might not still be a person.
 
 At around 10 AM, Lisa Anderson came out of her trailer.
 
 ---
 
-I was still operating on the zombie-movie framework. The one thing I thought I knew, the one thing every movie agrees on, is how it spreads: contact. Bites. Scratches. Bodily fluids. You get too close, they grab you, teeth or fingernails break skin, and that's it. Which meant that if you stayed behind walls and didn't let them touch you, you were safe. The walls were enough. The lock on the door was enough. Time was on your side because they were deteriorating and help was coming and as long as nobody got bit, everybody still inside their trailers was going to be fine.
+I was still operating on the zombie-movie framework. The one thing I thought I knew, the one thing every movie agrees on, is how it spreads: contact. Bites. Scratches. Bodily fluids. You get too close, they grab you, teeth or fingernails break skin, and that's it. Which meant walls. Which meant that as long as nobody got bit, everybody still inside their trailers was going to be fine.
 
-I was about to watch that framework collapse in three minutes.
+I was wrong about all of it.
 
 The Andersons lived four units from us, at the bend in the U where the drive curves. Terry and Lisa. He drove a delivery truck for a feed company. She worked the register at Family Dollar. They argued loudly enough that everyone in the park knew the shape of their marriage: the fights about money, the screen door banging when one of them walked out to cool down. My mom once told me, "People are doing their best, Nate. Sometimes their best is loud."
 
@@ -436,17 +434,17 @@ Terry had left yesterday. I'd heard the argument through the walls — not the w
 
 Lisa came out at 10 AM on Sunday morning. She was on the phone. I could see her lips moving, her free hand gesturing the way people gesture when they're arguing with someone who can't see them. She was pacing the small concrete pad in front of her door, three steps one way, three steps back, the phone pressed to her ear.
 
-She was loud. Not screaming: just upset, the kind of loud that comes from fear and frustration and twenty-four hours of not knowing where your husband is.
+She was loud. Not screaming: just upset, the kind of loud that comes from fear, from frustration, from twenty-four hours of not knowing where your husband is.
 
 Mr. Pembrook's head turned.
 
 The two by the laundry building oriented.
 
-I watched them begin to move, slow, steady, converging, and I felt something tighten in my throat and I pressed the binoculars harder against my face and I didn't look away.
+I watched them begin to move, slow, steady, converging. Something tightened in my throat. I pressed the binoculars harder against my face. I didn't look away.
 
 ---
 
-What happened next took about three minutes. I need to describe it carefully because getting it wrong could kill you.
+What happened next took about three minutes.
 
 The three Turned walked toward Lisa Anderson's lot. They spread: one down the drive, two angling between trailers on either side. Geometry. They cut off the exits from her lot, which had three ways out: the drive in front, and the gaps between her trailer and the ones on either side. By the time Lisa noticed them, two of the three gaps were closed.
 
@@ -458,23 +456,23 @@ Then Pembrook did something.
 
 He smiled.
 
-He smiled, but the smile was wrong. Too wide. Too many muscles, pulled back too far, showing too many teeth. Like a grin described to a thing that had never grinned before: all the mechanical components present but assembled by something that didn't understand what the expression meant. A lure. A thing shaped like reassurance that was the opposite of reassurance. The almost-rightness hit me through the binoculars like a physical force.
+He smiled, but the smile was wrong. Too wide. Too many muscles, pulled back too far, showing too many teeth. Like a grin described to a thing that had never grinned before: all the mechanical components present, assembled by something that did not know what the expression was for. A lure. The almost-rightness hit me through the binoculars like a physical force.
 
 Lisa screamed.
 
-She ran. Back through the gap that was still open, between her trailer and the empty unit behind it. She was in pajama pants and bare feet on gravel and she was running flat out, arms pumping, the phone flying out of her hand and skittering across the lot. The scream was continuous: not words, just the sound of a person whose fear has exceeded language.
+She ran. Back through the gap that was still open, between her trailer and the empty unit behind it. She was in pajama pants and bare feet on gravel. She was running flat out, arms pumping, the phone flying out of her hand and skittering across the lot. The scream was continuous: not words, just the sound of a person whose fear has exceeded language.
 
 The three Turned followed. Walking. Always walking. But more Turned were coming now. I could see them appearing between trailers, drawn by the scream. Two from the far end of the park. One from Highway 21. They materialized the way background characters appear in a game when you trigger an event. Suddenly present, as if they'd been waiting in the render distance.
 
-Lisa ran down the narrow strip of dead grass between the back row of trailers and the chain-link fence that separated the park from the tree line. She ran toward the dumpster enclosure at the end, and for a second I thought she'd go over the fence — it was four feet, chain-link, she could have climbed it — but there were two more on the other side. They'd come through the woods. The underbrush was thick enough to hide them and they'd been there, waiting or drawn by the noise, and now they were standing at the fence line, and the fence was not going to help.
+Lisa ran down the narrow strip of dead grass between the back row of trailers and the chain-link fence that separated the park from the tree line. She ran toward the dumpster enclosure at the end, and for a second I thought she'd go over it — four feet of chain-link, she could have climbed that — but there were two more on the other side. They'd come through the woods. The underbrush was thick enough to hide them and they'd been there, waiting or drawn by the noise, and now they were standing at the fence line, and the fence was not going to help.
 
-Lisa stopped. She was in the corner of the park. Dumpster enclosure on one side, fence on the other, six Turned closing from the drive side. No exit. She pressed her back against the dumpster enclosure and she was screaming and her bare feet were on cold gravel and I was standing at my window watching through binoculars and I could not help her and I knew I could not help her and I did not try.
+Lisa stopped. She was in the corner of the park. Dumpster enclosure on one side, fence on the other, six Turned closing from the drive side. No exit. She pressed her back against the dumpster enclosure. She was screaming. Her bare feet were on cold gravel. I was standing at my window watching through binoculars. I could not help her. I knew I could not help her. I did not try.
 
-I wasn't frozen. The calculation was instant: I was fifteen, a hundred and eighty pounds, couldn't run fifty yards without wheezing, six of them and one of me, forty feet of open gravel. If I opened my door I would die the same way she was about to die.
+I wasn't frozen. The calculation was instant: I was fifteen, a hundred and ninety-five pounds, couldn't run fifty yards without wheezing, six of them and one of me, forty feet of open gravel. If I opened my door I would die the same way she was about to die.
 
-The math said I couldn't help. The math was right. But the math also meant I didn't have to try, and I was already good at not-trying. I was a fat kid who couldn't run. I couldn't help. The logic was clean and I could stand behind it like a locked door.
+The logic was clean. I could stand behind it like a locked door.
 
-The Turned closed in. Not fast. Patient. The ones in front wore that grin. That wrong, wide, too-many-teeth grin that flickered across their faces like a signal, like a welcome sign in a language nobody alive spoke. The closer they got, the wider the grins got, and Lisa was shaking, her whole body vibrating, and the screaming had turned to a high, thin sound that wasn't screaming anymore, something more animal than that, and then,
+The Turned closed in. Not fast. Patient. The ones in front wore that grin. That wrong, wide, too-many-teeth grin that flickered across their faces like a signal, like a welcome sign in a language nobody alive spoke. The closer they got, the wider the grins got. Lisa was shaking, her whole body vibrating, and the screaming had turned to a high, thin sound that wasn't screaming anymore, something more animal than that, and then,
 
 She stopped.
 
@@ -484,11 +482,11 @@ And then the grin.
 
 It spread across Lisa Anderson's face the same way it had spread across Pembrook's. Too wide, too many teeth. It lasted maybe thirty seconds. Her eyes wide and fixed, her mouth stretched into something that looked like ecstasy if you'd never seen ecstasy. Then it faded. The grin receded to a flat line, then past it, to nothing.
 
-Lisa Anderson straightened up. As I watched, her hand drifted to the collar of her pajama top and tugged: a small, absent gesture, like loosening a tie that was too tight. The top slid off one shoulder. She didn't fix it. She walked, calmly, steadily, barefoot on the gravel, and left small red prints behind her. Her feet were cut from the running, torn on the rocks and broken glass she'd crossed at full sprint thirty seconds ago. She didn't notice. She didn't limp. The blood was just a fact about the gravel now, and she walked to where the nearest group of Turned was standing. She joined them. They reoriented. They faced the drive. After a minute the others drifted back to their positions, and the park was still again, and Lisa Anderson was standing in a lot in pajama pants and bare feet and the phone she'd dropped was still lying in the gravel by her front door, screen cracked.
+Lisa Anderson straightened up. As I watched, her hand drifted to the collar of her pajama top and tugged: a small, absent gesture, like loosening a tie that was too tight. The top slid off one shoulder. She didn't fix it. She walked, calmly, steadily, barefoot on the gravel, and left small red prints behind her. Her feet were cut from the running, torn on the rocks and broken glass she'd crossed at full sprint thirty seconds ago. She didn't notice. She didn't limp. The blood was just a fact about the gravel now. She walked to where the nearest group of Turned was standing. She joined them. They reoriented. They faced the drive. After a minute the others drifted back to their positions, and the park was still again, and Lisa Anderson was standing in a lot in pajama pants and bare feet and the phone she'd dropped was still lying in the gravel by her front door, screen cracked.
 
 It rang.
 
-The screen lit up. I could see it from my window: the bright rectangle on the grey gravel, buzzing, insistent. Terry calling back. Terry, an hour away in Fort Smith or broken down on the highway or already gone, calling his wife's phone because she'd been on the line with him when she screamed and the call dropped and he was trying to reach her and she was standing fifteen feet from the phone and she would never answer it again.
+The screen lit up. I could see it from my window: the bright rectangle on the grey gravel, buzzing, insistent. Terry calling back. Terry, an hour away in Fort Smith or broken down on the highway or already gone, calling his wife's phone because she'd been on the line with him when she screamed and the call dropped. He was trying to reach her. She was standing fifteen feet from the phone. She would never answer it again.
 
 It rang four times. Then it stopped. Then it rang again.
 
@@ -498,9 +496,11 @@ The phone stopped ringing. The screen went dark. Nobody picked it up.
 
 The grin. The smoothing. The blank.
 
-I would see it too many times. But the first time taught me what I was looking at: a recruitment. Something inviting people in, and the invitation looked like a smile, and the cost was everything you were.
+I would see it too many times.
 
-Nobody touched her. Nobody bit her. Nobody scratched her or bled on her or breathed on her. They just scared her enough, and the fear did the rest. Every zombie movie I'd ever seen was wrong. The walls didn't matter. The locks didn't matter. The thing that got you wasn't on the other side of the door. It was inside your own body, waiting for the right chemical signal.
+Nobody touched her. Nobody bit her. Nobody scratched her or bled on her or breathed on her.
+
+The thing that got you was not on the other side of the door.
 
 ---
 
@@ -508,17 +508,21 @@ I closed the blinds.
 
 I sat on the floor of the bathroom, smallest room, no windows, with my back against the tub and my knees pulled up and breathed.
 
-Here is what I knew: Pembrook was one of them. Lisa Anderson was one of them now too. She'd been fine until she wasn't, and the thing that changed her was running, screaming, being afraid. The Turned hadn't caught her. They'd *made* her afraid, and the fear itself was what changed her. The people who didn't panic. Ricky Sims drove out fast but he was angry-fast, not scared-fast, and he made it. Pembrook had been standing in his lot for a full day and nobody bothered him. Because he was already one of them, but the principle was the same. Calm equaled safe. Panic equaled gone.
+Here is what I knew.
+
+Ricky Sims went out of that park at forty miles an hour that morning and made it. Ricky was angry-fast, not scared-fast.
+
+Calm equalled safe. Panic equalled gone.
 
 And here is the other thing I knew, the thing that sat heavier: they ate. They drank. They foraged through garbage and tore tomatoes off vines and drank from garden hoses. They were not dying. They were not winding down. They were maintaining themselves with the mechanical persistence of something that intended to still be here tomorrow, and the day after that, and the day after that. Whatever this was, it wasn't a spasm. It wasn't a fever that would break. It was a new steady state, and the things outside my window were settling into it the way water settles into a basin, filling every available space, finding equilibrium, and staying.
 
-You couldn't wait this out. The movie was over: the one where you barricade and hold and the National Guard shows up on Day Five. These things weren't deteriorating. The walls were irrelevant when the thing that got you was your own adrenaline. And the cavalry was probably standing in a parking lot somewhere with blank faces, because the thing that turns you is the thing soldiers are trained to produce.
+The movie was over. And the cavalry was probably standing in a parking lot somewhere with blank faces, because the thing that turns you is the thing soldiers are trained to produce.
 
-And my mom — my mom who ran toward emergencies, who spent twelve hours in the loudest, most fear-saturated room in the county — my mom was almost certainly standing somewhere too. I could see it now. The ER filling up, the confusion, the screaming, the patients who weren't patients anymore, and her in the middle of it doing her job because that's what she does, and her heart rate climbing because that's what hearts do, and the line, whatever the line was, approaching. I could see it and I couldn't unsee it and I hated every frame.
+And my mom — my mom who ran toward emergencies, who spent twelve hours in the loudest, most fear-saturated room in the county — my mom was almost certainly standing somewhere too. I could see it now. The ER filling up, the confusion, the screaming, the patients who weren't patients anymore, and her in the middle of it doing her job because that's what she does, and her heart rate climbing because that's what hearts do, and the line, whatever the line was, approaching. I could see it. I couldn't unsee it. I hated every frame.
 
-But I didn't know. I hadn't seen it. And "probably" is not "definitely," and the crack between those two words was the only thing keeping me on the floor of a bathroom instead of somewhere worse. She was smart. She was calm under pressure in a way that four years of night-shift ER had built into her. Maybe that held. I didn't believe it. I held onto it anyway.
+But I didn't know. I hadn't seen it. And *probably* is not *definitely.* That was the only thing keeping me on the floor of a bathroom instead of somewhere worse. She was smart. She was calm under pressure in a way that four years of night-shift ER had built into her. Maybe that held. I didn't believe it. I held onto it anyway.
 
-One data point on the fear mechanism. Multiple observations on the biology. You can't draw a conclusion from one data point. But it was the start of a pattern I would spend the next six weeks filling in. Wrong, then less wrong, then less wrong again.
+Wrong, then less wrong, then less wrong again.
 
 I didn't go outside. I tried 911. I got a recording — "Due to an extremely high call volume, all operators are currently assisting other callers. Please remain on the line" — and I waited eight minutes and nobody came on. I hung up and tried again and waited eleven minutes and nobody came on. The dispatchers were either gone or triaging a crisis so far beyond one scared kid in a trailer park that my call was at the bottom of a list nobody was ever going to finish.
 
@@ -530,11 +534,11 @@ Somewhere past Highway 21, in the direction of the subdivisions down toward town
 
 The power went out at. I don't know. Late. The streetlight at the park entrance had been on all day, the one constant, the orange cone on the asphalt that meant the grid was still there, that somewhere a power plant was still running with people still at the controls. Then it flickered. Twice. And went dark.
 
-The trailer died around me. The furnace fan spun down. The refrigerator compressor shuddered and stopped. I hadn't realized it was still humming until it wasn't. The microwave clock went blank. The little green light on the smoke detector stayed on, running on its battery, and then it was just me and the dark and the silence that comes when the last machine stops pretending things are normal.
+The trailer died around me. The furnace fan spun down. The refrigerator compressor shuddered and stopped. I hadn't realized it was still humming until it wasn't. The microwave clock went blank. The little green light on the smoke detector stayed on, running on its battery, and then it was just me, the dark, the silence that comes when the last machine stops pretending things are normal.
 
 I checked my phone. Fourteen percent. No charger would work now. The cell signal was still there, one bar, flickering, but the battery was a countdown I couldn't stop. I turned the screen off and held the phone in my hand and felt it cooling and thought: *this is the last connection. When this dies, there's no more news, no more updates, no more voicemail from a number that won't answer. Just the window and the notebook and whatever I can figure out by watching.*
 
-I used the last of the battery to try Mom one more time. Voicemail. I didn't leave a message. I turned the phone off to save what was left, knowing I was saving it for nothing, knowing the call I was saving it for was never going to come.
+I used the last of the battery to try Mom one more time. Voicemail. I didn't leave a message. I turned the phone off to save what was left, knowing the call I was saving it for was never going to come.
 
 Then I sat in the dark and waited for something to happen, and at 10:47 that night something did.
 
@@ -549,9 +553,9 @@ The phone was down to nothing, the laptop was dead, the TV was off, I'd read eve
 
 I didn't understand half of it. I understood enough. The sympathetic nervous system ran on chemicals: epinephrine, norepinephrine, cortisol. Produced by the adrenal glands in response to perceived threat. The system was involuntary. You didn't choose to activate it any more than you chose to digest food. I read about beta-blockers. I read about the feedback loop between the amygdala and the hypothalamus: the cycle where fear triggers chemicals that trigger more fear.
 
-Epinephrine, norepinephrine, cortisol. I wrote all three in the notebook and then I sat there looking at them and thought, I am not writing those out every time. I am fifteen. So I crossed them out and wrote **stress juice**, which is not a medical term and which I have used in my own head ever since, and if a doctor ever reads this journal I would ask them to consider the circumstances.
+Epinephrine, norepinephrine, cortisol. I wrote all three in the notebook and then I sat there looking at them and thought, I am not writing those out every time. I am fifteen. So I crossed them out and wrote **stress juice**. It is not a medical term. I have used it in my own head ever since, and if a doctor ever reads this journal I would ask them to consider the circumstances.
 
-The other thing needed a name too, and it was harder, because the other thing didn't have a word yet. Not the chemicals. The part where the chemicals get you. Lisa Anderson stood on her own concrete step in her own front yard on a Sunday morning and the ground held her right up until it didn't. That is not a mechanism. A mechanism is a thing you can see. This was underneath, and it was under all of us, and every single person alive was standing on it and didn't know.
+The other thing needed a name too. It was harder, because the other thing didn't have a word yet. Not the chemicals. The part where the chemicals get you. Lisa Anderson stood on her own concrete step in her own front yard on a Sunday morning and the ground held her right up until it didn't. That is not a mechanism. A mechanism is a thing you can see. This was under all of us, and every single person alive was standing on it and didn't know.
 
 **The trapdoor.** That's what I wrote. That's what I've called it since.
 
@@ -565,47 +569,51 @@ The knock came at 10:47 PM. Three knocks. Front door. Polite.
 
 "Nate? Honey? Your mama asked me to check on you."
 
-Lisa Anderson's exact voice: the nasal quality, the stretched vowel in "mama." I had watched her turn thirteen hours ago. Whatever was on the porch was using her voice like a key against a lock.
+Lisa Anderson's exact voice — her throat, her nasal quality, the stretched vowel in "mama." I had watched her turn thirteen hours ago.
 
-"Nate, are you in there? I brought you some dinner."
+"I brought you some dinner."
 
-Lisa knew my mom worked at the hospital. Lisa had actually brought us food before. The organism had access to her memories and was rummaging through them like a drawer full of keys, trying each one, not understanding which lock it was standing in front of. It happened to pull two that fit, checking on the neighbor's kid, bringing food. Familiar voices activate the brain's reward pathways before the cortex can evaluate them. It wasn't trying to fool my thinking brain. It was reaching for the layer underneath.
+Lisa knew my mom worked at the hospital. Lisa had actually brought us food before. The organism had access to her memories and was rummaging through them like a drawer full of keys, trying each one, not understanding which lock it was standing in front of. It happened to pull two that fit, checking on the neighbor's kid, bringing food. It wasn't trying to fool my thinking brain. It was reaching for the layer underneath.
 
 Knowing this did not help.
 
 Then it stopped. Ten seconds of silence.
 
-When it came back, it wasn't Lisa's anymore.
+When it came back, the voice was still Lisa's. Everything it was doing with the voice had changed.
 
-"Nate? Baby? It's Mom. I'm home."
+"Nate? It's Mom. I'm home."
 
 ---
 
 I put my hand over my mouth and bit down hard enough to leave marks. The sound trying to come out of me would have carried through the walls.
 
-"I got off early. The roads were bad but I made it. Open the door, bud."
+"I'm on at six."
 
-It was perfect. The warmth. The tiredness underneath. The pause before "bud."
+It was not her voice. It could not be. The parts that make a voice one particular person's are in the throat and the sinuses, and those were Lisa Anderson's and would be until they rotted.
 
-"I brought Chick-fil-A. Come on, open up."
+It was an impression. The way somebody at a party does your boss — the voice is nothing like it and you know exactly who they mean before the sentence is finished. It had the warmth. It had the tiredness underneath. It had the exact place where my mother leaned on a word.
 
-She doesn't bring Chick-fil-A. She brings Whataburger. Mom turns left out of the Johnson Regional Medical Center parking lot, passes the Taco Bell, and a mile down hits the Whataburger. Patty melt with jalapeños and a Dr Pepper. Every time. The closest Chick-fil-A is twenty-five minutes away in Russellville. Lisa Anderson's commute, not Mom's. Lisa drove to Russellville for work. The organism was using Lisa's neural architecture to puppet Mom's voice, and Lisa's brain associated "bringing dinner home" with the Chick-fil-A she passed every day on 64. The organism didn't know the difference. It grabbed the strongest food-plus-homecoming association it could find and it grabbed the wrong woman's.
+You could hear both women at once. Lisa's throat, my mother's timing. My chest did not stop to sort out which was which. It heard the timing and stood up.
 
-Everything about it confirmed. The voice, the tiredness underneath, the pause before "bud." Nine pieces of evidence pointing one direction and one pointing the other way, and the nine were the ones I wanted.
+"I brought Chick-fil-A."
 
-A brain is a machine for finding the pattern it already expects. Mine went straight to work on the Chick-fil-A, looking for reasons it didn't matter, and it found several, and they were all reasonable. Maybe she stopped somewhere different. Maybe the Whataburger was closed. That is the whole of what the thing on the porch was counting on. It did not need to be convincing. It needed me to do the rest of the work myself, and I was already doing it.
+She doesn't bring Chick-fil-A. She brings Whataburger. Mom turns left out of the Johnson Regional Medical Center parking lot, passes the Taco Bell, and a mile down hits the Whataburger. Patty melt with jalapeños and a Dr Pepper. Every time. The closest Chick-fil-A is twenty-five minutes away in Russellville. Lisa Anderson's commute, not Mom's. Lisa drove to Russellville for work. The organism was building my mother out of Lisa's memory of her, and Lisa's brain associated "bringing dinner home" with the Chick-fil-A she passed every day on 64. The organism didn't know the difference. It grabbed the strongest food-plus-homecoming association it could find. It grabbed the wrong woman's.
 
-The only reason I didn't open the door was a fast food restaurant. The margin between surviving and not was the difference between a Whataburger and a Chick-fil-A. I am alive because an alien organism used the wrong woman's memory of a drive-through.
+Nine pieces of evidence pointing one way and one pointing the other, and the nine were the ones I wanted.
+
+A brain is a machine for finding the pattern it already expects. Mine went straight to work on the Chick-fil-A, looking for reasons it didn't matter. It found several. They were all reasonable. Maybe she stopped somewhere different. Maybe the Whataburger was closed. That is the whole of what the thing on the porch was counting on. It did not need to be convincing. It needed me to do the rest of the work myself. I was already doing it.
+
+I am alive because the thing on my porch used the wrong woman's memory of a drive-through.
 
 "Happy Friday, bud."
 
-Her exact voice. The inflection that rises on "Friday" and falls on "bud." I cried without making a sound. The thing on the porch said it again — "Happy Friday, bud" — and again — like a record skipping. It didn't understand that the reason the key fit was the same reason the door would never open.
+Not her voice. Her cadence — the rise on "Friday," the fall on "bud." Lisa had heard it across the gravel every Friday for years, the way you hear a neighbor's screen door. I cried without making a sound. The thing on the porch said it again — "Happy Friday, bud" — and again — like a record skipping. It didn't understand that the reason the key fit was the same reason the door would never open.
 
 Then Lisa's voice came back: the same warm tone, the same cadence, but the words were wrong.
 
 "Honey, did you remember to call Dr. Patel about the referral?"
 
-It said it exactly the way you'd say it standing in a kitchen doorway, car keys still in your hand, picking up a conversation from that morning. Lisa's voice. Lisa's inflection. But it wasn't for me. It was for her husband. It was a sentence from a Tuesday in September, or a Thursday in August: some ordinary night when Lisa came home and asked about something that mattered to their life and nobody else's. The organism had reached into the drawer again and grabbed something that felt like *coming home and talking to someone on the other side of a door*, and it didn't know the difference between a husband and a fifteen-year-old stranger.
+It said it exactly the way you'd say it standing in a kitchen doorway, car keys still in your hand, picking up a conversation from that morning. Lisa's voice. Lisa's inflection. But it wasn't for me. It was for her husband. It was a sentence from a Tuesday in September, or a Thursday in August: some ordinary night when Lisa came home and asked about something that mattered to their life and nobody else's.
 
 "The co-pay's going to be ridiculous if he's out of network."
 
@@ -617,23 +625,23 @@ I sat for another hour. Then I washed my hand. The bite was deep. Human mouths a
 
 I wrote in the notebook:
 
-*She used Mom's voice. They access memories. The mimicry isn't targeted. It's a handful of keys thrown at a lock. Some fit. Most don't. The insurance co-pay didn't fit. "Happy Friday, bud" fit so well it almost killed me. They find the thing you miss most by accident, mixed in with someone else's grocery list and dental appointments, and they put it on the other side of a door.*
+*It never had her voice. It had Lisa's voice doing my mother's timing, badly, and that was enough to get me to the door. They access memories. The mimicry isn't targeted. It's a handful of keys thrown at a lock. Some fit. Most don't. The insurance co-pay didn't fit. "Happy Friday, bud" fit so well it almost killed me. They find the thing you miss most by accident, mixed in with someone else's grocery list and dental appointments, and they put it on the other side of a door.*
 
-*I miss her so much I can't breathe and the thing that used her voice knows that.*
+*I miss her so much I can't breathe. It did not even have her voice and it still almost worked.*
 
-I did not sleep. My brain had the Knock on a loop and the loop had no off switch. Forty-five minutes of audio playing behind my eyes every time I closed them. Lisa's voice. Then Mom's voice. "Happy Friday, bud." Over and over. I tried to think about something else and my mind returned to the loop the way a compass needle returns to north.
+I did not sleep. My brain had the Knock on a loop and the loop had no off switch. Forty-five minutes of audio playing behind my eyes every time I closed them. Lisa's voice. Then Lisa's voice doing my mother. "Happy Friday, bud." Over and over. I tried to think about something else. My mind returned to the loop the way a compass needle returns to north.
 
-Around 3 AM I realized the loop itself was dangerous. Each replay dumped a little more stress juice into me. Chronic activation. The organism didn't need to scare me all at once. It could do it in installments. The Knock wasn't just an attempt to get me to open the door. It was a seed planted in a brain that couldn't stop replaying. My brain was doing its work for it, for free, in the dark.
+Around 3 AM I realized the loop itself was dangerous. Each replay dumped a little more stress juice into me. Chronic activation. The organism didn't need to scare me all at once. It could do it in installments. My brain was doing its work for it, for free, in the dark.
 
 I pressed my palms against my eyes and counted backward from a hundred by sevens. A cognitive interrupt: the kind of task that forces the prefrontal cortex to override the amygdala. It worked, partly. The loop dimmed to background noise. It didn't stop.
 
-Sometime before dawn I went under anyway, and I was in the hospital. Not visiting. Working. I was wearing my mom's scrubs and they fit, which was wrong, and I was walking the hallway toward the ER and the fluorescents were buzzing the way fluorescents do and everything was fine. Mom was at the nurses' station. She looked up and said "Happy Friday, bud" and I said "It's Sunday" and she said "No, honey, it's always Friday now" and smiled, and the smile was too wide, and I was awake.
+Sometime before dawn I went under anyway. I was in the hospital. Not visiting. Working. I was wearing my mom's scrubs and they fit, which was wrong, and I was walking the hallway toward the ER and the fluorescents were buzzing the way fluorescents do and everything was fine. Mom was at the nurses' station. She looked up and said "Happy Friday, bud" and I said "It's Sunday" and she said "No, honey, it's always Friday now" and smiled. The smile was too wide. I was awake.
 
-My heart was slamming. I could feel it in my throat, in my wrists, behind my eyes. I pressed my hand flat against my chest and counted: not breaths, heartbeats. One hundred and twelve, one hundred and eight, one hundred and four. I counted them down the way you'd count down a launch sequence, because somewhere in the part of my brain that was still working I understood that my heart rate was the thing that could kill me now, that the fear wasn't just fear anymore, it was the trapdoor, and the trapdoor was open, and I had to close it manually because the automatic systems had stopped being trustworthy.
+My heart was slamming. I could feel it in my throat, in my wrists, behind my eyes. I pressed my hand flat against my chest and counted: not breaths, heartbeats. One hundred and twelve, one hundred and eight, one hundred and four. I counted them down the way you'd count down a launch sequence, because somewhere in the part of my brain that was still working I understood that my heart rate was the thing that could kill me now, that the fear wasn't just fear anymore, it was the trapdoor, and the trapdoor was open. I had to close it manually, because the automatic systems had stopped being trustworthy.
 
 Ninety-six. Eighty-eight. Eighty-two.
 
-I sat there with my hand on my chest until the number felt safe, whatever safe meant, and I did not let myself close my eyes again.
+I sat there with my hand on my chest until the number felt safe, whatever safe meant. I did not let myself close my eyes again.
 
 ---
 
@@ -644,31 +652,29 @@ Day three. Monday. I was supposed to be in Mrs. Tillman's class making a poster 
 
 My hand was swollen where I'd bitten it. Red-streaked, hot to the touch. I cleaned it with dish soap and wrapped it in a clean sock. *Brunner & Suddarth* said untreated bite wounds progress to cellulitis in 24-48 hours. I needed antibiotics. I needed a world that still had pharmacies.
 
-I ate cold SpaghettiOs from the can and read more of the textbook. My hand throbbed. The fever made the words swim if I read too long, so I read in bursts. Ten minutes on, ten minutes staring at the ceiling.
+I ate cold SpaghettiOs from the can and read more of the textbook. My hand throbbed. The fever made the words swim if I went too long, so I read in bursts. Ten minutes on, ten minutes staring at the ceiling.
 
 I kept coming back to the window. Seventeen occupied lots in the park. Some of those people were still alive. I'd seen curtains move, heard a toilet flush through the thin walls. Each of us hiding alone. Each of us running out of food alone. Each of us watching alone.
 
-There's a concept in game theory called the prisoner's dilemma. I know about it from a 2 AM Wikipedia binge. Two prisoners, each deciding independently whether to cooperate or defect. If both cooperate, both get a decent outcome. If one defects while the other cooperates, the defector walks free and the cooperator gets the worst result. If both defect, both get a penalty.
+There's a thing in game theory called the prisoner's dilemma. I know about it from a 2 AM Wikipedia binge. Two people decide separately whether to trust each other, and if you run it once, the rational move is always to betray. Run it a hundred times with the same person and trust starts winning, because the future starts counting.
 
-The math is ugly. In a single round, the only rational move is to defect. Whatever the other player does, you're better off betraying. This is why it's a dilemma. Rationality leads to a worse outcome than trust would. The thing that changes the math is repetition. In an *iterated* prisoner's dilemma, the same players, over and over, cooperation becomes viable because the future matters. The winning strategy is called tit-for-tat: cooperate first, then mirror whatever the other player does, and forgive quickly. Trust built on repetition. The long game rewarding the risk of the first move.
+I was living inside the dilemma. Seventeen lots. Fewer prisoners every day, each making the calculation: risk contact or stay safe alone? In a single round, one encounter with a stranger, defecting is rational. But this wasn't a single round. We were all going to be here tomorrow, and the day after, and the day after that. The people who cooperated early would build the networks that kept them alive later. The people who stayed hidden would run out of food and medicine and watch-hours and die rational and alone.
 
-I was living inside the dilemma. Seventeen lots, seventeen prisoners, each making the calculation: risk contact or stay safe alone? In a single round, one encounter with a stranger, defecting is rational. But this wasn't a single round. We were all going to be here tomorrow, and the day after, and the day after that, and the people who cooperated early would build the networks that kept them alive later, and the people who stayed hidden would run out of food and medicine and watch-hours and die rational and alone.
-
-I couldn't solve it from the inside. I wrote it in the notebook and put a star next to it and the star didn't help.
+I couldn't solve it from the inside. I wrote it in the notebook and put a star next to it. The star didn't help.
 
 ---
 
 I watched the park. The Turned had multiplied. Eleven now, some familiar, some drifted in from Highway 21. They stood in a pattern that covered the exits: drive, gaps between trailers, the route to the road. A net.
 
-Two of the newer arrivals moved differently from the originals. Pembrook and Lisa stood like statues. Patient, still, conserving. These two were restless. They drifted between trailers with their heads moving, scanning, the posture of something searching for something specific. One of them stopped at the dumpster enclosure and pulled the lid up and went through it with a focus that wasn't the idle foraging I'd seen from Pembrook. This was directed. Purpose-driven. The body language of an organism running low on something it needed. I wrote it down and put a question mark next to it: *Different mode? Some of them are hungrier than others, or something else is driving the behavior.*
+Two of the newer arrivals moved differently from the originals. Pembrook and Lisa stood like statues. Patient, still, conserving. These two were restless. They drifted between trailers with their heads moving, scanning, the posture of a thing hunting for one particular item. One of them stopped at the dumpster enclosure and pulled the lid up and went through it with a focus that wasn't the idle foraging I'd seen from Pembrook. This was directed. Purpose-driven. The body language of an organism running low on something it needed. I wrote it down and put a question mark next to it: *Different mode? Some of them are hungrier than others, or something else is driving the behavior.*
 
 I started the list. At the top of a new page: **PLAYLIST.** Not because it was a playlist but because naming things makes them manageable.
 
 Column one: name. Column two: what they were doing when they turned. Column three: behavior after.
 
-Most entries said "unknown" in column two. I'd only witnessed one turning directly. But the pattern was there: everyone who turned was afraid. Everyone unafraid was untouched. Pastor Jim across Highway 21 walked between his house and the church every day and nothing happened to him. The variable wasn't location. It was something about the quality of his movement.
+Most entries said "unknown" in column two. I'd only witnessed one turning directly. But the pattern was there: everyone who turned was afraid. Everyone unafraid was untouched. Pastor Jim across Highway 21 walked between his house and the church every day and nothing happened to him. It was something about the quality of his movement.
 
-The textbook had given me the vocabulary. The observations had given me the pattern. What I didn't have was the threshold: the line between safe and gone. And I couldn't get it from a window.
+What I didn't have was the threshold. And I was not going to get it from a window.
 
 ---
 
@@ -684,13 +690,13 @@ What I did not account for: my weight on gravel is not quiet.
 
 Each step was a crunch. By twenty feet the Turned had oriented toward me. By thirty I saw a third one in the laundry building's shadow that I'd missed from the window. I should have turned back. I didn't, because I was fifteen and my ego was running my risk assessment.
 
-I made it to the ladder. I was breathing hard: not the distance but the weight. My heart was hammering in my ears and I was sweating despite the cold. Three Turned were walking toward me. That steady two miles an hour. And they were making a sound: a low vibrating drone, resonant in the chest. A summoning call. *Come here. Something's happening.*
+I made it to the ladder. I was breathing hard: not the distance but the weight. My heart was hammering in my ears. I was sweating despite the cold. Three Turned were walking toward me. That steady two miles an hour. And they were making a sound: a low vibrating drone, resonant in the chest. A summoning call. *Come here. Something's happening.*
 
-I ran. Gravel like gunshots under my feet. Knocked a propane tank: a clang like a bell. More of them appearing between trailers, drawn by the noise. I was a parade of panic, living proof that the thing they respond to is exactly the thing I was producing.
+I ran. Gravel like gunshots under my feet. Knocked a propane tank: a clang like a bell. More of them appearing between trailers, drawn by the noise. I was a parade of panic, producing the exact thing they come for.
 
 I couldn't reach my trailer. Two between me and it. I veered toward Henderson's place, saw the gap between skirting and ground, and my body threw itself flat before my brain gave permission.
 
-A hundred and eighty pounds of teenager diving for an eighteen-inch gap between vinyl skirting and gravel: the stomach hits first, because that's where the weight is. The impact compressed everything in my abdomen upward and I vomited. Instantly, violently, the cold SpaghettiOs from six hours ago coming up in a hot rush across the dead leaves and my own forearms. I didn't stop moving. You can vomit and crawl simultaneously; I learned this the way I learn everything, by doing it wrong in real time. The skirting's raw edge caught my back as I scraped under, a vinyl lip with an aluminum rail behind it, and I felt it open the skin along my shoulder blade in a line that was either three inches or six inches long; I couldn't tell and it didn't matter because I was under the trailer and nothing else mattered.
+A hundred and ninety-five pounds of teenager diving for an eighteen-inch gap between vinyl skirting and gravel: the stomach hits first, because that's where the weight is. The impact compressed everything in my abdomen upward. I vomited. Instantly, violently, the cold SpaghettiOs from six hours ago coming up in a hot rush across the dead leaves and my own forearms. I didn't stop moving. You can vomit and crawl simultaneously; I learned this the way I learn everything, by doing it wrong in real time. The skirting's raw edge caught my back as I scraped under, a vinyl lip with an aluminum rail behind it. I felt it open the skin along my shoulder blade in a line that was either three inches or six inches long; I couldn't tell and it didn't matter because I was under the trailer and nothing else mattered.
 
 ---
 
@@ -700,33 +706,33 @@ Eighteen inches of clearance. Face in dead leaves and mud and my own vomit, whic
 
 Through the lattice skirting I could see feet. Bare, shoed, standing in a loose cluster. Four, then six, then more. The drone continued for the first hour, drawing them in.
 
-At one point a face appeared at the gap in the skirting. Upside down. Someone bending to look. I pressed my face into the mud and stopped breathing and the face was there for ten seconds and then withdrew. They couldn't reach me. They didn't try to tear the skirting off. This was important data. In small numbers, they didn't dismantle structures. They herded, they waited, they applied pressure. But they didn't attack.
+At one point a face appeared at the gap in the skirting. Upside down. Someone bending to look. I pressed mine into the mud, stopped breathing. It was there for ten seconds and then withdrew. They couldn't reach me. They didn't try to tear the skirting off. They didn't dismantle structures. They herded, they waited, they applied pressure. But they didn't attack.
 
 I stored this.
 
-It got dark. Temperature dropped. Low forties. Mud soaked through my clothes. I started shaking so hard my teeth rattled. Something wet was spreading across my back: the cut from the skirting, or condensation dripping from the trailer's underside, or both. I couldn't see it and I couldn't reach it and I couldn't tell if the warmth was blood or the cold was water and after a while I stopped trying to distinguish them. The ground under me was wet too. Mud, certainly, but also something else, a sharper smell underneath the mud-smell, and I realized I was lying near what was probably a sewage line connection, and the wetness seeping through my shirt might be mud or might be something I was choosing not to name. My hand throbbed where I'd bitten it, the infection spreading its warmth into skin that was otherwise freezing, which was a horrible kind of irony: the only warm part of me was the part that was dying.
+It got dark. Temperature dropped. Low forties. Mud soaked through my clothes. I started shaking so hard my teeth rattled. Something wet was spreading across my back: the cut from the skirting, or condensation dripping from the trailer's underside, or both. I couldn't see it and I couldn't reach it and I couldn't tell if the warmth was blood or the cold was water and after a while I stopped trying to distinguish them. The ground under me was wet too. Mud, certainly, but also something else, a sharper smell underneath the mud-smell, and I realized I was lying near what was probably a sewage line connection, and the wetness seeping through my shirt might be mud or might be something I was choosing not to name. My hand throbbed where I'd bitten it, the infection spreading its warmth into skin that was otherwise freezing. The only warm part of me was the part that was dying.
 
-Sometime around hour three my thinking started to go sideways. Not panic, something quieter, more insidious. The cold and the dark and the immobility were doing something to my rational brain, loosening its grip. I started believing things I wanted to believe. Mom was fine. She'd locked herself in the supply closet at Johnson Regional, the one she'd pointed out to me once during a tour, the one with the deadbolt. She was in there right now with water and supplies and she was waiting for me. I was going to crawl out of here and walk home and she'd be there. The cavalry was coming. The National Guard was staging outside town, waiting for daylight. By morning there'd be Humvees on Highway 21 and people with bullhorns and someone would wrap me in a blanket. These weren't hopes. They were certainties: my brain manufacturing them with the same conviction it usually reserved for things I'd actually observed. The cold was killing my ability to tell the difference between what I wanted and what was real, and the things I wanted were flooding in through the gap.
+Sometime around hour three my thinking started to go sideways. Not panic, something quieter, more insidious. The cold and the dark and the immobility were doing something to my rational brain, loosening its grip. I started believing things I wanted to believe. Mom was fine. She'd locked herself in the supply closet at Johnson Regional, the one she'd pointed out to me once during a tour, the one with the deadbolt. She was in there right now with water and supplies. She was waiting for me. I was going to crawl out of here and walk home. She'd be there. The cavalry was coming. The National Guard was staging outside town, waiting for daylight. By morning there'd be Humvees on Highway 21 and people with bullhorns and someone would wrap me in a blanket. These weren't hopes. They were certainties: my brain manufacturing them with the same conviction it usually reserved for things I'd actually observed. The cold was killing my ability to tell the difference between what I wanted and what was real, and the things I wanted were flooding in through the gap.
 
-I caught myself. Not completely. You can't completely override a hypothermic, terrified brain. But enough to recognize what was happening: my rationality was failing, and the failure felt like comfort, and the comfort was a trap.
+I caught myself. Not completely — you can't completely override a hypothermic, terrified brain. Enough to notice that the comfort was a trap.
 
-I've gone over that gap a lot since, because it isn't a defect. Not knowing is a stressor. Sitting inside a question that has no answer runs your heart up the same as a noise in the dark does, except it doesn't stop. It keeps running for as long as the question stays open. So the brain closes it. It reaches for whatever material is lying around — a movie, a rumor, something your uncle said once — and it builds an answer, and the answer does not have to be true. It has to be *finished*. The moment it's finished, your pulse comes down.
+I've gone over that gap a lot since, because it isn't a defect. Not knowing is a stressor. Sitting inside a question that has no answer runs your heart up the same as a noise in the dark does, except it doesn't stop. It keeps running for as long as the question stays open. So the brain closes it. It reaches for whatever material is lying around — a movie, a rumor, something your uncle said once — and it builds an answer. The answer does not have to be true. It has to be *finished*. The moment it's finished, your pulse comes down.
 
 That is a survival system doing exactly what it was built for, and in every other emergency in the history of people it was right. You cannot function inside an open question, and functioning is what keeps you alive.
 
 Here it kills you twice. Once because the answer is wrong and you act on it. And once at the end, when the evidence gets through anyway, all at once, in your own front yard, with nothing built to absorb it.
 
-Everybody in that park had one by then. The National Guard is staging outside town. It's a virus and there'll be a shot for it. They only get you if they touch you. I had built three of them by Monday, and I was the one taking notes. Your own mind offers you a story that feels better than the truth, and you take it because the truth is mud and cold and the sound of something chewing in the dark.
+Everybody in that park had one by then. The National Guard is staging outside town. It's a virus and there'll be a shot for it. They only get you if they touch you. I had built three of them by Monday. I was the one taking notes. Your own mind offers you a story that feels better than the truth, and you take it because the truth is mud, cold, the sound of something chewing in the dark.
 
-I held onto the data. The notebook entries. The observations. Pembrook's face. Lisa's scream. I held onto them like handholds and didn't let the comfortable lies wash them away.
+So I held onto the data. The notebook entries. The observations. Pembrook's face. Lisa's scream. Handholds, and I did not let go of them.
 
 But the cold did something I didn't expect. It killed the panic. As hypothermia crept in, the fear receded. Fear and cold compete for the same energy, and cold wins. By hour five my emotional range had narrowed to a single point: *survive this minute.* Just mud and cold and the need to keep shaking because shaking meant my body was still trying.
 
 The Turned drifted away in ones and twos. By 2 AM the gravel was quiet.
 
-I crawled out. My muscles had locked. Every movement was clarifying pain. My back burned where the skirting had cut me, and my arms were cross-hatched with scratches from the gravel and the lattice frame, and the vomit had dried in my hair and on my forearms. I walked back to my trailer, not ran, *walked*, through the gap between the dumpster enclosure and the back fence. The gravel crunched and I went slow enough that each step was a single small sound, and no heads turned.
+I crawled out. My muscles had locked. Every movement was clarifying pain. My back burned where the skirting had cut me. My arms were cross-hatched with scratches from the gravel and the lattice frame. The vomit had dried in my hair and on my forearms. I walked back to my trailer, not ran, *walked*, through the gap between the dumpster enclosure and the back fence. The gravel crunched. I went slow enough that each step was a single small sound, and no heads turned.
 
-Cold shower in the dark. The mud ran off in grey rivulets. The water over the cut on my back made me hiss through my teeth. Blood and dirt and things I didn't want to identify swirled down the drain. I sat on the shower floor and shook.
+Cold shower in the dark. The mud ran off in grey rivulets. The water over the cut on my back made me hiss through my teeth. Blood, dirt, things I didn't want to identify swirled down the drain. I sat on the shower floor and shook.
 
 After, wrapped in every blanket I owned, sitting in the hallway with *Brunner & Suddarth* open on my knees, I wrote:
 
@@ -734,11 +740,17 @@ After, wrapped in every blanket I owned, sitting in the hallway with *Brunner & 
 
 *Don't go somewhere you haven't watched first. Don't assume empty means empty. Don't assume your body can do things it can't.*
 
-*But the real thing: when I was frozen and couldn't panic, they lost interest. When I walked slow in the dark, they ignored me. The state of my body is the variable. Not the location. Not the proximity. The body.*
+*Hands shaking too bad for this. Going to try anyway.*
 
-*Brunner & Suddarth chapter 6: "The stress response is mediated by the hypothalamic-pituitary-adrenal axis." The HPA axis. Three organs that decide whether you live or die based on chemical signals you can't consciously control. I am fifteen years old and I am alive because hypothermia accidentally suppressed my HPA axis. The textbook calls this "cold-induced sympatholytic effect." I call it the worst night of my life, and I learned more from it than from everything else combined.*
+*When I was too cold to be scared they walked past me. Twice. A face came down to the gap and looked at me and went away again. That has to mean something. It isn't where you are.*
 
-*My hand is bad. I need antibiotics. I need someone who knows what they're doing. I need Mom.*
+*It's something about you.*
+
+*B&S ch 6 — HPA axis. Three organs deciding whether you live, off signals you don't get a vote on. Textbook calls it cold-induced sympatholytic effect. I got saved by being too cold to be afraid of anything and I don't know yet what to do with that.*
+
+*My hand is bad.*
+
+*I need Mom.*
 ---
 
 
@@ -748,7 +760,7 @@ I woke on the hallway floor with a dead arm and a fever. The bite on my hand was
 
 I was at the kitchen window eating peanut butter from the jar when the back door opened.
 
-No knock. No warning. The handle turned and a girl was standing in the doorway with her hands raised, palms out. She was tall, lean, dark-skinned, hair pulled back in a knot, wearing track pants and a CLARKSVILLE PANTHERS hoodie. Her eyes were wide and her breath was fast but controlled. Scared, not panicking.
+No knock. No warning. The handle turned and a girl was standing in the doorway with her hands raised, palms out. She was tall, lean, dark-skinned, hair pulled back in a knot, wearing track pants and a CLARKSVILLE PANTHERS hoodie. Her eyes were wide. Her breath was fast but controlled. Scared, not panicking.
 
 "Don't scream," she whispered.
 
@@ -758,7 +770,7 @@ I was holding a spatula. I had grabbed it instinctively when the door opened, be
 
 "Yeah."
 
-My voice cracked. I'm being honest about everything in this journal, so: my voice cracked when a girl spoke to me on Day 4 of the apocalypse, because puberty doesn't pause for the end of the world.
+My voice cracked. My voice cracked when a girl spoke to me on Day 4 of the apocalypse, because puberty doesn't pause for the end of the world.
 
 She came in and closed the door. Quietly, pressing it shut so the latch didn't click. We looked at each other and neither of us knew what to say because there is no social protocol for meeting your neighbor during the extinction of the human species.
 
@@ -774,9 +786,9 @@ She came in and closed the door. Quietly, pressing it shut so the latch didn't c
 
 Sienna Okafor was seventeen. She ran the 400 and 800 for Clarksville High. State finals good, scholarship-talk good. Her parents had driven to Oklahoma City to get her brother Jaylen on Friday night. They hadn't come back.
 
-She'd done what I'd done: watched. But she'd watched with different eyes. She could read the Turned's gait, which ones had been athletes, which ones were new arrivals based on coordination changes. She saw transitions where I saw positions. We were the same instrument tuned to different frequencies.
+She'd done what I'd done: watched. But she'd watched with different eyes. She could read the Turned's gait, which ones had been athletes, which ones were new arrivals based on coordination changes. She saw transitions where I saw positions.
 
-She was also the most distractingly present person I had ever been in a room with. My brain, which had been functioning as a passable survival computer for four days, immediately downgraded to a calculator with a dead battery. She moved through my kitchen with the economy of someone who'd spent her life in motion and I kept losing my train of thought mid-sentence because she'd turn her head or shift her weight and some useless ancient part of my brain would say *hey notice this* and I'd forget what I was saying and have to start over and she'd look at me like she knew exactly what was happening and was choosing not to comment on it, which was worse.
+She was also the most distractingly present person I had ever been in a room with. My brain, which had been functioning as a passable survival computer for four days, immediately downgraded to a calculator with a dead battery. She moved through my kitchen with the economy of someone who'd spent her life in motion. I kept losing my train of thought mid-sentence, because she'd turn her head or shift her weight and some useless ancient part of my brain would say *hey notice this* and I'd forget what I was saying and have to start over and she'd look at me like she knew exactly what was happening and was choosing not to comment on it.
 
 I am fifteen. I have never been on a date or kissed anyone or had a conversation with a girl that lasted more than two minutes without me finding a reason to leave. There are monsters outside and my mother is missing and something I don't understand is turning people into blank-faced herding machines. None of it matters to the part of my brain that has noticed that Sienna Okafor has very nice collarbones. I would like that part of my brain to shut up. It will not shut up. I am going to ignore it and focus on survival and hope that nobody ever reads this paragraph.
 
@@ -788,9 +800,9 @@ She had supplies from a Dollar General run. First aid, batteries, canned food. A
 
 "That's what I've been —"
 
-"I know. I saw your notebook through the window. You're measuring the wrong things. You're tracking their positions. You should be tracking ours."
+"I know. I saw your notebook through the window. You're measuring the wrong things. Every page is their positions. Not one number on us."
 
-She was right. And she'd arrived at it faster than me from less information, which produced a feeling I recognized from game theory: discovering that your model of the board is incomplete. In the prisoner's dilemma, the first move is to cooperate. Sienna was my first cooperator. The smart play was obvious. It was also terrifying because cooperation meant proximity, and proximity meant she would see me clearly, and that was a threat that had nothing to do with the Turned.
+She was right, and she'd got there faster than me from less. Sienna was my first cooperator. The smart play was obvious. It was also terrifying, because cooperation meant proximity, and proximity meant she was going to see me clearly, and that was a threat that had nothing to do with the Turned.
 
 "Your hand," she said.
 
@@ -806,35 +818,41 @@ She wasn't wrong about this either and I hated it.
 
 ---
 
-We argued. About everything. She paced while we argued: three steps to the counter, three steps back, her hands adjusting things that didn't need adjusting, unable to have a disagreement while stationary. She wanted to leave. Find help, the National Guard, anyone with a plan. I wanted to stay and understand.
+We argued. About everything. She paced while she did it: three steps to the counter, three steps back, her hands adjusting things that didn't need adjusting, unable to have a disagreement while stationary. She wanted to leave. Find help, the National Guard, anyone with a plan. I wanted to stay and understand.
 
 "We can't just sit here," she said. "The food runs out, the power's failing, and there's eleven of them out there and the number is going up."
 
 "We leave and we die faster. You saw what happened to —"
 
-"I saw. I also saw Jim walking around like it's Sunday morning. Whatever keeps him safe, we need to figure it out, and we're not going to figure it out in your kitchen."
+"I saw. I also saw Jim walking around like it's Sunday morning. Whatever keeps him safe, we need to figure it out. Not in your kitchen."
 
 "I am figuring it out. The textbook —"
 
 "You've been *hiding.* There's a difference."
 
-That landed. I'd been on the wrong side of the line between observing and hiding for four days and calling it strategy.
+That landed. Four days of it, and I had been calling it strategy.
 
-But the landing didn't stick. I had a reflex for this: a well-practiced move that deflected the blow before it could bruise. I did it without thinking: *I'm a hundred and eighty pounds. I can't run. I'm fifteen. What am I supposed to do — waddle out there and reason with them?* The self-deprecation was instant and complete and it felt like honesty, because it *was* honest — I really was fat, I really couldn't run, I really was fifteen — and the fact that it was honest made it invisible as a defense. You can't argue with someone's accurate self-assessment. You can only watch them use it as a reason to stay still.
+It didn't stick. I had a move for this. I made it without thinking: *I'm a hundred and ninety-five pounds. I can't run. I'm fifteen. What am I supposed to do — waddle out there and reason with them?*
+
+Every word of that was true. You can only watch somebody use an accurate self-assessment as a reason to stay still.
 
 She saw it on my face and didn't apologize. I respected that even as I wanted to crawl under the sink.
 
-"I want to go back to the highway interchange," she said. "The military blockade. There were vehicles, equipment —"
+"I want to go back to the interchange," she said. "Where 21 meets the interstate. There was a checkpoint — barricades, Humvees, forty-some of them in uniform. I got close enough on Sunday to watch it from the treeline."
 
-"There were forty dead soldiers."
+The gunfire the first night. A mile off, past Highway 21, toward the interstate. I had written it down as *small arms, sustained, direction of I-40* and left it there, because there was nothing I could do with a sound.
 
-"There were forty *Turned* soldiers. And the vehicles they came in. Radios. Weapons. Medical supplies. We need those things."
+"So they're dead," I said.
+
+"They're *Turned.* Standing in the road in body armor." She let that sit. "One of them threw his rifle in the ditch and sat down on the guardrail with his hands on his head, and they walked past him like he was a mailbox. He was still sitting there when I left."
+
+I didn't say anything. I was already writing it down in my head.
+
+"And the vehicles they came in," she said. "Radios. Weapons. Medical supplies. We need those things."
 
 "The interchange is a concentration point. You said it yourself — the highways funnel —"
 
 "I said the perimeter collapsed. I didn't say the equipment disappeared."
-
-This was Sienna's blind spot, and I would see it again: she defaulted to action the way I defaulted to analysis. Her instinct when trapped was to move, and moving was the thing most likely to kill her. She knew this. She'd watched it kill soldiers. But her body was built for the 400-meter sprint, not for sitting in a kitchen with a fat kid arguing about risk assessment while the world ended outside.
 
 "Not yet," I said. "Not until we know more."
 
@@ -856,7 +874,7 @@ She told me about the soldiers. I wanted to hear this. Part of me, the part stil
 
 "Six Humvees, two trucks. They set up at the interchange. Floodlights, barriers. Maybe forty soldiers."
 
-Her hands were on the counter. I noticed they were shaking. She had stopped analyzing. This was memory, and it was costing her.
+Her hands were on the counter. I noticed they were shaking. She had stopped analyzing. This was memory. It was costing her.
 
 "They engaged. Short bursts, disciplined. The Turned kept coming. You can hit one and it flinches and keeps walking. But the shooting was turning the soldiers. One dropped his weapon and stood there. Then another. Then three more. The combat was spiking their stress past whatever the line is, and the more they fought, the faster they crossed it. Twenty minutes. Forty soldiers. Gone."
 
@@ -864,13 +882,15 @@ She paused. Looked at the counter.
 
 "The last one, a sergeant, he stopped shooting. Just stood there. Watched them walk toward him. And they walked right past him. He'd stopped fighting and they lost interest."
 
-I sat with this. The last thread snapped. Forty soldiers with training and weapons and discipline, and the weapons were worse than useless: the combat itself turned them. The cavalry wasn't late. The cavalry was already gone. Nobody was coming. The people most equipped to fight were the most vulnerable, because fighting was the trigger.
+I sat with this.
+
+The cavalry wasn't late. The cavalry was already gone.
 
 "That sergeant figured it out," I said. "Under fire, in real time, he figured out that fighting was the problem. That takes —" I didn't have a word for what that took. Something harder than courage. Abandoning every instinct you have in the moment when those instincts are loudest.
 
 Sienna was quiet for a while. Then she said something that had nothing to do with soldiers.
 
-"I can't sit still. You know that. I'm a runner. My whole life is about moving, about doing, about, and now the thing that kills people is the thing my body is built for. The activation, the adrenaline, the physical intensity. My strengths are all liabilities. Everything I'm good at is trying to kill me."
+"I can't sit still. You know that. I'm a runner, my whole life is moving, my whole life is — and now the thing that kills people is the thing my body is *for.* Like. My whole body. Everything I'm good at is trying to kill me."
 
 She said this without self-pity. Factually, with irritation. But underneath it I recognized something I'd felt from the opposite direction: the vertigo of discovering that the person you've been is the wrong person for the world you're in.
 
@@ -878,13 +898,11 @@ She said this without self-pity. Factually, with irritation. But underneath it I
 
 "It's not," she said. "Sitting still keeps you alive. It doesn't keep anyone else alive. You need to move eventually. You just need to figure out how to move without dying."
 
-This was the beginning of us. Not the way I wanted it to be, but the way that actually mattered: two people with opposite broken pieces figuring out that the breaks fit together.
-
 I handed her the blood pressure cuff.
 
 "Test yourself," I said.
 
-She strapped it on. Heart rate: 82. Blood pressure: 126/80. Higher than mine. The athlete's resting rate should have been lower than the couch potato's, but stress heart rate and resting heart rate are different systems, and Sienna was carrying a weight I wasn't: Jaylen, her parents, the fury of a body caged.
+She strapped it on. Heart rate: 96. Blood pressure: 126/80. Higher than mine. The athlete's resting rate should have been lower than the couch potato's, but stress heart rate and resting heart rate are different systems. Sienna was carrying a weight I wasn't: Jaylen, her parents, the fury of a body caged.
 
 "We need to get that down," I said.
 
@@ -902,15 +920,15 @@ Outside, the sun was going down. The Turned shifted their positions in that slow
 
 ---
 
-We stayed up long into the night. I'm not going to narrate the whole conversation because some things are worth more as memories than as transcripts, but I want you to know it happened.
+We stayed up long into the night.
 
-I talked about my mom. Not the ER nurse on night shift during the outbreak, not the probability calculation I'd been running since Saturday morning. The version where she lines up Saltines next to a Sprite before she leaves. Where she stumbles over her own last name on a voicemail and I never mention it. I told Sienna about the fears I'd been carrying. That the world was going to stay like this, that the systems weren't coming back, that every strategy I could think of ended in a timeline I couldn't survive alone. I told her this because that is what a strategist does when the map runs out: he names the dark squares so they stop being infinite.
+I talked about my mom. Not the ER nurse on night shift during the outbreak, not the probability calculation I'd been running since Saturday morning. The version where she lines up Saltines next to a Sprite before she leaves. Where she stumbles over her own last name on a voicemail and I never mention it. I told Sienna about the fears I'd been carrying. That the world was going to stay like this, that the systems weren't coming back, that every strategy I could think of ended in a timeline I couldn't survive alone.
 
-She talked about Jaylen. The dinosaur quizzes. How he'd correct her with this gravity that only seven-year-olds can pull off, like the relative size of a Giganotosaurus was the most important fact in the universe. She talked about her parents and the drive to Oklahoma City and how she'd told her mom to text when they got there and her mom hadn't texted. She talked about running. How the 400-meter was her event because it was the perfect distance, long enough to require strategy but short enough to require fury, and how everything she'd built her life around was now the thing most likely to kill her. She said this without self-pity, the same way she said everything, but her hands were wrapped around her mug and they were tight.
+She talked about Jaylen. The dinosaur quizzes. She talked about her parents and the drive to Oklahoma City and how she'd told her mom to text when they got there and her mom hadn't texted. She talked about running. How the 400-meter was her event because it was the perfect distance, long enough to require strategy but short enough to require fury, and how everything she'd built her life around was now the thing most likely to kill her. She said it the way she said everything, but her hands were wrapped around her mug. They were tight.
 
-We drank Nesquik mixed with canned evaporated milk, because that was what was left in the cabinet and neither of us wanted water. It was too sweet and slightly gritty and we both drank it slowly, not because it was good but because drinking it slowly meant the conversation lasted longer, and the conversation was the first interruption in the isolation either of us had felt in days, and we were not ready for it to end.
+We drank Nesquik mixed with canned evaporated milk, because that was what was left in the cabinet and neither of us wanted water. It was too sweet and slightly gritty. We both drank it slowly, not because it was good but because drinking it slowly meant the conversation lasted longer.
 
-I'm not going to tell you what time we finally stopped talking. When we did, the trailer was less empty than it had been since Friday, and that's worth recording even if I can't measure it.
+When we finally stopped, the trailer was less empty than it had been since Friday.
 
 She took the couch. I took the hallway floor: my spot now, no windows, the narrowest part of the trailer where the walls were close enough to touch both sides. I lay there listening to the trailer settle and to the new sound layered over it: another person breathing.
 
@@ -923,13 +941,73 @@ Tomorrow we would cross Highway 21.
 
 # Chapter 7: The Pattern
 
-We crossed Highway 21 at 7:15 AM on a Wednesday in late October, which is not a sentence I expected to describe as the bravest thing I'd ever done.
+We crossed Highway 21 at 7:15 AM on a Wednesday in late October.
 
 Sienna had lain on the couch with her shoes on and her eyes open, watching the ceiling, while I took the hallway floor again because the hallway was the spot I'd claimed through repeated misery and at this point it felt like territory. I'd given her the blanket from my mom's bed. She didn't argue. Athletes know when to conserve.
 
-I was wearing my only clean clothes: a pair of gym shorts and a Clarksville Panthers t-shirt two sizes too small that my mom had bought at a school fundraiser. Everything else I owned was in a garbage bag by the back door: the jeans and hoodie from the night under Henderson's trailer, still stiff with dried mud and vomit and whatever else had soaked into them from the ground. I'd tried to wash them in the sink. The stains faded but didn't leave. The smell faded but didn't leave. I threw them away eventually. Some things don't come clean.
+I was wearing my only clean clothes: a pair of gym shorts and a Clarksville Panthers t-shirt two sizes too small that my mom had bought at a school fundraiser. Everything else I owned was in a garbage bag by the back door: the jeans and hoodie from the night under Henderson's trailer, still stiff with dried mud, vomit, whatever else had soaked into them from the ground. I'd tried to wash them in the sink. The stains faded but didn't leave. The smell faded but didn't leave. I threw them away eventually.
 
-Two hundred yards. My back door to Jim's church. In the old world, four minutes. We stood at the back door and breathed. Sienna counted, four in, hold four, out six, her voice doing more for my heart rate than any technique I'd read about. My hand throbbed in its sock bandage. The fever was low but present, a warmth behind my eyes that made everything slightly unreal.
+---
+
+Two hundred yards. My back door to Jim's church. In the old world, four minutes.
+
+I had spent most of the night doing arithmetic on it. Six Turned in the lot, positions logged. Gravel from the step to the fence line, then dead grass, then the shoulder, then the asphalt. The asphalt was the part I kept coming back to. Forty feet of open road with nothing on it in either direction, no cover, no cars, and my body moving across it at whatever speed my body could produce, which was not a speed anybody would describe as evasive.
+
+"You're doing it again," Sienna said, from the couch, without turning her head.
+
+"Doing what."
+
+"The thing where you plan a route you've already planned."
+
+I stopped, because she was right.
+
+I got the blood pressure cuff off the counter. Hers — she'd brought it, along with the observation that I'd been tracking everything in the world except the two of us. I sat down on the hallway floor and started fitting it to my arm.
+
+"What are you doing."
+
+"A number going in. I've got the resting one from yesterday. If I get one now and one on the other side, that's a before and after. Otherwise it's an anecdote."
+
+She sat up.
+
+"Nate. Put it down."
+
+"It's one minute—"
+
+"Put it down." She swung her feet onto the floor. "You take that number ninety seconds before you walk out that door and it is going to be higher than you want it to be, and then you're going to sit there knowing it, and then you're going to take it again to see if it came down, and it will have gone up, because you took it." She held her hand out. I gave her the cuff. "That's not a before. That's just you measuring how much it costs to measure."
+
+She turned the cuff over in her hands.
+
+"I've watched girls do this at a start line. The ones who check are never the ones who run."
+
+"That's not—" I stopped. I'd been about to say *that's not how measurement works*. The sentence dissolved somewhere between my brain and my mouth, because I had watched Lisa Anderson turn in three minutes on the far side of a window. I could not swear that a number on my own arm at seven in the morning wouldn't be the thing that started it.
+
+She put the cuff in her jacket pocket. "After," she said.
+
+---
+
+We stood at the back door and breathed. Sienna counted, four in, hold four, out six, her voice doing more for my heart rate than any technique I'd read about. My hand throbbed in its sock bandage. The fever was low but present, a warmth behind my eyes that made everything slightly unreal.
+
+"Say it out loud," she said. "What we're betting on."
+
+I had been avoiding this since about two in the morning, on the grounds that saying a thing out loud makes you responsible for it.
+
+"They didn't take Pembrook when he was standing in the sun doing nothing. They took Lisa when she was screaming. They took forty soldiers who were shooting at them and left the one who stopped. Jim walks across that highway every day like he's going to get the mail." My mouth was dry. "So it isn't where you are. It's — something about the state you're in when they look at you."
+
+"Which is what."
+
+"I don't know."
+
+"Guess."
+
+"Being scared." It sounded stupid in the hallway, in gym shorts, with a sock on my hand. "Or something that goes with being scared. Something they can — read."
+
+Sienna considered this for about as long as it deserved.
+
+"Okay," she said. "So we walk two hundred yards not being scared."
+
+"That's not — you can't just decide to—"
+
+"I know you can't." She put her hand on the door. "That's not the bet. The bet is that we can walk two hundred yards *doing the things people do when they're not scared*, and that it's close enough that whatever's out there can't tell the difference." She looked back at me. "Which it either can or it can't. And we're going to find out in about four minutes."
 
 "Ready?" she said.
 
@@ -937,27 +1015,77 @@ Two hundred yards. My back door to Jim's church. In the old world, four minutes.
 
 "Good. Honest people live longer." She opened the door.
 
-The park was quiet in the pre-dawn grey. Six Turned visible. Pembrook in his usual spot, face tilted toward the eastern horizon. The discoloration on his skin was darker than two days ago: the greyish-green spreading down his forearms. My first thought was decomposition. That the Turned were rotting on their feet and would eventually fall apart. The zombie-movie version. But Pembrook wasn't decaying. He was eating and drinking and sorting garbage with purpose. Whatever was happening to his skin was something else, changing, progressing toward something I couldn't identify.
+---
 
-We moved. Slow. Measured. Sienna moved better than I did. Lighter, more coordinated, her feet finding the quieter spots between stones. I moved like what I was: a hundred and eighty pounds of anxiety impersonating nonchalance. Each crunch of gravel sent a jolt through me that I had to manually override, and at one point Sienna's hand touched my elbow, a brief pressure, and the spiral broke. I was focused on survival. I was thinking about gravel.
+The park was quiet in the pre-dawn grey. Six Turned visible. Pembrook in his usual spot, face tilted toward the eastern horizon.
 
-A Turned man in an open Carhartt jacket, bare chest catching the dawn light, took two steps toward us and stopped. Head cocked, like a dog hearing a frequency it can't place. Ten seconds. Then he turned away.
+The discoloration on his skin was darker than two days ago: the greyish-green spreading down his forearms, further than the sun could reach now. My first thought was decomposition. That was the movies talking, and they had not been right yet. Pembrook wasn't decaying. Whatever was happening to his skin was going somewhere.
 
-We reached Highway 21. Asphalt empty in both directions. Crossed. Past the church parking lot I could see the sign. Hand-lettered on cardboard, propped in the side window, angled toward the road. Block letters in black marker:
+I had a circle around that in the notebook already. All I did now was note that it was moving.
+
+We moved. Slow. Measured. Sienna moved better than I did. Lighter, more coordinated, her feet finding the quieter spots between stones. I moved like what I was: a hundred and ninety-five pounds of anxiety impersonating nonchalance.
+
+The calm is not a state. It is a job — continuous, second-by-second, and every input the world provides is an argument against it. A stone turns under your shoe and your chest goes tight and you have to reach in and put it back. A head turns forty feet away and your legs want to change what they are doing and you have to *hold your legs at a walk.* And the whole time, running underneath, is the part of you that keeps pointing out that if you fail at this you will not get a second attempt and neither will the person beside you.
+
+Each crunch of gravel sent a jolt through me that I had to manually override. At one point Sienna's hand touched my elbow, a brief pressure, and it stopped. I was focused on survival. I was thinking about gravel.
+
+We were forty yards from the fence line when the man in the Carhartt jacket took two steps toward us.
+
+---
+
+He'd been standing near Mrs. Watts's carport, jacket open, bare chest catching what there was of the dawn. I hadn't logged him the night before. He hadn't been there the night before.
+
+Two steps. Unhurried. Then he stopped and cocked his head, the way a dog does when it hears a frequency it can't place.
+
+I want to be accurate about what happened in me, because this is the part I got wrong for a long time afterward.
+
+I did not stay calm. I have read the entry I wrote that night. It makes it sound like I stayed calm. I did not. What happened is that I got so frightened that I stopped being able to do anything at all, including run, and my body simply continued executing the last instruction it had been given, which was *walk.* My legs kept going. My arms kept swinging at the amplitude I'd set for them at the back door. Somewhere behind my eyes there was a person screaming and that person had no connection to my feet whatsoever.
+
+I have since learned that there is a name for this and that it is not courage.
+
+Ten seconds. He held there with his head at that angle. I walked past him at eleven feet with my hand throbbing in a sock and my eyes forward, and Sienna beside me matching my pace exactly, not faster, which I understood later had also been a decision.
+
+Then he turned away.
+
+He turned away and put his face back toward the eastern horizon with the others. We were past him. The fence line came up under my hand. I did not look back. I do not know to this day what he decided about us, or whether *decided* is a word that applies.
+
+We reached Highway 21. Asphalt empty in both directions. Forty feet.
+
+We crossed it at a walk.
+
+---
+
+Past the church parking lot I could see the sign.
+
+Hand-lettered on cardboard, propped in the side window, angled toward the road. Block letters in black marker:
 
 **KEEP CALM. COME INSIDE. DON'T RUN.**
 
-Jim had placed it to be visible from the road. He'd thought about the angle, the letter size, the window height. Placed it like a lighthouse, to catch people at the moment they most need direction. I don't know how many people that sign saved. I know it saved us, and I hadn't even consciously registered reading it from the trailer park until this moment, standing in the parking lot, seeing it from the intended distance.
+I stopped in the middle of the lot.
+
+I had six days of observations in a notebook. I had a page headed PLAYLIST with three columns and most of column two saying *unknown.* I had a theory I had refused to say out loud until forty minutes ago. I had crossed two hundred yards of gravel to test it with Sienna's life in the experiment alongside mine. I had arrived at a building with the answer taped in the window.
+
+Three commands. The first was the thing I had been circling all week. The third — *don't run* — was the part I hadn't gotten to yet, the one that would take me until Sienna carried a seven-year-old up a street on Day 18 to understand properly.
+
+I'd been looking at it for four days. From my kitchen window. Through binoculars. I'd logged the church as *occupied, low activity* and moved on.
+
+He'd thought about the angle, the letter size, the window height. I don't know how many people that sign saved. I know it saved us.
 
 The side door opened before we reached it. Jim Whittaker — big man gone thin, seventy-three, white hair cropped military-short, flannel and khakis — held the door open and didn't speak until we were inside and the bolt was thrown.
 
 "Delia's boy," he said. "And the Okafor girl. Took you long enough."
 
-The bolt clicked home. The sound of a lock engaging had never meant more.
+Sienna took the cuff out of her jacket pocket and handed it to me without a word. I sat down on a folding chair in a church fellowship hall and put it on my arm and pumped it up. 142 over 91. Pulse 118. I had walked the last hundred yards of that at a stroll.
+
+I wrote the number down. Then I sat and looked at it for a while.
 
 **JOURNAL ENTRY #2:**
 
-*The rule isn't "stay inside." The rule is "stay calm." I think. Maybe. Sienna says I'm guessing and she's right. But Mr. Pembrook was calm when he was outside and he was fine, and Lisa Anderson was screaming and she turned, and the soldiers were shooting and they turned, and Jim walks around like he's going to the grocery store and nothing happens to him. I don't know why being calm matters. I just know it does.*
+*The rule isn't "stay inside." The rule is "stay calm." I think. Maybe. Sienna says I'm guessing and she's right. I don't know why being calm matters. I just know it does.*
+
+*118 over there and I walked it anyway. So it isn't the number. Or it isn't only the number. Something about what the body is doing on the outside counts too, and I do not know how to write that down as a rule yet.*
+
+*Jim had it in a window before I had it in a notebook. He has been telling me for four days and I logged him as low activity.*
 
 ---
 
@@ -969,19 +1097,17 @@ The bolt clicked home. The sound of a lock engaging had never meant more.
 
 ---
 
-Jim made coffee. The church kitchen had a two-burner Coleman propane stove that someone had donated for fish fries. He lit it with a match and boiled water and poured three cups and the smell of it was so ordinary that my knees went soft. Sienna took hers black. I took mine with enough sugar to qualify as dessert because I was fifteen and had the palate of a fifteen-year-old and I did not care that Sienna watched me dump three packets of sugar in and raised one eyebrow.
+Jim made coffee. The church kitchen had a two-burner Coleman propane stove that someone had donated for fish fries. He lit it with a match and boiled water and poured three cups. The smell of it was so ordinary that my knees went soft. Sienna took hers black. I took mine with enough sugar to qualify as dessert. Sienna watched me dump in the third packet and raised one eyebrow.
 
 Jim sat across from us and studied our faces. He took his time. He was deciding how much to tell us.
 
 "How did you get here?" he asked. Not the route. He meant: how did you survive?
 
-I told him. The window. The watching. The pattern. Everyone who panicked turned, everyone who stayed calm didn't. I told him about the textbook and the sympathetic nervous system and the adrenaline cascade. I talked too long. I always talk too long when I'm nervous and I was nervous because this was the first adult I'd spoken to in five days who was alive and sane and I wanted him to take me seriously.
+I told him. The window. The watching. The pattern. Everyone who panicked turned, everyone who stayed calm didn't. I told him about the textbook and the sympathetic nervous system and the adrenaline cascade. I talked too long. I always do when I'm nervous. This was the first adult I'd spoken to in five days who was alive and sane. I wanted him to take me seriously.
 
 Jim listened without interrupting. When I finished he nodded once, slowly, the way you nod when someone confirms something you already believed for different reasons.
 
 "The Lord protects the peaceful," he said. "That's what I've been telling myself. The meek shall inherit the earth. I always read that as a promise about the afterlife. Turns out it might be operational advice."
-
-He'd been watching the same pattern I had. The people who prayed, who sat still, who surrendered to something larger than their fear. They survived. The people who fought, who panicked, who trusted their own strength. They turned. Jim had framed it as theology. God's hand, sheltering the faithful. His conclusion was identical to mine: *stay calm, don't fight, don't flee.* His reasoning was completely different.
 
 "Jim," I said. "What medications are you on?"
 
@@ -999,33 +1125,39 @@ Jim picked up his coffee. Sipped it. Put it down.
 
 He was right in a way I was too smart to understand at the time. The metoprolol kept his body under the threshold. His faith kept his mind there. His faith had produced the sign in the window, which saved at least three lives. My correct understanding of the trapdoor had produced a notebook.
 
-I would learn, later, to hold both truths at once. Jim's theology and my pharmacology, both incomplete, both functional, pointing at the same survival behavior from opposite directions. Most people resolve contradictions by collapsing one side, picking the explanation that feels better and discarding the other. Jim didn't. He held "God protects the peaceful" and "metoprolol suppresses the HPA axis" in the same hand and didn't flinch. That capacity would turn out to be more important than either truth alone. The people who survived this world would be the ones who could let their assumptions and their observations coexist long enough for something useful to emerge from the friction.
-
-But I didn't understand that yet. I just thought Jim was wrong for the right reasons. Wrong reasons, right answers. I would see this pattern until it broke me.
+But I didn't understand that yet. I thought Jim had the right answer for the wrong reasons. I would see that pattern until it broke me.
 
 Jim watched me process this. Then he made his decision.
 
 "There are others," he said. "Downstairs."
 
-He'd opened his door to us, given us coffee, listened to our story, but he'd kept the others hidden until he was sure. I understood later what Jim had been doing, because I watched him do it again with Marcus. He had a system, unwritten but consistent.
+He'd opened his door to us, given us coffee, listened to our story, and kept the others downstairs until he was sure.
 
-First: he'd watched us cross the highway. The Turned hadn't reacted. That was the minimum. Proof we were under threshold, still human enough that the organism wasn't interested. But that was necessary, not sufficient. Turned could mimic. The Knock had taught me that.
+It took me three days to work out what he'd actually been doing, and I worked it out by watching him do the whole thing again to Marcus. I said it out loud at the folding table that night, because I have never once managed to not say a thing out loud.
 
-Second: the coffee. Jim made coffee for everyone who came through his door, and it wasn't hospitality. It was a test. He watched your hands. How you held the mug. How you adjusted your grip when the ceramic was too hot, the tiny unconscious corrections a living brain does without thinking. Turned could mimic speech with disturbing fidelity. But sustained fine motor behavior — the sipping, the way a person sets a mug down and picks it back up with a slightly different grip each time — was harder to fake. Jim watched our hands the way I watched the Turned through binoculars: looking for the thing that didn't fit.
+"You watched us cross the road first."
 
-Third: the conversation. Not the content: the duration. Turned could produce fragments, targeted phrases. But extended back-and-forth? Sustained dialogue with appropriate responses and emotional modulation? Jim talked to us for thirty minutes before showing us the basement. He was running a diagnostic.
+Jim didn't look up from his Bible. "Mm."
 
-I understood this. I would have done the same thing.
+"That's not enough on its own. They can mimic. So it's the coffee." He still didn't look up, so I kept going. "You're not being hospitable. You're watching hands. How somebody holds a hot mug. How they change their grip when the ceramic's too hot — that little correction nobody decides to make."
+
+"Thirty minutes of it," Jim said. "That's the other half. They can do a sentence. They can't do half an hour."
+
+"How long did it take you to figure that out?"
+
+"I didn't figure anything out." He turned a page. "Son, I've been shaking hands with strangers at a church door for thirty years. You get to where you can tell."
+
+I would have arrived at the same three tests. It would have taken me a notebook and two weeks. He got there with a coffee mug and didn't know he'd done it.
 
 ---
 
 "Let me see your hand," said a voice from the stairwell.
 
-Ruth Fenn was seventy-two years old and she came down the stairs the way she apparently did everything: with complete authority and zero patience. She was five-foot-two, white-haired, wearing a cardigan over a floral blouse, and she looked at me the way she'd looked at a thousand seventh-graders who'd come to class without their homework.
+Ruth Fenn was seventy-two years old. She came down the stairs the way she apparently did everything: with complete authority and zero patience. She was five-foot-two, white-haired, wearing a cardigan over a floral blouse. She looked at me the way she'd looked at a thousand seventh-graders who'd come to class without their homework.
 
 "I said let me see it."
 
-I held out my hand. She unwrapped the sock, her nose wrinkled at the sock, and examined the bite with the clinical attention of someone who knew exactly what she was looking at. "Cellulitis. Early stage. You're running a fever."
+I held out my hand. She unwrapped the sock, wrinkling her nose at it, and examined the bite with the clinical attention of someone who knew exactly what she was looking at. "Cellulitis. Early stage. You're running a fever."
 
 "How do you —"
 
@@ -1041,7 +1173,7 @@ She cleaned the wound with hydrogen peroxide from the church's first aid kit, ap
 
 "I wasn't."
 
-"You were about to be." She taped the gauze with the precision of a woman who had applied approximately ten thousand Band-Aids in her career. I noticed — because I notice things, it's what I do instead of being useful — that her hands were not quite steady. A slight tremor, controlled by decades of classroom discipline, but there. Ruth Fenn was afraid. The grammar corrections, the brisk authority: all of it was armor. She corrected grammar the way Dale carved wood: to keep her hands busy with something she could control while the world came apart around her. "Your mother is Delia Carver. I taught her. Mediocre student, excellent human being. She would be appalled by this bandage."
+"You were about to be." She taped the gauze with the precision of a woman who had applied approximately ten thousand Band-Aids in her career. I noticed — because I notice things, it's what I do instead of being useful — that her hands were not quite steady. A slight tremor, controlled by decades of classroom discipline, but there. Ruth Fenn was afraid. The grammar corrections, the brisk authority: all of it was armor. "Your mother is Delia Carver. I taught her. Mediocre student, excellent human being. She would be appalled by this bandage."
 
 "She would."
 
@@ -1049,7 +1181,7 @@ She cleaned the wound with hydrogen peroxide from the church's first aid kit, ap
 
 She came back ten minutes later with two capsules in her palm. Amoxicillin. From the church's emergency supply, the kind churches keep for mission trips. Expired, she said, by fourteen months. "Expired antibiotics lose potency but they don't become poison. Take one now, one tomorrow. It might slow the infection. It won't stop it. You need a real course from a real pharmacy."
 
-I took them. The expired amoxicillin did what expired amoxicillin does: not enough. The fever broke on the second night but the red streaks held. Ruth changed the bandage every morning, inspected it, said "hm" in a tone that conveyed either satisfaction or disappointment and I could never tell which. The cellulitis didn't spread but it didn't retreat either. It sat there, hot and stubborn, a low-grade infection my immune system was fighting to a draw. It became one more item on the list of things we needed from the pharmacy.
+I took them. The expired amoxicillin did what expired amoxicillin does: not enough. The fever broke on the second night but the red streaks held. Ruth changed the bandage every morning, inspected it, said "hm" in a tone that conveyed either satisfaction or disappointment. I could never tell which. The cellulitis didn't spread but it didn't retreat either. It sat there, hot and stubborn, a low-grade infection my immune system was fighting to a draw. It became one more item on the list of things we needed from the pharmacy.
 
 After the pharmacy run — amoxicillin, real amoxicillin, a full ten-day course — the infection surrendered in three days. By then I'd been carrying it for two weeks and had mostly stopped noticing it, the way you stop noticing anything that hurts consistently enough. It scarred: a crescent of tooth marks on the meat of my palm that whitened as it healed. I still have it. I'm looking at it right now.
 
@@ -1057,17 +1189,17 @@ After the pharmacy run — amoxicillin, real amoxicillin, a full ten-day course 
 
 The Sotos were in the basement.
 
-The basement was a fellowship hall. Linoleum floor, metal folding chairs stacked against one wall, a small kitchen with a two-burner stove and a commercial coffee maker that would never percolate again. Along the top of the walls, at ground level outside, a row of narrow windows let in enough daylight to read by if you sat near them. At night we used candles. Tea lights from the sacristy supply closet, dozens of them, the kind churches buy in bulk for Christmas Eve services. Jim had taped blackout fabric over the windows after dark so the glow wouldn't show. The result was a room that shifted between two versions of itself: daytime grey and still, nighttime warm and flickering, both versions felt like hiding.
+The basement was a fellowship hall. Linoleum floor, metal folding chairs stacked against one wall, four pews dragged down from the sanctuary to sleep on, a small kitchen with a two-burner stove and a commercial coffee maker that would never percolate again. Along the top of the walls, at ground level outside, a row of narrow windows let in enough daylight to read by if you sat near them. At night we used candles. Tea lights from the sacristy supply closet, dozens of them, the kind churches buy in bulk for Christmas Eve services. Jim had taped blackout fabric over the windows after dark so the glow wouldn't show. The result was a room that shifted between two versions of itself: daytime grey and still, nighttime warm and flickering, and both of them felt like hiding.
 
-I learned about Dale and Maria Soto in fragments, sideways, through the small behaviors that replace conversation when the context for normal conversation no longer exists.
+I learned about Dale and Maria Soto in fragments, sideways, through the small behaviors that replace talk when the context for it no longer exists.
 
-Dale carved. He sat in a metal folding chair with a chunk of two-by-four and a folding knife and he carved constantly. Small, precise strokes, wood shavings collecting at his feet like a second skin. I watched him for ten minutes before I realized he was making something specific: a beagle, ears down, in the posture of a dog waiting.
+Dale carved. He sat in a metal folding chair with a chunk of two-by-four and a folding knife. He carved constantly. Small, precise strokes, wood shavings collecting at his feet. I watched him for ten minutes before I realized he was making something specific: a beagle, ears down, in the posture of a dog waiting.
 
 "I'm on Suboxone," he said, without looking up, because he'd caught me looking. "Maintenance. For opioid use disorder, which is the polite way of saying I was a junkie for six years and now I take a pill that keeps me level. My counselor said I was 'chemically balanced.' What she meant was my emotions don't spike. In normal life that's a problem." Stroke, stroke, curl of wood falling. "In this, it's the only reason I'm alive."
 
 Maria was reorganizing the food pantry closet. She'd taken everything off the shelves, sorted it by category and expiration date, and was reloading it according to a system that made sense only to her. Ruth appeared at the bottom of the stairs and watched for a moment.
 
-"Alphabetical would be more practical," Ruth said.
+"Maria. Alphabetical would be more practical," Ruth said.
 
 "Caloric density per unit of weight," Maria said, without turning around. "The heavy, low-calorie items go in the front. You eat those first while you're stationary. The light, high-calorie stuff goes in the back. That's what you grab if you have to move."
 
@@ -1075,19 +1207,21 @@ Maria was reorganizing the food pantry closet. She'd taken everything off the sh
 
 "No. It's correct."
 
-They stared at each other. Two women whose response to the end of the world was to organize whatever was in front of them, now locked in a silent territorial negotiation over a closet full of canned corn.
+They stared at each other.
 
 "I suppose," Ruth said, "that 'fewer calories' is at least grammatically sound."
 
-Maria almost smiled. It was a small, bitter thing: the kind of smile that says *I see you and I don't have the energy to fight but I'm not conceding.* "I was an office manager for nine years. I organized a filing system for a law firm with eleven attorneys who all had different ideas about what 'alphabetical' meant. I can organize a food closet."
+Maria almost smiled. It was a small, bitter thing. "I was an office manager for nine years. I organized a filing system for a law firm with eleven attorneys who all had different ideas about what 'alphabetical' meant. I can organize a food closet."
 
 "I'm sure you can, dear." Ruth went back upstairs.
 
-Maria finished the closet. I noticed she'd arranged it so the heavy items — canned vegetables, jars of sauce, the things with the most weight per calorie — were at the front and bottom, easy to reach, meant to be consumed first while we were sheltering in place. The light, calorie-dense items, jerky, nuts, protein bars, dried fruit, were in the back and on the top shelf, packed tight and ready to grab. If we had to leave in a hurry, you'd sweep the top shelf into a bag and go, and what you carried would be light and would keep you alive the longest. It was the organizational logic of someone who had already accepted that staying wasn't permanent.
+Maria finished the closet. Top shelf packed tight and light, nothing on it you couldn't sweep into a bag one-handed.
+
+She had been here four days. She had already built the leaving into the shelves.
 
 "How long will this last?" I asked. Meaning the food.
 
-"Sixteen days at current rationing. Twenty if we cut portions. Less if more people arrive." She said it like a weather forecast. Factual, without opinion.
+"Sixteen days at current rationing. Twenty if we cut portions. Less if more people arrive." She said it like a weather forecast.
 
 "More people will arrive."
 
@@ -1095,19 +1229,21 @@ Maria finished the closet. I noticed she'd arranged it so the heavy items — ca
 
 ---
 
-That first evening in the church, with the six of us gathered in the basement by candlelight because the overhead fluorescents hummed at a frequency Jim worried carried through the walls, something happened that I didn't expect and don't have a clinical term for: we became people to each other.
+That first evening in the church, with the six of us gathered in the basement by candlelight because the overhead fluorescents hummed at a frequency Jim worried carried through the walls, we became people to each other.
 
-Not all at once. In pieces. Ruth told a story about a student who'd brought a live frog to class in 1987 and how she'd confiscated it and kept it on her desk for the rest of the year and named it Fitzgerald. Dale showed us the beagle he was carving and said it was for his daughter, who was in Fayetteville, who he hadn't spoken to in two years because of things he'd done when he was using, and who he was going to find. Maria described her filing system at the law firm — eleven attorneys, eleven different ideas about alphabetical order — and it was the closest thing to a joke she'd told since we met her, and Jim laughed, and the sound of Jim laughing in the basement of his church while the world ended outside was so incongruous and so human that I almost cried.
+Not all at once. In pieces. Ruth told a story about a student who'd brought a live frog to class in 1987 and how she'd confiscated it and kept it on her desk for the rest of the year and named it Fitzgerald. Dale showed us the beagle he was carving and said it was for his daughter, who was in Fayetteville, who he hadn't spoken to in two years because of things he'd done when he was using, and who he was going to find. Maria told the one about the eleven attorneys again. It was the closest thing to a joke she'd told since we met her, and Jim laughed. The sound of Jim laughing in the basement of his church while the world ended outside was so incongruous and so human that I almost cried.
 
-Sienna sat next to me. Not touching. Just near. She'd found a can of peaches in the pantry and was eating them with a plastic fork, and at one point she offered me one and I took it and the peach was sweet and cold and perfect and the conversation had moved on to something else and I ate the peach and didn't say anything and the moment didn't need me to say anything.
+Sienna sat next to me. Not touching. Just near. She'd found a can of peaches in the pantry and was eating them with a plastic fork. At one point she offered me one and I took it, and the peach was sweet and cold and perfect. The conversation moved on. I ate it and didn't say anything.
 
-I want you to know about these hours because they matter as much as the crises. Surviving isn't just the running and the hiding. It's also the peaches. It's also the frog named Fitzgerald. Small ordinary moments that remind you what you're surviving *for* — a question the notebook and the binoculars can't answer.
+Whatever kept us alive in that basement, it was not only the metoprolol and the Suboxone and the discipline.
+
+It's also the peaches. It's also the frog named Fitzgerald.
 
 ---
 
 Sienna couldn't sit still.
 
-By the second day we'd established a protocol for the steeple. Two-hour observation shifts, binoculars, the notebook for logging Turned positions. The steeple was the best tactical asset we had: a hundred-foot sightline in every direction, elevated, with louver openings on all four sides. The problem was communication. Seeing a threat meant nothing if you couldn't warn the people on the ground.
+By the second day we'd established a protocol for the steeple. Two-hour observation shifts, binoculars, the notebook for logging Turned positions. The steeple was the best tactical asset we had: elevation, louver openings on all four sides, and a sightline that ran for blocks in every direction. The problem was communication. Seeing a threat meant nothing if you couldn't warn the people on the ground.
 
 Jim solved it. He'd been cleaning out the children's ministry closet — Vacation Bible School supplies, construction paper, glue sticks, a felt Noah's Ark — and found a pair of walkie-talkies. FRS radios, the kind you buy at Walmart for twelve dollars so your kids can play secret agent in the backyard. Bright yellow plastic. Range: maybe a mile, less with walls. The batteries were half-dead. We had spares from the church's emergency kit.
 
@@ -1121,7 +1257,7 @@ On the second day, Sienna announced she was going to scout the surrounding block
 
 She came back three hours later.
 
-I was in the steeple with the other walkie-talkie and the binoculars, and I'd tracked her for the first two blocks before she moved out of my sightline. We'd used the radios twice. Once when I spotted a cluster of three Turned drifting south on Maple and warned her to detour east, once when she'd reached the interchange and I couldn't see her and her voice came through the static saying "I'm fine, stop asking" in the tone of someone who needed to not be managed. The radios weren't perfect. The range dropped in and out, the static was constant, and there were dead zones behind the larger buildings where the signal vanished entirely. But when I watched her cross Highway 21, moving well, I'd known she was coming because she'd radioed from two blocks out. Then I watched her face as she came through the side door, and I knew something was wrong: her expression flat, postponing whatever she'd seen.
+I was in the steeple with the other walkie-talkie and the binoculars, and I'd tracked her for the first two blocks before she moved out of my sightline. We'd used the radios twice. Once when I spotted a cluster of three Turned drifting south on Maple and warned her to detour east, once when she'd reached the interchange and I couldn't see her and her voice came through the static saying "I'm fine, stop asking" in the tone of someone who needed to not be managed. There were dead zones behind the larger buildings where the signal vanished entirely. But when I watched her cross Highway 21, moving well, I already knew she was coming, because she'd radioed from two blocks out. Then I watched her face as she came through the side door and knew something was wrong: her expression flat, postponing whatever she'd seen.
 
 She climbed to the steeple. We sat on opposite sides of the narrow space, the binoculars between us, the late October sun cutting through the louvers.
 
@@ -1129,7 +1265,7 @@ She climbed to the steeple. We sat on opposite sides of the narrow space, the bi
 
 "Sienna —"
 
-"The military vehicles are still there. Humvees, trucks, the whole perimeter. Some of the Turned are still in the area. Maybe fifteen, twenty. They're scattered. Not coordinated like the ones here." She paused. "The bodies are still there too. The ones who died in the firefight. Soldiers who were shot before they turned."
+"The military vehicles are still there. Humvees, trucks, the whole perimeter. There's maybe fifteen, twenty of them still around it. Spread way out, though. Not standing together like the ones here do." She paused. "The bodies are still there too. The ones who died in the firefight. Soldiers who were shot before they turned."
 
 I waited.
 
@@ -1139,7 +1275,7 @@ The steeple was very quiet. Below us, through the floor, I could hear Dale's kni
 
 "It's methodical. They crouch over the bodies and they. They *take pieces.* One at a time. Carefully. Like they're rationing. There are maybe six bodies left out of what was probably. I don't know, however many died in the gunfire. There were more. You can tell. There were more."
 
-Her hands were in her lap and they were steady. Her voice was steady. But her eyes said the floor had opened up beneath her last standing assumption.
+Her hands were in her lap. They were steady. Her voice was steady. But her eyes said the floor had opened up beneath her last standing assumption.
 
 "I was wrong," she said. "About going back there. The Turned are congregating around the bodies as a food source. Going there for equipment means going through them while they're feeding. And they noticed me. Not the herding behavior. They looked at me the way a dog looks at you when it's eating and you get too close. Protective. Territorial. I've never seen them do that before."
 
@@ -1151,27 +1287,27 @@ She paused. "And there was a sound. When the one closest to me looked up. It mad
 
 "I know what it is, Nate. You don't need to categorize it for me. They were eating people."
 
-She was right. But categorizing was what I did instead of feeling, and feeling would mean sitting with the image of Turned crouched over human remains and processing what it meant for the future. That when the Walmart food ran out, the Turned would remember that people are made of calories.
+She was right. But categorizing was what I did instead of feeling, and feeling would mean sitting with the image of Turned crouched over human remains and processing what it meant for the future. That when the easy food ran out, the Turned would remember that people are made of calories.
 
 "The supplies," I said. "Was there anything accessible without going through the feeding area?"
 
 "Maybe. The trucks at the back of the perimeter. I couldn't get close enough to check. I'd need to go back. With someone." She looked at me. "Not yet. I need to. I need to not think about it for a while."
 
-She had gone four days ago and she had been right to want to go and wrong to go, and those are not the same thing, and the difference is the whole of what I have to offer anybody.
+She had been right to want to go and wrong to go, and those are not the same thing, and the difference is the whole of what I have to offer anybody.
 
-Here is the part nobody wants: most problems out here do not get solved. They get *outlasted.* The interchange was impassable on Day Four and it will be impassable next week and at some point the bodies will be gone and the Turned will have drifted off after something else, and then it will be a parking lot with six Humvees in it and anybody can walk in. Nothing about that requires courage. It requires being alive on the day it happens.
+Most problems out here do not get solved. They get *outlasted.* The interchange was impassable on Day Four. It will be impassable next week. At some point the bodies will be gone, the Turned will have drifted off after something else, and then it will be a parking lot with six Humvees in it that anybody can walk into. Nothing about that requires courage. It requires being alive on the day it happens.
 
 Waiting is not a strategy people respect, because it doesn't look like anything. There's a thing in people that needs to *do* — that treats an unsolved problem as an accusation, and would rather take a bad opportunity now than sit inside not-knowing for one more hour. I understand it. Not-knowing is unbearable and doing something makes it stop.
 
 But the cost of moving before you understand a situation is that you spend the situation. You only get to walk into that interchange once. If you do it on Day Four you do it blind, and if it goes wrong there is no Day Twenty version of you who gets to try again with better information.
 
-There is a version of this that is just cowardice wearing a lab coat, and I have been wearing it since Friday. Sienna waits badly and moves well. I move badly and wait beautifully, and I have been calling that judgment. The difference between waiting to understand and waiting to avoid is that the first one has a date on it and the second one doesn't. Mine never had a date on it. Hers had a date on it four days early.
+There is a version of this that is just cowardice wearing a lab coat. I have had it on since Friday. Sienna waits badly and moves well. I move badly and wait beautifully, and I have been calling that judgment. The difference between waiting to understand and waiting to avoid is that the first one has a date on it and the second one doesn't. Mine never had a date on it. Hers had a date on it four days early.
 
 I wanted to say something useful. Something analytical that would reframe the horror into data. Instead what came out was: "Are you okay?"
 
-It was a stupid question. She wasn't okay. Nobody was okay. But she looked at me and her face did something I hadn't seen before — a crack in the composure, brief, quickly sealed — and she said, "No. But I'm here. That counts."
+It was a stupid question. She wasn't okay. Nobody was okay. But she looked at me and her face did something I hadn't seen before — a crack in the composure, brief, quickly sealed. She said, "No. But I'm here. That counts."
 
-We sat in the steeple and watched the sun move across the parking lot. The Turned below shifted with it. That slow collective turn, faces tilting toward the light. I watched Sienna's profile against the louver slats and the sunset light caught her jaw and her throat and my brain did the thing again, the useless thing, the *notice this* thing, and I looked away.
+We sat in the steeple and watched the sun move across the parking lot. The Turned below shifted with it. That slow collective turn, faces tilting toward the light. I watched Sienna's profile against the louver slats. The sunset light caught her jaw and her throat, and my brain did the thing again, the useless thing, the *notice this* thing. I looked away.
 
 "Jaylen's seven," she said. After a long silence. "He's obsessed with dinosaurs. He can name every species in the Cretaceous period. When I left for school in the morning he'd be at the kitchen table with his dinosaur books and he'd quiz me. 'Sienna, what's bigger, a T-rex or a Giganotosaurus?' I always got it wrong on purpose because it made him so happy to correct me."
 
@@ -1191,7 +1327,7 @@ She looked at me. The expression was unreadable. Then she said, "You're not bad 
 
 "At being a person. You think you're bad at it. You're not."
 
-I didn't know what to do with that so I looked through the binoculars. The Walmart across I-40 had a cluster of Turned in its parking lot. Twenty, twenty-five, more than I'd seen there before. They were milling in a pattern I didn't recognize, tighter than their usual spacing, and some of them were twitchy. Small jerky movements, heads snapping toward nothing, a restlessness that felt different from their normal stillness. Like a voltage building up. Like static before a storm.
+I didn't know what to do with that so I looked through the binoculars. The Walmart across I-40 had a cluster of Turned in its parking lot. Twenty, twenty-five, more than I'd seen there before. They were milling in a pattern I didn't recognize, tighter than their usual spacing, and some of them were twitchy. Small jerky movements, heads snapping toward nothing, a restlessness that felt different from their normal stillness. Like a voltage building up.
 
 I wrote it in the notebook: *Walmart cluster. ~25. Agitated. Something different about the group dynamics at this density. Watch this.*
 
@@ -1201,15 +1337,15 @@ Before heading down I tried something. There was a stack of hymnals on the steep
 
 The three nearest Turned oriented instantly. Heads snapping toward the sound, bodies shifting weight, the beginning of movement. They took two steps toward the noise. Then three. I counted: thirty seconds of sustained attention. Then the interest faded. Their heads drifted back. They resumed their positions, the sound already forgotten.
 
-A single noise was a glance. Brief, distractable. But a sustained noise, I suspected, would be different. A sustained noise would be a summons. The stare, not the glance.
+A single noise was a glance. Brief, distractable. A sustained noise, I suspected, would be a summons.
 
-I wrote this down. It seemed like the kind of thing that might matter later.
+I wrote this down.
 
 ---
 
 Jim held a service that first week. Six people in candlelight. He read a psalm, said a prayer, was quiet. Ruth sang "Amazing Grace" — first verse, thin soprano, cracks on the high notes. The silence after was the most sacred thing I'd ever experienced, and I don't believe in sacred.
 
-Later that night I dreamed I was back in the trailer. Everything was right: the wood-grain paneling, the burn mark on the counter, the Sprite and Saltines lined up neat. But the front door was open and someone was standing on the step, facing in, and the someone was me. Not a mirror: a second me, standing in the gravel in my gym shorts and the too-small Panthers t-shirt, looking in with a face that was smooth and blank and tilted slightly toward the porch light the way the Turned tilt toward the sun. The me in the doorway raised one hand. Not waving. Reaching. And I understood, in the dream-logic way where understanding doesn't require evidence, that if I took the hand I would never be afraid again, and the price of never being afraid was everything else.
+Later that night I dreamed I was back in the trailer. Everything was right: the wood-grain paneling, the burn mark on the counter, the Sprite and Saltines lined up neat. But the front door was open and someone was standing on the step, facing in, and the someone was me. Not a mirror: a second me, standing in the gravel in my gym shorts and the too-small Panthers t-shirt, looking in with a face that was smooth and blank, tilted slightly toward the porch light the way the Turned tilt toward the sun. The me in the doorway raised one hand. Not waving. Reaching. And I understood, in the dream-logic way where understanding doesn't require evidence, that if I took the hand I would never be afraid again, and the price of never being afraid was everything else.
 
 I woke gasping in the church basement. My heart was hammering. I pressed my fist against my sternum and counted, the way I'd learned to, ninety-eight, ninety-two, eighty-six. Around me, the others slept. Dale's knife had stopped. Ruth was breathing in the measured rhythm of a woman who'd been falling asleep to the same internal clock for seventy-two years. I lay there until the count dropped to seventy and the dream faded from image to residue, and then I got up because the alternative was closing my eyes and seeing myself standing in the doorway again.
 
@@ -1237,7 +1373,7 @@ He looked at me. "It matters to me."
 
 "I'm fifteen. Everything I say is young."
 
-He almost smiled. Then the almost-smile faded and he was just a tired old man in a dark church. "I told Ruth the Lord protects the peaceful. And I believe that. But I also know it's the metoprolol, and I know it's the beta-blockade, and I know that if the medication runs out I'll have to find out whether my faith is strong enough to keep my heart rate below whatever the number is. And I don't know if it is."
+He almost smiled. Then the almost-smile faded. He was just a tired old man in a dark church. "I told you the Lord protects the peaceful. And I believe that. But I also know it's the metoprolol, and I know that if the medication runs out I'll have to find out whether my faith is strong enough to keep my heart rate below whatever the number is. And I don't know if it is."
 
 He said this to me and not to any of the adults because I was the one who'd named the trapdoor, and naming it had made me the person he could be honest with, and I didn't want that responsibility. I had it anyway.
 
@@ -1249,31 +1385,32 @@ He was quiet for a while. Then he said, almost to himself: "I had a dream last n
 
 He shook his head. "Probably the tinnitus. Vietnam gave me a lifetime supply."
 
-I didn't say anything. It was a dream. People dream about water and walking and strange sounds. It didn't mean anything.
+I didn't say anything. It was a dream. People dream about walking and strange sounds. It didn't mean anything.
 
-But I wrote it in the notebook later, because I write everything in the notebook, and weeks afterward I would read that entry and the hair on my arms would stand up, because Jim had described — not exactly, but close enough to matter — the walk through the valley of rooted Turned and the frequency emitter at the university. He'd dreamed it on Day 7. We wouldn't live it until Day 40.
+But I wrote it down, because I write everything down, and weeks afterward I would read that entry again with the hair standing up on my arms. He'd dreamed it on Day 7. We wouldn't live it until Day 40.
 
-He sat in the dark pew and I sat behind him and neither of us said anything else and after a while I went back to the basement and lay on a pew and looked at the ceiling and thought about faith and pharmacology and the place where they overlapped, and I didn't sleep but I was closer to sleeping than I'd been in a week.
+He sat in the dark pew. I sat behind him. Neither of us said anything else. After a while I went back to the basement and lay down and looked at the ceiling and thought about faith and pharmacology and the place where they overlapped. I didn't sleep, but I was closer to sleeping than I'd been in a week.
 
 **JOURNAL ENTRY #3:**
 
 *Day 7. Six people. Fourteen Turned outside. The number's growing.*
 
-*Three behavioral modes. Three different signals. The drone says "something is happening here" — herding, reproduction, fear-farming. The short sharp call says "food here, come now" — coordinated feeding. And something changes at density: the Walmart cluster is at twenty-five and the behavior is twitchy, restless, something building. I'm building a taxonomy that's growing faster than my understanding.*
+*Three behavioral modes. The drone says "something is happening here" — herding, reproduction, fear-farming. The short sharp call says "food here, come now" — coordinated feeding. And something changes at density: the Walmart cluster is at twenty-five and the behavior is twitchy, restless, something building. I'm building a taxonomy that's growing faster than my understanding.*
 
 *The Turned are shedding clothing. Pembrook's robe. The soldiers' body armor. A woman in the parking lot who was wearing a jacket yesterday and isn't today. The oldest Turned are the most exposed. The sun-facing and the undressing have to be connected, the exposed skin is always the skin facing the light, but I can't see the mechanism yet.*
 
-*Jim doubts his faith in private and performs it in public and the performance saves lives. I understand the trapdoor in private and fail to act in public and the understanding saves nobody. Being right is not the same as being useful. Knowing is not the same as doing.*
+*Jim doubts his faith in private and performs it in public and the performance saves lives. I understand the trapdoor in private and fail to act in public and the understanding saves nobody. Being right is not the same as being useful.*
+
 ---
 
 
 # Chapter 9: The Asset
 
-On the eighth day, a man walked into the church carrying a CB radio, a case of truck-stop beef jerky, and a flask of bourbon. His name was Marcus Webb. He was forty-two. He was a long-haul driver out of Tulsa who'd been hauling industrial shelving on I-40 when the highways turned into what he described as "a parking lot made of fire."
+On the eighth day, a man walked into the church carrying two radios, a case of truck-stop beef jerky, and a flask of bourbon. His name was Marcus Webb. He was forty-two. He was a long-haul driver out of Tulsa who'd been hauling industrial shelving on I-40 when the highways turned into what he described as "a parking lot made of fire."
 
-Jim made coffee. I watched him do it: the same ritual, the same unhurried motions, the same thirty minutes of conversation while Marcus held the mug in both hands and Jim watched the way the hands adjusted to the heat. The same diagnostic. When Marcus set the mug down and picked it back up with a slightly different grip, the unconscious micro-correction that living hands make without thinking, Jim's shoulders relaxed by a fraction that only I noticed because I'd been watching for it. Marcus was human. The coffee had confirmed it.
+Jim made coffee. I watched him do it: the same ritual, the same unhurried motions, the same thirty minutes of conversation while Marcus held the mug in both hands and Jim watched the way his hands adjusted to the heat. The same diagnostic. When Marcus set the mug down and picked it back up with a slightly different grip, the correction that living hands make without deciding to, Jim's shoulders relaxed by a fraction that only I noticed because I'd been watching for it.
 
-He sat in the basement on a folding chair too small for him and told us about three days in a truck cab. He said it flatly, without drama, reporting, not feeling.
+He sat in the basement on a folding chair too small for him and told us about three days in a truck cab. He said it flatly. Reporting, not feeling.
 
 "I pulled onto a service road. Parked. Sat." He shrugged. "I've done five-day runs to Tacoma. I know how to sit."
 
@@ -1285,7 +1422,7 @@ He sat in the basement on a folding chair too small for him and told us about th
 
 "Walked. The bourbon ran out on Day 5 and the truck was getting cold and I figured sitting still was just dying slow. So I walked. Back roads, then the highway shoulder. The Turned were everywhere but they didn't bother me." He paused, as if the next part confused him. "They'd look. Tilt their heads. Then go back to whatever they were doing. I don't know why. I wasn't calm. I was just... empty. Too tired to be scared. I figured I was already dead and dead men don't have much to be afraid of."
 
-He'd walked right through them. Not because he understood the trapdoor, he didn't, not yet, but because his depression and his grief and his three days of bourbon had left him with nothing the organism could use. His stress juice had run dry. He was below threshold by accident, the same way Jim was below threshold by metoprolol and faith. Different roads to the same quiet place.
+He'd walked right through them. Not because he understood the trapdoor, but because his depression, his grief, his three days of bourbon had left him with nothing the organism could use. His stress juice had run dry. Different roads to the same quiet place.
 
 "Saw the church sign from the highway. The one in the window. Figured if somebody was still putting up signs, somebody was still alive."
 
@@ -1293,7 +1430,7 @@ Maria, from the pantry closet, said: "Alcohol is a depressant. It suppresses the
 
 Marcus looked at her. "You're not wrong."
 
-"I rarely am." No warmth in it. Just fact. Maria's humor was like that. Razor-edged, delivered without a smile, requiring you to decide for yourself whether she was joking. She usually wasn't.
+"I rarely am." No warmth in it. Just fact. You had to decide for yourself whether she was joking. She usually wasn't.
 
 Dale, carving in his corner, said nothing. But I saw his jaw tighten.
 
@@ -1309,17 +1446,25 @@ Marcus scanned. Most channels dead. Channel 9, emergency, carried a faint automa
 
 "Five days. Nobody's updated it."
 
-The system generating the message still ran, but the people managing it were gone. The automated loop on Channel 9 was the sound of that belief dying. The government wasn't coordinating assistance. The government was a recording playing to empty rooms.
+The government was a recording playing to empty rooms.
 
 He kept scanning. Fragments. Half-sentences, voices fading in and out. A man in Missouri. Gone by morning. A woman in Oklahoma reporting I-44 impassable. A group in Memphis coordinating evacuation south. Marcus had listened for them the next day. Nothing.
 
-"Channel 21," he said. "This is the one."
+"That's skip," Marcus said. "Twenty-seven megahertz bounces off the sky and comes down a long way off. Some nights I get Memphis like he's sitting in the next room." He turned the squelch down. "What I can't get is anything close. There's a dead ring around you about fifty miles across, where the ground wave's quit and the bounce hasn't come back down yet. Fayetteville sits right in the hole."
+
+He went to the bag by the door and came back with the second radio. Squat, grey, heavier, a hand mic on a coiled cord.
+
+"This one's mine. Not the truck's." He was already feeding wire out the basement window. "Ham license, eleven years. You drive fourteen hours a day, you either find somebody to talk to at three in the morning or you don't."
+
+Forty feet of wire up the drainpipe and over the gutter. When he tuned it the static changed — lower, slower, something breathing underneath it.
+
+"Different physics. This one goes straight up and comes straight back down, and it lands in a circle three hundred miles wide. It's the only thing that'll cover sixty miles of mountain." He worked the dial with two fingers. "She moves. Forty meters in the daylight, seventy-five after dark, because that's what the sun does to the sky." He kept working it. "Knowing where she is doesn't mean I get her. The band comes and goes. She'll rise up out of the noise for a minute and drop back into it and leave you sitting there holding a pencil."
 
 Static. Then, faint, a woman's voice. Calm. Precise. The cadence of someone reading from notes:
 
 "— repeat, the mechanism is endocrine. The organism's activation is triggered by sustained elevation of catecholamine levels — specifically epinephrine and norepinephrine —"
 
-Static swallowed the rest. The signal broke. Marcus adjusted the dial, the antenna. Nothing.
+Static swallowed the rest. The signal broke. Marcus walked the dial up and back. Nothing.
 
 "That's all?"
 
@@ -1346,7 +1491,7 @@ He was quiet for a moment. His hand went to the flask and then stopped.
 
 He laughed. One short sound, not happy. "I wasn't scared because I didn't care if I died. That's what saved me." He looked at the flask. "My whole life people have been telling me I need to feel more. Get help, Marcus. Open up, Marcus. And it turns out the thing wrong with me is the reason I'm still here."
 
-Nobody said anything. There was nothing to say to a man who'd just learned his survival was a side effect of his despair.
+Nobody said anything.
 
 *Do not match any known terrestrial phylogeny.* I read that fragment three times.
 
@@ -1360,7 +1505,9 @@ The room was quiet.
 
 "No."
 
-He sat down. Not in a chair. On the stairs, heavily, like the last structural support had been pulled out. For two weeks he'd been wrestling with God's silence in the face of human evil. Somebody's weapon, somebody's carelessness, a cruelty God could have prevented. That was a theodicy he understood. Evil men do evil things and God allows free will and the faithful endure. But this. This wasn't human evil. This was something that had arrived from outside the frame entirely, something that had nothing to do with human sin or human choice or any of the categories his theology was built to handle.
+He sat down. Not in a chair. On the stairs, heavily, like the last structural support had been pulled out.
+
+He had spent eight days arguing with God about a thing men had done. There was no longer a thing men had done.
 
 "From where?" Ruth asked, from the top of the stairs.
 
@@ -1368,11 +1515,11 @@ I thought about the *Popular Science* article. Comet Voss. The meteor showers in
 
 "A comet," I said. "There was a comet. Voss. Earth passed through the edge of its tail in September. The meteor showers. Everybody saw them. I read an article about it a month ago. If the organism arrived on cometary debris..."
 
-Jim's hands were folded between his knees. He was staring at the floor the way he'd stared at the cross two nights ago: the same posture, the same stillness, but something behind it had shifted. The enemy he'd been praying against had just become something his prayers had no address for. You can't ask God to stop a comet that already passed.
+Jim's hands were folded between his knees. He was staring at the floor the way he'd stared at the cross the night before: the same posture, the same stillness, but something behind it had shifted. You can't ask God to stop a comet that already passed.
 
 "Well," he said finally. "I suppose that changes the sermon."
 
-Nobody laughed. But something in the room loosened, the faintest crack in the weight, because Jim making a joke meant Jim was still Jim, and Jim still being Jim meant the news hadn't broken him, and that was worth more than the news itself.
+Nobody laughed. But something in the room loosened, the faintest crack in the weight, because Jim making a joke meant Jim was still Jim.
 
 State Route 16. It ran north through the Boston Mountains to the university towns on the other side. The University of Arkansas at Fayetteville. A real research university with biology labs and equipment and, apparently, at least one scientist who was still doing science while the world ended.
 
@@ -1382,7 +1529,17 @@ State Route 16. It ran north through the Boston Mountains to the university town
 
 Marcus Webb's brain contained a three-dimensional map of every road, rest stop, warehouse, and distribution center within three hundred miles. Fifteen years of routes most people never saw from the highway. More valuable than anything he carried.
 
-"The Walmart's almost stripped," he said. We were in the basement, just the two of us. "I walked through it on my way here. Perishables spoiled. Canned goods half-depleted. Another week, bare shelves."
+That evening we sat in the basement and he told me what he'd seen coming in.
+
+"The Walmart's almost stripped," he said. "I didn't go in. You can see the shelves through the front from the road. Perishables spoiled, canned goods half gone. Another week and it's bare."
+
+"How close did you get?"
+
+"Close enough to count the lot. Twenty-some."
+
+"Twenty-five, yesterday morning," I said. "I have it circled. *Watch this*, underlined twice."
+
+"They looked up when I went past." He turned the flask over in his hands without opening it. "Then they went back to it."
 
 "Sienna found the military blockade," I said. "The Turned are feeding on the dead."
 
@@ -1404,7 +1561,7 @@ He shook his head. "The highways didn't just fill up with Turned. They filled up
 
 He paused again. "I drove for three days before I parked. The last ten miles I was threading between abandoned vehicles and clusters of Turned, and two of those clusters started massing up in a way I did not like. If I'd stalled, or hit something, or blown a tire. I'd be standing in a rest stop parking lot right now with a smooth face."
 
-Roads weren't escape routes. Roads were traps. Funnels that concentrated the Turned at every chokepoint, plugged with the wreckage of a million panicked drivers who turned at the wheel. Another assumption gone.
+Another assumption gone.
 
 "So roads are out."
 
@@ -1426,7 +1583,7 @@ Silence.
 
 "If we find a pilot," Marcus agreed. "But we don't have one. So."
 
-"Roads where people traveled are out. Back roads, farm roads, forest service roads, are better. Low traffic before, low density now. But even back roads connect to highways eventually, and the connection points are where it gets bad."
+"Roads where people traveled are out. Back roads, farm roads, forest service roads are better. Low traffic before, low density now. But even back roads connect to highways eventually, and the connection points are where it gets bad."
 
 "What about off-road? Cross-country?"
 
@@ -1448,11 +1605,11 @@ He took a sip from his flask. Small. Measured. Not getting drunk. Maintaining.
 
 There was something about Marcus that I recognized but couldn't name until the third day. His calm wasn't like Jim's. Effortful, maintained by faith and medication. It wasn't like mine. Defensive, analytical. Marcus's calm was a hollowness. The flat affect of a man who had been too sad for too long to be afraid.
 
-In game theory there's a concept called a dominant strategy: one that produces the best outcome regardless of what the other players do. Marcus's depression was his dominant strategy. The thing slowly destroying his life outside the apocalypse was keeping him alive inside it. He couldn't feel the acute terror the organism needed because something in him had broken years ago, right where the organism needed to reach.
+In game theory there's a concept called a dominant strategy: one that produces the best outcome regardless of what the other players do. Marcus's depression was his dominant strategy. He couldn't feel the acute terror the organism fed on because something in him had broken years ago, right where it needed to reach.
 
 He didn't talk about this. He talked about roads and supply chains. But on the third night, sitting in the basement after everyone else was asleep, he showed me something.
 
-His phone. Dead, battery gone. He made the motion to turn it on anyway, nothing, black screen, and held it up.
+His phone. Dead, battery gone. He pressed the button anyway. Nothing. Black screen. He held it up.
 
 "My daughter," he said. "Ava. She's nine. Tulsa. The lock screen was a photo of her at her birthday party. Purple frosting on her face."
 
@@ -1480,7 +1637,7 @@ I didn't know what to say. Marcus wasn't asking for comfort. He was putting some
 
 *Day 8. Seven people. Fifteen Turned. Counting up.*
 
-*Sixty miles through the worst terrain in the state. Moss has answers. We have canned corn and a countdown. Jim has a garden plot and a bank vault and a faith that walls mean something.*
+*Sixty miles through the worst terrain in the state. Moss has answers. We have canned corn and a countdown. Jim has a garden plot, a bank vault, a faith that walls mean something.*
 
 *He's not wrong to want to stay. He built this. Every person in this basement is alive because he put a sign in a window. But the numbers only go one direction, and the food only goes the other, and those two lines cross whether Jim believes in the intersection or not.*
 
@@ -1488,7 +1645,7 @@ I didn't know what to say. Marcus wasn't asking for comfort. He was putting some
 
 ---
 
-On Thursday evening, Marcus caught another fragment from Dr. Moss. Clearer this time. She'd adjusted her antenna or the atmospheric conditions had shifted.
+On Sunday evening, Marcus caught another fragment from Dr. Moss. Clearer this time. She'd adjusted her antenna or the atmospheric conditions had shifted.
 
 "— if you are receiving this, my name is Dr. Eleanor Moss. I am at the University of Arkansas in Fayetteville. I have data. I have a frequency. I have medication. If you can reach me —"
 
@@ -1498,7 +1655,7 @@ Static. Then, one more fragment:
 
 Gone.
 
-Every fortress is a countdown. I didn't fully understand what she meant: not yet. But I understood the math. The food was finite. The medication was finite. The Turned in the parking lot were not finite. Fourteen today, twelve yesterday, nine the day before that. The number only went one direction. Whatever happened when enough of them gathered in one place, Moss knew and we didn't, and she was telling us not to be there when we found out.
+Every fortress is a countdown. Fifteen today. Nine a week ago. Whatever happened when the number got big enough, Moss knew and we didn't. She was telling us not to be there when we found out.
 
 "She's right," I said. "About the countdown. I don't know what happens when the density hits some kind of limit. But I know the numbers are climbing and the food is shrinking and those two lines cross eventually."
 
@@ -1506,17 +1663,17 @@ Jim said nothing for a long time. When he spoke, it wasn't agreement.
 
 "Or we stay," he said. "We know this building. We know the area. The church has walls, a basement, a steeple for observation. We could plant in the spring. There's a garden plot behind the fellowship hall, good soil. We could scavenge further out as the Turned thin. Hunt. There's deer in those woods, turkey, squirrel. We could find a more defensible position if we need to: the old bank on Main Street has a vault, concrete walls, one entrance. We could build a fence. A real perimeter."
 
-It wasn't naivety. Jim was a pastor, a man whose identity was rooted in a place and a purpose, being asked to abandon both. The church was his. The sign in the window was his. Every person in this basement was alive because Jim Whittaker had put a sign in a window, and now a voice on a radio was telling him the window didn't matter.
+It wasn't naivety. Jim was a pastor, a man whose identity was rooted in a place and a purpose, being asked to abandon both. The church was his. The sign in the window was his. And now a voice on a radio was telling him the window didn't matter.
 
 "Jim," I said. "The density is climbing. Whatever Moss is warning us about —"
 
 "A woman I've never met, on a radio signal I can barely hear, is telling me to walk sixty miles through mountains with a seventy-two-year-old woman. Based on fragments." He looked at me. "I'm not saying no. I'm saying not yet. Let me see how bad it gets."
 
-He would see. The Lyles would show him exactly how bad it got. But that was weeks away, and Jim needed to arrive at the decision on his own terms, through his own evidence, and the evidence hadn't finished presenting itself.
+He would see. The Lyles would show him exactly how bad it got. But that was weeks away. Jim needed to arrive at the decision on his own terms, through his own evidence, and the evidence hadn't finished presenting itself.
 
-Sienna, in the steeple, called down: "Another one just arrived in the parking lot. Fifteen now."
+Sienna, in the steeple, called down: "Another one just arrived in the parking lot. Sixteen now."
 
-The number was growing. The clocks were running. And somewhere on the other side of the Boston Mountains, a woman with a radio and a lab was broadcasting into the dark, and we were the only ones listening.
+The number was growing. And somewhere on the other side of the Boston Mountains, a woman with a radio and a lab was broadcasting into the dark. We were the only ones listening.
 
 
 # Chapter 10: The Lyles
@@ -1531,23 +1688,133 @@ Then, from the north, maybe three blocks, a voice, amplified, distorted by dista
 
 I put the binoculars to my eyes and found it: a house, two-story, three blocks north and one east. Plywood over the windows. A generator humming. I could hear it now, a low mechanical drone that carried in the silence. An American flag hung from the roof gutters, oversized, the kind you'd see at a car dealership. And on the front porch, a man with a bullhorn and a rifle slung across his chest.
 
-I watched the Turned react. Every head in the parking lot turned toward the sound. Several began walking: not toward the church, toward the noise. The woman in scrubs drifted north. Two others followed. The bullhorn was a magnet, and it was pulling Turned away from us and toward whoever was up there broadcasting their position to every organism in a half-mile radius.
+I watched the Turned react. Every head in the parking lot turned toward the sound. Several began walking: not toward the church, toward the noise. The woman in scrubs drifted north. Two others followed. The bullhorn was a magnet.
 
-I went downstairs.
+It pulled something else, too.
+
+Two blocks east, a man came around the corner already running.
+
+Forties, canvas coat. A pack on his back, a duffel over each shoulder, and a hard-shell suitcase in one hand — the wheeled kind, which he was not wheeling, because the sidewalk was buckled and the road was full of cars. Nine days of careful hoarding and he was bringing every ounce of it with him.
+
+He had heard *armed* and *defended* and he was going to it, and he had already come a quarter mile like that. I could see what it had cost him from three hundred yards. Head down. Arms pulled straight by the weight. The gait of a man who is not running any more so much as falling forward and catching himself each time.
+
+He made it most of another block. Then his legs stopped being legs — no stagger, nothing dramatic — and he sat down hard on somebody's front walk, and the suitcase went over on its side beside him.
+
+He did not let go of the duffel straps. That is the part I have gone back to most. He was sitting on a sidewalk with two of them already turning toward him and he still had both straps wound around his fists.
+
+Two of them changed direction.
+
+I put my head into the stairwell and shouted for Jim, which was the only kind of noise I was allowed to make.
+
+He came up the ladder faster than a seventy-three-year-old man has any business coming up a ladder, took the binoculars out of my hands, and looked for about four seconds.
+
+Then he went back down them.
+
+"Jim —"
+
+"Noise," he said, already going. "They'll come off him for noise."
+
+I did not know until that morning that there was a shotgun in the building. He had never mentioned it. Not once, in the six days I had been sleeping under his floor.
+
+It was in the office closet and the shells were somewhere else, because that is how you keep a gun in a building that has children in it on Wednesdays, and finding them is what took the time.
+
+I had the binoculars on the man the whole time Jim was gone, and this is the part I could not make sense of for two days afterward.
+
+He was not panicking.
+
+He was grey and he was breathing like a bellows and he was finished, but he was not screaming and he was not scrabbling backward and he was not doing any of the things Lisa Anderson did on her own front step. He watched the two of them come across the yard at him. Then he shut his eyes.
+
+He knew the rule. Somebody had told him, or he had worked it out alone in nine days of a quiet house, and he was sitting on a stranger's sidewalk with his eyes closed trying to bring his own heart rate down.
+
+It did not matter, and it took me two days to understand why. He had just run a quarter of a mile carrying a hundred pounds of canned goods, and a body running is a body making adrenaline. There is only the one system. It has no way to tell the difference between running for your life and being afraid for it. He had done everything right and he had done it at a sprint, and he had been over the line for four minutes before he ever sat down.
+
+Between us we had watched them for nine days and never once seen them touch a living person. They stood in lots. They drifted. They tilted their faces at the sun. Nothing either of us had seen suggested hands.
+
+They came the last twenty feet at a walk. That is the part I want written down. Not a rush — a walk, and then a stop about four feet short of him, both of them together, and they stood there and looked at him for perhaps six seconds.
+
+I have never settled on what those six seconds were. *Deciding* is what it looks like written down. *Measuring* is nearer.
+
+He tried to get up. He got one hand flat on the concrete and pushed, and the pack swung around on him — the weight going sideways, a strap caught over his arm, the suitcase under his knee — and while he was fighting the pile of it the near one crossed the four feet between them.
+
+There was no wind-up to it. It was standing still and then it was moving and there was nothing in between. It did not tackle him. It went through him. He went over backward with the pack still on his shoulders and a duffel strap still wound around his fist, and it landed on top of him and put its knees on his upper arms and let its weight go down through them.
+
+He never did get the straps off.
+
+Then it went to work on his face.
+
+It put a thumb into his left eye. Not a punch — it found the socket the way you find a light switch in a room you know, and pressed, and kept pressing, and when his head thrashed it followed the head and kept the thumb where it was. Then it put both hands into his mouth, hooked its fingers behind his cheeks from the inside, and pulled.
+
+Then it put its head down and bit off his nose. It did not swallow it and it did not spit it out. It opened its mouth to go back for the cheek and the piece dropped onto the concrete by his ear.
+
+It stayed there the rest of the four minutes. A piece of a living man, lying eight inches from something that eats people, and it never once looked at it.
+
+Whatever this was, it was not hunger.
+
+And it screamed. The whole time, from eight inches, into what was left of his face.
+
+What I could not stop looking at, then or since, is what it did not do. It did not go near his throat. It did not take the eye all the way out. It had both hands inside his mouth for the better part of a minute and it never once put a thumb into the soft place under the jaw. It worked with the care of a man deboning a fish, and what it was being careful about was not killing him.
+
+Four minutes. I timed it, because timing it was the only thing available to me from three hundred yards away, and I have never forgiven myself for how steady my hand was on the watch.
+
+At four minutes he stopped fighting. Not because he had been hurt enough. Because he had been frightened enough. Those are two different injuries and only one of them was ever the point.
+
+His arms went down and I watched a person go out of him the way you watch a light go off in a window across a street.
+
+The one that had been kneeling got up and did not look at him again. It walked north toward the bullhorn with the others, and after a while the man on the concrete got up too, and his coat was still buttoned, and the left side of his face was not a face any more, and he went north as well.
+
+He left the bags where they were. He stood up out of all of it and walked off and never looked down, and that is the moment I understood he was gone — not the face, not the standing up. A man who would not let go of two duffel bags with something coming at him walked away and left them lying in a stranger's yard.
+
+Jim came back up at about the four-minute mark, which is to say at exactly the wrong time, with the shotgun in one hand and two shells in the other. He got the barrel into the louver opening. Then he stopped, because down on Cedar Street a man in a canvas coat was getting to his feet without any help.
+
+He stood there a while with a gun in a hole and nothing to point it at.
+
+Then he broke it open, took the shells back out, and went down the ladder.
+
+"Go get everybody," he said.
+
+I told it in the basement with the binoculars still in my hand and my voice not doing what I wanted it to. Nobody interrupted me and nobody asked a single question afterward, which is how I knew they had all understood it the first time. Ruth sat down on the bottom stair, which she never did. Maria put down the can she was holding and did not pick it back up.
+
+She picked it back up about a minute later. Then she asked me two questions: how far north they had gone, and whether anyone else had come out of the houses.
+
+"Maria," Jim said.
+
+"There is a pack and two duffels and a suitcase lying on a sidewalk three blocks from this building." She said it the way she said everything. "He carried them a quarter mile because they were worth carrying. They are worth exactly the same today as they were worth to him yesterday, and they will be worth less every hour that I stand here being decent about it."
+
+Nobody had anything to say to that, including Jim.
+
+Maria went at four in the afternoon, when the lot had thinned and the bullhorn had been quiet for two hours. Marcus went because Maria was going. Sienna went because Sienna is the only one of us who can run, and the whole of the contingency plan was that if it went wrong there would be one thing on that street moving faster than anything else on it.
+
+They walked, because everything with wheels on it makes noise. They carried the whole load back between them in one trip, because nobody was willing to make two.
+
+Twenty-six minutes. I watched from the steeple with the radio in my hand — same louver, same binoculars, the same three hundred yards of Cedar Street I had spent that morning looking down. I did not put the glasses down once. Somewhere in the middle of it I noticed that I had put the three of them in an order, and I am not going to pretend I did not know what the order was for.
+
+The suitcase was clothes. The duffels were not. Rice, dried beans, a case of chicken broth, two bottles of ibuprofen, a sack of hard candy, batteries, a camp stove with three canisters, and eleven cans of the kind of soup nobody buys unless they are buying for a bad month.
+
+Maria wrote all of it on the back of a church bulletin and put it on the shelf in her order, heavy and low in front, light and high at the back.
+
+"Four days," she said, when she was finished. "For seven of us."
+
+That was the whole of what nine days of a careful man came to. Maria was the only one in that basement willing to say it out loud. I have never once heard anybody thank her for that.
+
+They can put hands on you. They will not do it while you can get away.
 
 ---
 
-"Craig Lyle," Jim said. He was sitting at the folding table with his coffee, his metoprolol, and his Bible. He didn't look surprised. "Sheriff's deputy. His wife Tammy runs the range on Highway 64. Son Brett, plays linebacker for Clarksville."
+"Somebody has to go tell him," Jim said. "Whoever is in that house. He drew that man out into the open and he has no idea that he did it."
+
+"You know who it is?"
+
+"Craig Lyle." He had come down and made coffee and taken his metoprolol and sat at the folding table with his Bible shut under one hand, and he had not opened it. "Sheriff's deputy. His wife Tammy runs the range on Highway 64. Son Brett, plays linebacker for Clarksville."
 
 "He's using a bullhorn," I said.
 
 "Craig would."
 
-"He's drawing them. I watched three Turned start walking toward his house in the last five minutes."
+"He's drawing them. He drew that man on Cedar and he drew the two that got to him first."
 
 Jim sipped his coffee. "Craig is a good man. He protected this town for twenty years. He's doing what he knows how to do."
 
-"What he knows how to do is drawing every Turned in a half-mile radius to his front yard. I don't know what happens when enough of them show up in one place, but I don't want to find out."
+"What he knows how to do is drawing every Turned in a half-mile radius to his front yard. There were twenty-five in the Walmart lot on Friday, standing closer together than they stand anywhere else, and some of them had started twitching. I don't know what that turns into. I know I don't want it three blocks from here."
 
 Jim set his mug down. He looked at me with the patient, measuring expression that I'd learned meant he was about to say something I needed to hear and didn't want to.
 
@@ -1559,7 +1826,9 @@ Jim set his mug down. He looked at me with the patient, measuring expression tha
 
 The kitchen was very quiet. Ruth, at the top of the stairs, had stopped pretending to read.
 
-"I wasn't —" But I was. The thought had been there, half-formed, ugly, that the Lyles' noise was pulling Turned north and that was good for us. I hadn't articulated it because that would mean being the kind of person who calculates the value of another family's danger. I didn't want to be that person, but I was, and Jim had seen it before I had.
+"I wasn't —"
+
+But I was. Jim had got there before me. It was my thought.
 
 "We need to talk to them," Jim said.
 
@@ -1577,19 +1846,19 @@ The "you" carried weight. She didn't mean it cruelly. She meant: you, the kid wh
 
 ---
 
-They went at noon, when I'd observed the Turned were most dispersed. I watched from the steeple, walkie-talkie in hand, the same setup as every mission since we'd found the radios. I called down the positions, they adjusted their route. Jim and Marcus walked north on the residential streets behind the church. Side streets, quiet, a few Turned visible at distance but none close. They moved at Jim's pace, which was the pace of a man who'd been walking calmly through a dangerous world for two weeks and had elevated it to an art form.
+They went at noon, when I'd observed the Turned were most dispersed. I watched from the steeple, walkie-talkie in hand, the same setup as every mission since we'd found the radios. I called down the positions, they adjusted their route. Jim and Marcus walked north on the residential streets behind the church. Side streets, quiet, a few Turned visible at distance but none close. They moved at Jim's pace, which was the pace of a man who'd been walking calmly through a dangerous world for ten days and had elevated it to an art form.
 
-I had the binoculars. Sienna was beside me, she'd insisted on steeple duty during the mission, and we were sitting eighteen inches apart in the narrow space and I was acutely aware of every one of those eighteen inches because I was fifteen and the person next to me was Sienna Okafor.
+I had the binoculars. Sienna was beside me — she'd insisted on steeple duty during the mission — and we were sitting eighteen inches apart in the narrow space. I was acutely aware of every one of those eighteen inches, because I was fifteen and the person next to me was Sienna Okafor.
 
-She smelled like soap. The church had bar soap in the bathroom and she used it and she smelled like Ivory soap and I hated my brain for noticing this during a surveillance operation.
+She smelled like the Ivory bar in the church bathroom. I hated my brain for noticing that during a surveillance operation.
 
 "They're there," Sienna said. She had sharper eyes than me. Through the binoculars I found them: Jim and Marcus at the Lyles' porch. Craig Lyle had come out. Big man, crew cut, sheriff's department jacket, rifle in his hands but pointed down. Body language: wary, not hostile. He shook Jim's hand.
 
-They talked for twenty minutes. I couldn't hear it. I could read posture: Jim leaning forward, earnest, palms open. Marcus standing back, arms crossed, the body language of a man offering backup, not argument. Craig listening. Head tilting. The small adjustments people make when they're processing information that doesn't fit their model.
+They talked for twenty minutes. I couldn't hear it. I could read posture: Jim leaning forward, earnest, palms open. Marcus standing back, arms crossed, offering backup, not argument. Craig listening. Head tilting. The small adjustments people make when they're processing information that doesn't fit their model.
 
 Then Craig shook his head. Politely. He clapped Jim on the shoulder. He said something. Jim said something back. Craig went inside.
 
-Jim and Marcus walked back. Twenty minutes there, twenty minutes home. My heart rate was elevated the entire time and when they came through the side door I realized I'd been clenching my jaw so hard my teeth ached.
+Jim and Marcus walked back. My heart rate was elevated the entire time and when they came through the side door I realized I'd been clenching my jaw so hard my teeth ached.
 
 "He listened," Jim said. "He didn't hear."
 
@@ -1607,13 +1876,11 @@ Ruth's voice came from the top of the stairs. "Cognitive dissonance. The brain r
 
 Jim looked at her, then at me. "Knowing why he won't listen doesn't help him listen."
 
-"No," Ruth said. "But it tells you what you're up against. The human brain is its own obstacle, and it might be the bigger one." She went back to her book.
+"No," Ruth said. "But it tells you what you're up against." She went back to her book.
 
 ---
 
-That afternoon, Ruth did something that changed my model of her.
-
-We had a problem. The church's water supply was gravity-fed from the municipal tower, and the pressure had been dropping for days. The tank on the roof, a supplemental cistern Jim had installed years ago for the baptistery, had a float valve that regulated inflow, and the valve was stuck. No pressure meant no refill. We had maybe two days of stored water.
+That afternoon we had a problem. The church's water supply was gravity-fed from the municipal tower, and the pressure had been dropping for days. The tank on the roof, a supplemental cistern Jim had installed years ago for the baptistery, had a float valve that regulated inflow, and the valve was stuck. No pressure meant no refill. We had maybe two days of stored water.
 
 Dale offered to climb to the roof. Marcus said he'd go. Jim said it was his church and his roof. I started calculating whether we could rig a manual pump from parts in the building.
 
@@ -1629,19 +1896,7 @@ She came back down with grease on her hands and her cardigan askew.
 
 She went back upstairs to her novel.
 
-I updated my mental model of Ruth Fenn: a woman who'd spent forty years alongside a tradesman and absorbed a skillset none of us had thought to ask about because we'd been too busy being corrected about grammar.
-
-The assumptions you don't question are the ones that kill you. I'd written that in the notebook about the Lyles. It applied closer to home than I'd realized.
-
-**JOURNAL ENTRY #5:**
-
-*Day 10. Two modes confirmed. Herding is coordinated strategy. The food-driven behavior is coordinated predation. I suspect there's a third, something that happens when enough of them gather in one place. I don't have evidence yet. I have a feeling, and feelings aren't data.*
-
-*The clothing pattern connects to the green skin and the light orientation. Bare feet first, then shirts. The oldest Turned are the most exposed. The organism is systematically removing anything that covers the skin. I'm circling something I'm not ready to name.*
-
-*Maria is already planning what to do with the Lyles' supplies when they fall. I think she always sees the cost. I think the cost is what she's calculating when the rest of us think she's just counting cans.*
-
-*Ruth called Craig's situation cognitive dissonance. She might be describing mine too. I understand the trapdoor and still can't act on it. Knowing and doing are separated by a gap I haven't figured out how to cross. The textbook doesn't have a chapter for that.*
+The assumptions you don't question are the ones that kill you. I'd written that in the notebook about the Lyles.
 
 ---
 
@@ -1661,9 +1916,9 @@ I put my pen down. "You're planning to scavenge the Lyles' supplies."
 
 "Maria —"
 
-"I'm not saying don't help people. I'm saying know the cost. And I'm saying that if something happens over there, the supplies in that house become available and we need to be ready to get them before the rain ruins them or we lose the chance."
+"I'm not saying don't help people. You know my position. I'm saying that if something happens over there, the supplies in that house become available and we need to be ready to get them before the rain ruins them or we lose the chance."
 
-She was right. I hated that she was right. I hated more that the thought hadn't occurred to me. That Maria had looked at the Lyles' situation and calculated the caloric contingency before I had.
+She was right. I hated that she was right. I hated more that she'd got there first.
 
 "That's cold," I said.
 
@@ -1671,12 +1926,28 @@ She was right. I hated that she was right. I hated more that the thought hadn't 
 
 She went to bed. I sat at the table and stared at my map and thought about whether there was a real line between being cold and being right, or whether we drew it after the fact to feel better about decisions we'd already made.
 
+**JOURNAL ENTRY #5:**
+
+*It did not kill him and it could have, at any second of those four minutes, with one hand. That is the part I cannot put down. It hurt him precisely as much as it needed to and then it stopped, and what it stopped at was a man who could still stand up and walk. A corpse is calories. A living one is another one of them. It was not being cruel. Cruel would mean it wanted something from his suffering. It wanted a number in his blood, and pain is the fastest way anyone has ever found to raise one.*
+
+*I have had it backwards for nine days. I thought the rule was that they don't touch you. The rule is that they don't touch anybody who can leave.*
+
+*Day 10. Two modes confirmed. Herding is coordinated strategy. The food-driven behavior is coordinated predation. I suspect there's a third, something that happens when enough of them gather in one place. I don't have evidence yet. I have a feeling, and feelings aren't data.*
+
+*The clothing pattern connects to the green skin and the light orientation. Bare feet first, then shirts. The oldest Turned are the most exposed. The organism is systematically removing anything that covers the skin. I'm circling something I'm not ready to name.*
+
+*Maria is already planning what to do with the Lyles' supplies when they fall. I think she always sees the cost. I think the cost is what she's calculating when the rest of us think she's just counting cans.*
+
+*Ruth called Craig's situation cognitive dissonance. She might be describing mine too. I understand the trapdoor and still can't act on it. Knowing and doing are separated by a gap I haven't figured out how to cross. The textbook doesn't have a chapter for that.*
+
+---
+
 
 # Chapter 11: What the Radio Said
 
 On Day 12, Dr. Moss gave us a longer broadcast.
 
-Marcus had been working the CB every evening, scanning Channel 21, catching fragments. Most were static. Some were repetitions of things we'd already heard: the endocrine mechanism, the beta-blocker protocol. But on this evening, the atmospheric conditions aligned or her transmitter was running better or whatever variables govern radio propagation decided to cooperate, and we got twelve unbroken minutes.
+Marcus had been working the ham set every evening, hunting her up and down two bands, catching fragments. Most were static. Some were repetitions of things we'd already heard: the endocrine mechanism, the beta-blocker protocol. But on this evening, the atmospheric conditions aligned or her transmitter was running better or whatever variables govern radio propagation decided to cooperate, and we got twelve unbroken minutes.
 
 Everyone gathered in the basement. Jim in his chair. Ruth on a folding chair with her novel closed on her lap. Dale carving. He'd finished the beagle and was starting something new, a bird of some kind, though it was too early to tell what species. Maria standing by the pantry closet with her arms crossed. Sienna sitting on the floor with her back against the wall, legs extended, the posture of an athlete at rest, which still looked more alert than most people standing up. And me, at the table, with the notebook open and a pen in my hand, writing as fast as I could.
 
@@ -1688,7 +1959,7 @@ She paused. I could hear her turning a page.
 
 "I want to address a misconception that may be costing lives. Many survivor groups have adopted a fortification strategy, boarding windows, arming perimeters, concentrating in defensible positions. This strategy is counterproductive. The organism's collective behavior is drawn to human activity. Noise, light, electromagnetic output, and particularly the biochemical signatures of stress: all of these attract the Turned. Fortification concentrates these signals. Every defended position I have observed or received reports about has followed the same trajectory: the defenses attract Turned, the Turned accumulate, and when the local density exceeds a critical threshold, what I'm calling the density threshold, the collective behavior destabilizes."
 
-She said it the way a scientist reads from data. Measured, and entirely without opinion.
+She said it the way a scientist reads from data.
 
 "Below the threshold, the Turned exhibit patient herding behavior. Targeted social manipulation. Voice mimicry. They are coordinated, strategic, and nonviolent. Above the threshold, the coordination collapses into undirected destruction. The patient predator becomes a demolition event. The threshold varies. I do not yet have reliable numbers, and I want to stress that I do not have reliable numbers, because giving you a number that's wrong could get you killed. What I can tell you is that the threshold appears to depend on spatial density, not raw count. Thirty Turned spread across a square mile are below threshold. Thirty in a parking lot may not be."
 
@@ -1696,7 +1967,7 @@ I was writing as fast as I could. Sienna was watching me write. Marcus had his h
 
 "The implications for survival are these: stay small. Stay quiet. Do not concentrate. Do not rely on fortification to save you. Do not engage. If you are receiving this and you are alive, it is because your biochemistry is below the activation threshold. Do not do anything that raises it. Every fortress is a countdown. Every act of defense is an invitation."
 
-Static intruded for a few seconds. Then she came back, and her voice had shifted: less clinical, more human, as if she'd looked up from her notes and was speaking directly to whoever was listening.
+Static intruded for a few seconds. Then she came back. Her voice had shifted: less clinical, more human, as if she'd looked up from her notes and was speaking directly to whoever was listening.
 
 "There is more to communicate. The organism's adaptation rate is accelerating. The Turned I observe on campus are more coordinated, more efficient, and more physically resilient than the Turned from week one. This is not a static threat. It is improving. I have data on this, spectrographic analysis, behavioral timelines, that I cannot transmit by radio. If you can reach this facility, I can share what I know. And what I know may, I want to be careful about promising, may include countermeasures."
 
@@ -1704,7 +1975,7 @@ A pause.
 
 "If you are hearing this and you are weighing whether to move: the risk of staying increases every day. The risk of moving can be managed. I recommend low-density routes. Avoid highways, interchanges, and urban corridors. The Ozark National Forest is largely depopulated. The ridgeline trails offer —"
 
-Static swallowed her. The signal broke. Marcus adjusted the antenna, scanned, found nothing. Channel 21 was empty.
+Static swallowed her. The signal broke. Marcus walked the dial up and back, found nothing. The band was empty.
 
 ---
 
@@ -1728,7 +1999,7 @@ Nobody decided that. Nobody in that pit wanted it. It was just what happens when
 
 That is not what Dr. Moss said. It is what she meant, and I understood it faster in my own words than I had in hers, and I am recording that because I spent six weeks assuming her vocabulary was better than mine at the thing her vocabulary was for.
 
-"I've been counting," I said. "The Walmart cluster hit twenty-five and I saw behavioral changes. Twitchiness, agitation. The Lyles have maybe twenty in their perimeter and the count is growing." I wrote the number in the notebook and circled it. The most important number was the one nobody could give us.
+"I've been counting," I said. "The Walmart cluster hit twenty-five and I saw behavioral changes. Twitchiness, agitation. The Lyles have maybe twenty-five in their perimeter and the count is growing." I wrote the number in the notebook and circled it. The most important number was the one nobody could give us.
 
 **JOURNAL ENTRY #6:**
 
@@ -1742,7 +2013,7 @@ That is not what Dr. Moss said. It is what she meant, and I understood it faster
 
 Dale's knife had stopped moving.
 
-This was notable because Dale's knife never stopped moving. In the week I'd known him, his hands had been in constant motion, carving, whittling, shaping. The beagle. The bird. Small abstract things he didn't name. The motion kept his brain from spinning into the places it went when it was idle.
+Dale's knife never stopped moving, not once, in a week. The beagle, the bird, small shapes he didn't name.
 
 The knife was still.
 
@@ -1760,19 +2031,19 @@ The question hung in the air. I looked at Dale and saw terror behind it: the spe
 
 "It could."
 
-Dale picked up the knife. Started carving again. The strokes were tighter, faster, removing more material than necessary. He was making a new shape and he was making it angry.
+Dale picked up the knife. Started carving again. The strokes were tighter, faster, removing more material than necessary. He was making a new shape. He was making it angry.
 
 Maria, from the pantry closet, said: "How much Suboxone do we have?"
 
-"Eighteen days," Dale said. Without looking up. He'd been counting. Of course he'd been counting. "And then I find out whether twelve years of sobriety and six months of yoga are enough to keep my nervous system below whatever the line is." He looked up. His eyes were flat. "I'll let you know."
+"Sixteen days," Dale said. Without looking up. He'd been counting. Of course he'd been counting. "And then I find out whether twelve years of sobriety and six months of yoga are enough to keep my nervous system below whatever the line is." He looked up. His eyes were flat. "I'll let you know."
 
 ---
 
-That evening nobody wanted to be alone and nobody wanted to talk about what Moss had said, so we didn't. Jim made coffee — the last of the good grounds, not the instant — and didn't apologize for the extravagance. Ruth read aloud from her romance novel, not because anyone asked but because the silence needed filling, and she chose to fill it with a scene involving a Scottish duke and an heiress and a misunderstanding about a horse, and it was so absurdly, magnificently irrelevant that we all just listened. Maria corrected a plot point. Dale said the horse breed was wrong. Marcus said he'd driven through Scotland once and the roads were terrible. These observations had nothing to do with anything and that was the entire point.
+That evening nobody wanted to be alone and nobody wanted to talk about what Moss had said, so we didn't. Jim made coffee — the last of the good grounds, not the instant — and didn't apologize for the extravagance. Ruth read aloud from her romance novel, not because anyone asked but because the silence needed filling. She chose a scene involving a Scottish duke, an heiress, and a misunderstanding about a horse. It was so absurdly, magnificently irrelevant that we all just listened. Maria corrected a plot point. Dale said the horse breed was wrong. Marcus said he'd driven through Scotland once and the roads were terrible.
 
-Sienna was sitting on the floor near the stairs, stretching: a habit from her old life that she maintained the way Dale maintained his carving, a way of telling her body it still existed for a reason. At one point she caught my eye and made a face — a small, private expression that meant *this is ridiculous and I'm grateful for it* — and I made a face back that meant approximately the same thing, and the exchange lasted half a second and contained more communication than anything I'd written in the notebook all week.
+Sienna was sitting on the floor near the stairs, stretching. She did it the way Dale carved, and for the same reason. At one point she caught my eye and made a face — a small, private expression that meant *this is ridiculous and I'm grateful for it* — and I made a face back that meant approximately the same thing. The exchange lasted half a second, it contained more communication than anything I'd written in the notebook all week.
 
-We didn't solve anything that evening. We didn't plan or strategize or calculate. We just occupied the same room and let the room be enough. I am recording this because the journal is supposed to be a survival document, and this was survival: the kind where you remind yourself that the people around you are people and not just assets on a board.
+I am recording this because the journal is supposed to be a survival document. This was survival: the kind where you remind yourself that the people around you are people and not just assets on a board.
 
 Marcus broke the quiet. He was sitting on his pew, back against the wall, flask between his knees.
 
@@ -1788,7 +2059,7 @@ The room changed. Ruth's novel lowered an inch. Dale's knife paused mid-stroke. 
 
 "They're standing in a parking lot in the rain using dead people's voices to scare other people into joining them. That's not people behavior, Jim."
 
-Nobody had an answer. The question hung in the basement like smoke. Nobody answered it. Nobody put it away, either.
+The question hung in the basement like smoke. Nobody answered it. Nobody put it away, either.
 
 That night Marcus woke the basement.
 
@@ -1800,7 +2071,7 @@ Marcus said nothing. After a minute his breathing slowed. He lay back down. The 
 
 In the morning nobody mentioned it. But the silence was different: the silence of people who'd all been awake in the dark thinking the same thing and waiting for someone else to say it.
 
-I said it. Over breakfast, the cold oatmeal, Ruth's insistence, I said: "What happens if someone turns from a nightmare?"
+I said it over breakfast — the cold oatmeal, Ruth's insistence. "What happens if someone turns from a nightmare?"
 
 The oatmeal got very quiet.
 
@@ -1810,7 +2081,11 @@ The oatmeal got very quiet.
 
 "Would we know?" Ruth asked. Her hands were steady on her coffee mug but her knuckles were white. "If someone turned in their sleep. Would we know immediately, or would they — would the organism —"
 
-"Mimic," I said. "The organism mimics. That's what herding *is.* It uses the host's voice, the host's face. If someone turned in the dark, alone, among sleepers —" I stopped. The image was there: one of us, lying still, eyes open in the dark, the grin spreading, listening to the others breathe. Using our names. *Hey, you okay?* in a voice you'd been trusting for two weeks. "We might not know until it was too late."
+"It wouldn't need to bother," I said. "The voices are for people who can still get away from it. Nobody in this room can get away from it."
+
+Ruth put the mug down.
+
+"Six of us asleep on a floor in the dark," I said. "Every one of us is the man on Cedar Street."
 
 The basement was very still.
 
@@ -1842,7 +2117,7 @@ Nobody answered. The word *kill* sat on the table like something physical.
 
 "We should say it now," Maria said. She put down the can she was holding. "Each of us. What we want done if it happens to us. On the record. So nobody has to guess, and nobody has to carry the guilt of choosing for someone else."
 
-The room went very quiet. Jim opened his mouth, I could see him reaching for a way to steer us away from this, but Maria was already looking at him.
+Jim opened his mouth, I could see him reaching for a way to steer us away from this, but Maria was already looking at him.
 
 "I'll go first," she said. "If I turn, you restrain me. Tie me to something solid. Wait twenty-four hours. If nothing changes, if I'm not coming back, you put me outside and you walk away. You do not waste food or water keeping something alive that isn't me anymore."
 
@@ -1878,9 +2153,9 @@ We set up the rotation that morning. Two-hour shifts, midnight to six. Jim took 
 
 I wrote it in the notebook: *We are now watching ourselves the way we watch the Turned. The perimeter is inside the room.*
 
-And separately: *Marcus dreams about Ava. The phone screen going dark. Three days in the cab with nothing but bourbon and a dead phone and the sound of Turned walking past the windows. He carries the dream the way he carries the phone, something broken he won't put down.*
+And separately: *Marcus dreams about Ava. The phone screen going dark. Three days in the cab with nothing but bourbon, a dead battery, the sound of Turned walking past the windows. He carries the dream the way he carries the phone, something broken he won't put down.*
 
-I went up to the steeple after the broadcast. I needed to think, and thinking happened better with the binoculars and the long view: the park, the road, the Lyles' compound to the north, the Walmart across the interstate to the south. The November sun was low, casting long shadows across the parking lot. The Turned stood in their positions, faces angled toward the light.
+I went up to the steeple that afternoon. I needed to think, and thinking happened better with the binoculars and the long view: the park, the road, the Lyles' compound to the north, the Walmart across the interstate to the south. The November sun was low, casting long shadows across the parking lot. The Turned stood in their positions, faces angled toward the light.
 
 Jim came up the stairs about twenty minutes later. He didn't say anything at first: just stood at the louvers, looking out at the parking lot with the expression of a man conducting a service for people who couldn't hear him.
 
@@ -1890,11 +2165,11 @@ I found him through the binoculars. A heavyset man in a flannel shirt, face tilt
 
 "He directed the choir," Jim said. "Twenty-two years. Every Sunday, Wednesday rehearsal, Christmas cantata. He had this thing he did" — Jim raised his right hand, fingers together, making a small scooping motion — "when the sopranos came in. Like he was pulling the sound out of the air."
 
-I looked again. Tom Hadley's hands were at his sides. Then, so subtle I would have missed it without the binoculars, his right hand moved. Fingers together, a small scooping motion, the ghost of a cue to singers who would never sing again. The motion lasted two seconds. Then his hand dropped and he was still.
+I looked again. Tom Hadley's hands were at his sides. Then, so subtle I would have missed it without the binoculars, his right hand moved. Fingers together, a small scooping motion, the ghost of a cue to singers who would never sing again. The motion lasted two seconds. Then his hand dropped. He was still.
 
 "That's not the organism," Jim said. "The organism doesn't know how to conduct a choir. That's Tom."
 
-I lowered the binoculars. Jim was watching Hadley the way a father watches a sleeping child. With tenderness and with the specific grief of seeing someone present and unreachable at the same time.
+I lowered the binoculars. Jim was watching Hadley the way a father watches a sleeping child.
 
 "Marcus asked if we could kill them," I said.
 
@@ -1914,13 +2189,13 @@ I lowered the binoculars. Jim was watching Hadley the way a father watches a sle
 
 He went back downstairs. I stayed in the steeple and watched Tom Hadley conduct his empty choir, and I didn't know which possibility unsettled me more. That he was still in there, or that he wasn't and the organism was borrowing his hands for a purpose I couldn't fathom.
 
-I was revising assumptions. You observe. You form a model. The model predicts behavior. When the behavior deviates, you revise. You don't get attached to the model.
+Four modes now. Herding needs us to panic. The collapse needs us to gather. The feeding needs us to already be dead.
 
-What Moss had done was add a floor under the thing I already suspected and a ceiling I hadn't imagined. The herding I understood. The density threshold I had felt coming and had no name for. The hunger was new, and it was the one that scared me, because the first two require us to do something wrong and the third one only requires them to be hungry.
+The fourth needs nothing from us at all, except that we be somewhere we cannot leave. I had it in the notebook as hunger for two days. It is not hunger. It is hunting — and it does not need us to be frightened when it starts, because it can see to that part itself.
 
 Ruth would have called it the Red Queen hypothesis. She had a Lewis Carroll reference for everything, thirty-nine years of teaching lodged in her brain like sediment. "It takes all the running you can do, to keep in the same place." In evolutionary biology, the idea is simple: in an arms race, you have to keep adapting just to maintain your position. The organism adapts, so you adapt, so it adapts again, and the race never ends.
 
-We were in a Red Queen race and we were losing. Not because we weren't adapting. We were. But our adaptation was cognitive, social, slow. The organism's adaptation was biological, collective, fast. We were playing chess against something that was rewriting the rules between moves.
+We were in a Red Queen race and we were losing it.
 
 The sun went down. The Turned shifted. Sixteen faces turned toward the last of the light. Pembrook's skin, in the steeple binoculars, was visibly green now: not the grey-green of week one but a darker, almost vegetal shade, concentrated on his face and forearms. The sun-exposed surfaces. I wrote it in the notebook and drew an arrow connecting it to the sunflower observation from week one and didn't write what I thought it meant because I wasn't ready.
 
@@ -1937,7 +2212,11 @@ On Day 12, while the Moss broadcast was still settling into everyone's models, S
 
 I tossed a hymnal page. Crumpled, golf-ball-sized. It hit the gravel two feet from the Turned. Nothing. A gust could have done it. The Turned's eyes didn't move.
 
-Sienna pulled off her shoe — a canvas sneaker, one of the church donation pairs — and threw it. Not at the Turned. Near her. The shoe landed with a soft thud in the gravel, three feet from the woman's bare toes.
+Sienna went down to the office and came back with something out of the donation box. A child's canvas sneaker, size four or five, no laces in it, one of a pair nobody in that building was ever going to wear.
+
+I had been about to suggest my own shoe. I am glad I didn't get there first, because we were nine days from walking sixty miles and I would have thrown a shoe into a parking lot to find out a thing about a woman in a housecoat.
+
+She threw it. Not at the Turned — near her. It landed with a soft thud in the gravel, three feet from the woman's bare toes.
 
 The Turned looked down.
 
@@ -1953,7 +2232,7 @@ Sienna and I looked at each other.
 
 Sienna stared at the shoe on the doorstep. "She didn't come inside. She didn't try the door. She just... gave it back."
 
-"Because we're not a threat. We're below threshold. The organism has *filed* us." I wrote it in the notebook. My hand was shaking slightly. Not from fear. From the implications. "They know exactly where we are. They've known since Jim put the sign up. And they're choosing not to act because we're more useful alive, they are not hungry. We're fear batteries they're not able to harvest yet."
+"Because we're not a threat. We're below threshold. The organism has *filed* us." I wrote it in the notebook. My hand was shaking slightly. Not from fear. From the implications. "They know exactly where we are. They've known since Jim put the sign up. And they're choosing not to act because we're more useful alive than eaten. We're fear batteries they haven't worked out how to harvest yet."
 
 We spent the next hour testing proximity. From the steeple we watched Jim's morning walk: his daily circuit of the parking lot, slow, calm, passing within ten feet of three Turned. No reaction. We watched a stray cat cross the lot: the Turned tracked it, the head-turn, but didn't pursue. The cat was too small to be worth the caloric effort, apparently. Or the organism didn't categorize cats as food yet.
 
@@ -1965,7 +2244,7 @@ Before I could ask what she meant, she was climbing out through the louver openi
 
 "Talk to?"
 
-"We tested objects. We tested proximity. We haven't tested conversation." She swung her legs over the sill and lowered herself onto the roof. The shingles were old and gritty and she moved on her stomach, spreading her weight, inching toward the edge on her elbows. I watched from the louver with my heart rate doing exactly what it shouldn't.
+"We tested objects. We tested proximity. We haven't tested conversation." She swung her legs over the sill and lowered herself onto the roof. The shingles were old and gritty. She moved on her stomach, spreading her weight, inching toward the edge on her elbows. I watched from the louver with my heart rate doing exactly what it shouldn't.
 
 The Turned below was a woman in a housecoat: one of the regulars, someone who'd been standing in the church parking lot since before I'd started counting. She faced the morning sun with the standard herding posture: vacant eyes, the faint smile, hands loose at her sides.
 
@@ -2009,25 +2288,23 @@ I wrote it down. *Turned produce verbal fragments. Social phrases, habitual sent
 
 "And what? We don't know what happens. We don't know if killing one activates the others. We don't know if the organism has a defense mechanism we haven't seen."
 
-"We don't know," I agreed. But the shoe on the doorstep was bothering me in a way I couldn't articulate. The Turned didn't flinch from objects. They didn't react to proximity. They passively allowed you to approach. It was like walking up to a machine that was turned off. Until you remembered that the machine was watching you, had filed you, and had returned your shoe to your door with the casual precision of something that understood property and territory and the relationship between the two.
+"We don't know," I agreed. But the shoe on the doorstep was bothering me in a way I couldn't articulate. The Turned didn't flinch from objects. They didn't react to proximity. They passively allowed you to approach. It was like walking up to a machine that was switched off, if the machine had already put your shoe back on your doorstep.
 
-The passivity wasn't weakness. It was strategy. And strategy implies a response to deviation.
+The passivity was strategy. And a strategy has a response to deviation.
 
 ---
 
 I decided to go to the Lyles on Day 13.
 
-I need to explain what this meant because "decided to go" sounds small and it was the largest thing I'd done in my life. For thirteen days I had been a watcher. An observer. A recorder of other people's actions and other people's deaths. I had theories and data and a notebook full of patterns and I had done exactly nothing with any of it except survive. Jim put a sign in the window and saved lives. I put observations in a notebook and saved myself.
-
-And every time someone suggested I do more, I had the same ready answer: *I'm fifteen. I weigh a hundred and eighty pounds. I'm the strategy kid, not the action kid.* It came out as humor. It sounded like self-awareness. It was the most comfortable lie I owned: the one that said my limitations were fixed properties, like height or eye color, rather than choices I was making every day.
+"Decided to go" sounds small. For thirteen days I had been a watcher. An observer. A recorder of other people's actions and other people's deaths. I had theories, data, a notebook full of patterns and I had done exactly nothing with any of it except survive. Jim put a sign in the window and saved lives. I put observations in a notebook and saved myself.
 
 The Moss broadcast changed things. She'd confirmed the density threshold. She'd said fortification was a countdown. The Lyles' perimeter was at twenty-seven Turned, I'd counted that morning, and the behavior was changing. More restless. More circling. The patient herding was giving way to something tighter, more compressed, and I could feel the threshold approaching.
 
-Jim had tried and failed. Marcus had tried and failed. They'd tried as adults, with authority and diplomacy, and Craig had listened respectfully and dismissed them because his mental model was stronger than their words. But Jim and Marcus didn't have the data. They had a principle, stay calm, and a principle without evidence is just an opinion, and Craig Lyle had plenty of opinions of his own.
+Jim had tried and failed. Marcus had tried and failed. They'd tried as adults, with authority and diplomacy. Craig had listened respectfully and dismissed them because his mental model was stronger than their words. But Jim and Marcus didn't have the data. They had a principle, stay calm. A principle without evidence is just an opinion, and Craig Lyle had plenty of opinions of his own.
 
 I had the data. I had the notebook. I had Moss's broadcast transcribed in my handwriting. And I had the specific, granular, observation-by-observation record of every pattern I'd tracked for two weeks: the herding mechanics, the density changes, the behavioral shifts at concentration. I couldn't make Craig *believe.* But I could make it harder for him to dismiss.
 
-There was something else, too. I'm writing this journal to be honest, so: I wanted to go because I thought my framework was better. Jim had tried faith. Marcus had tried authority. Neither had worked. And there was a part of me — the part that had spent thirteen years being the smartest kid in the room and the least useful person in it — that thought *data* would work where faith and authority hadn't, because data was *mine*, and mine was better. The ugly word for this is vanity. The comfortable word is confidence. The honest word is somewhere between them.
+There was something else. I wanted to go because I thought my framework was better. Jim had tried faith. Marcus had tried authority. Neither had worked. And there was a part of me — the part that had spent thirteen years being the smartest kid in the room and the least useful person in it — that thought *data* would work where faith and authority hadn't, because data was *mine*, and mine was better. The ugly word for this is vanity. The comfortable word is confidence. The honest word is somewhere between them.
 
 "I'm going to the Lyles," I told the group at breakfast. Cold oatmeal, no milk. Ruth had insisted on oatmeal because "it's a proper breakfast" and nobody argued with Ruth about propriety.
 
@@ -2059,9 +2336,9 @@ Sienna was watching me. She had the expression she got when I did something she 
 
 "I know you do. I'm saying it because —"
 
-"Because you care about what happens to me. I know." She said this flatly, factually, the way she said most things, and I felt my face get hot and looked at my oatmeal.
+"Because you care about what happens to me. I know." She said this flatly, factually, the way she said most things. I felt my face get hot and looked at my oatmeal.
 
-"Be back before noon," Jim said. "And Nate. Be kind. Craig is wrong but he's not stupid and he's scared. Scared people need kindness more than data."
+"Be back before noon," Jim said. "And Nate." He waited until I turned around. "Be kind. Craig is wrong, but he is not stupid and he is scared, and a scared man needs kindness a good deal more than he needs your data."
 
 I nodded. I didn't tell Jim that I had no idea how to be kind under pressure. Kindness was a skill I'd never practiced. Data I could do.
 
@@ -2073,7 +2350,7 @@ At the corner of Cedar, Sienna stopped. She had a rock in her hand: a smooth lan
 
 "If they move toward you," she said, "I bang the rock on the mailbox. Hard, continuous. They orient to the noise. Thirty seconds, maybe more. Enough time for you to move. I stop, walk back. They lose interest."
 
-The hymnal experiment. She'd been in the steeple when I dropped it. She'd been watching, and she'd built a tactic from what I'd observed, and she'd brought a rock.
+The hymnal experiment. She'd been in the steeple when I dropped it. She'd been watching. She'd built a tactic from what I'd observed. And she'd brought a rock.
 
 "You planned this."
 
@@ -2091,9 +2368,9 @@ I went.
 
 ---
 
-The Lyles' house was exactly what I'd seen from the steeple, but worse up close. Plywood over every window, screwed in, professional. The generator behind the house hummed: a Honda EU2200i, the quiet model, but quiet is relative and in the silence of a dead world even a quiet generator was a beacon. The American flag hung limp in the still morning air. The yard had been raked. The porch had been swept. Someone, Tammy, probably, had placed a potted plant by the front door, a chrysanthemum in a clay pot, orange and blooming. The normalcy of it hurt.
+The Lyles' house was exactly what I'd seen from the steeple, but worse up close. Plywood over every window, screwed in, professional. The generator behind the house hummed: a Honda EU2200i, the quiet model, but quiet is relative and in the silence of a dead world even a quiet generator was a beacon. The American flag hung limp in the still morning air. The yard had been raked. The porch had been swept. Someone, Tammy, probably, had placed a potted plant by the front door, a chrysanthemum in a clay pot, orange and blooming.
 
-Turned were visible. I counted nine in the yard and the road directly out front, standing in the street, in the neighbor's yard, on the sidewalk across the road. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 78 BPM. Elevated but manageable.
+Turned were visible. I counted nine in the yard and the road directly out front — standing in the street, on the neighbor's lawn, on the sidewalk opposite. The rest of the twenty-seven were spread back through the neighboring lots and the cross streets. They tracked me as I walked up the front path. None approached. I was moving slowly. I was, according to the cuff I'd checked before leaving, at 90 BPM. Elevated but manageable.
 
 I knocked on the door. The plywood vibrated.
 
@@ -2121,7 +2398,7 @@ She opened the chain. Before I stepped inside, she looked at me: not my face, bu
 
 "Come in."
 
-Two questions. That was Tammy's protocol: a threat assessment, not a mimicry check. *Are you armed, are you sick.* Sensible and wrong. Craig's house was checking for weapons. Jim's church was checking for humanity. Only one of those approaches accounted for what the organism actually did.
+Two questions. That was Tammy's protocol: a threat assessment, not a mimicry check. *Are you armed, are you sick.* Sensible and wrong. Craig's house was checking for weapons. Jim's church was checking for humanity.
 
 The living room surprised me. Brett was on the couch cleaning a shotgun. I'd expected that. What I hadn't expected were the other people. A couple in their fifties sat at the dining table, the woman holding a mug with both hands, the man staring at the plywood-covered windows with the hollow look of someone who'd been staring at plywood for days. And near the kitchen doorway, a thin man in a trucker cap leaned against the wall with his arms crossed. Young, maybe mid-twenties, with road dust on his jeans and a wariness that said he'd walked a long way to get here.
 
@@ -2135,15 +2412,15 @@ Craig Lyle was exactly the man I'd expected from the steeple: big, capable, comp
 
 "I came on my own. I have information from a radio broadcast: a scientist at the University of Arkansas. She's studying the organism. She's describing what she's found, and some of it is relevant to your situation."
 
-"My situation." Not defensive. Curious. The way a cop listens to a witness. I respected this. I also recognized it as a framework about to collide with data it couldn't accommodate.
+"My situation." Not defensive. Curious. The way a cop listens to a witness. I respected this.
 
-I opened the notebook. I showed him the count: the Turned in his perimeter, plotted by day, the number climbing from fifteen on Day 8 to twenty-seven today. I showed him the behavioral observations: the shift from passive positioning to active circling, the increased restlessness, the tightening of the perimeter.
+I opened the notebook. I showed him the count: the Turned in his perimeter, plotted by day, the number climbing from twenty-one on Day 10 to twenty-seven today. I showed him the behavioral observations: the shift from passive positioning to active circling, the increased restlessness, the tightening of the perimeter.
 
-"They're drawn to the noise," I said. "The generator, the bullhorn. Every broadcast brings more. The count has been rising by two to three per day. At this rate, in a week you'll have thirty-five to forty."
+"They're drawn to the noise," I said. "The generator, the bullhorn. Every broadcast brings more. The count has been rising by two to three per day. At this rate, in a week you'll have forty or more."
 
-"Thirty-five. And?"
+"Forty. And?"
 
-"There's a threshold. When enough of them gather in a small enough space, the behavior changes. The patient herding breaks down into: the scientist calls it a 'density threshold.' Below it, they're strategic. Above it, they become destructive. Physically destructive. They've been observed tearing through structures. Plywood, drywall, framing."
+"There's a threshold. When enough of them gather in a small enough space, the behavior changes. The patient herding breaks down. The scientist calls it a 'density threshold.' Below it, they're strategic. Above it, the coordination collapses. Her words for what's on the other side of it were 'a demolition event.'"
 
 Craig's expression didn't change. He was listening. He was evaluating. Brett looked up from the shotgun when I mentioned the threshold. He didn't look impressed. The couple at the table were watching me with a different expression: not dismissal but recognition. They'd seen enough to know what I was describing. The trucker had turned his face to the plywood-covered window, arms still crossed.
 
@@ -2151,7 +2428,7 @@ The man in the trucker cap spoke from the wall. "The interchange," he said. "I c
 
 "My friend was there. She saw it."
 
-"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe four days." He paused. "On the fourth day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got," He stopped. "The ones who ran survived. The ones who fought didn't."
+"The soldiers were defending it. Full checkpoint. Barricades, vehicles, weapons. They held it for maybe two days." He paused. "On the second day the Turned came through the barricades like they weren't there. Not walking. Running. Screaming. The soldiers fired and every shot drew more. The noise, the guns, the shouting, the engines, it was like ringing a dinner bell. The soldiers who didn't run got—" He stopped. "The ones who ran survived. The ones who fought didn't."
 
 The couple at the table hadn't moved. The woman's knuckles were white on her mug. She'd heard this before. She was hearing it again and it was not getting easier.
 
@@ -2167,27 +2444,39 @@ Craig's jaw tightened. He turned to me fully.
 
 "It's not hiding. It's understanding the mechanism. The organism responds to biochemistry. To your stress hormones. When you fight, when you use the bullhorn, when Brett fires the shotgun, you're broadcasting exactly the signal that draws them in and pushes the count toward the threshold. Every act of defense is accelerating the countdown."
 
-"Every act of defense is keeping my family alive."
+"Every act of defense is keeping my family alive." He wasn't finished. "And you're telling me they're patient. Strategic. That they read fear off a person." He tipped his head toward the plywood. "Tammy's twelve feet from where you're standing. If they want her scared, what stops one of them walking up and putting hands on her? That'd do it. That'd do it in a second."
 
-"For now. The count is growing. The threshold exists. When it tips —"
+I had thought about this. I had not thought about it well enough to say it out loud to a man asking about his wife.
+
+"Because she can run," I said. "That's the whole of it. The scientist on the radio said *sustained.* Not a spike. It needs a few minutes with somebody who cannot get up off the ground. If one of them puts hands on Tammy in this kitchen it does not get a few minutes — it gets thirty seconds, and then she is fighting, or she is through the back door, or she is dead. And dead, she is only calories to it."
+
+Craig didn't say anything.
+
+"I watched one do it right, Monday morning, from the church steeple. A man on Cedar sat down because he couldn't go any further, and it knelt on his arms and spent four minutes taking his face apart without once touching anything that would have killed him. Then he got up and walked away with it." I made myself finish it, because it was the reason I had walked over here. "They don't take people who can run. They take people who can't. Everybody in this house is asleep eight hours a night behind boards you screwed on yourself."
+
+Tammy, in the kitchen doorway, had stopped moving.
+
+"And the count is still growing. The threshold exists. When it tips —"
 
 "If it tips."
 
-"When." I held his eyes. This was the hardest thing I'd ever done. Harder than the crossing, harder than Henderson's trailer, harder than the septic tank I didn't know was coming. Because this wasn't about my body surviving. This was about making another person hear something their brain was built to reject. "Craig, you're not wrong about any of the individual pieces. The boards work. The guns work. The perimeter works. But the system you've built is a magnet for the thing that overwhelms the system. The better your defenses, the more they come. The more they come, the closer to threshold. The closer to threshold —"
+"When." I held his eyes. This wasn't about my body surviving. It was about making another person hear something their brain was built to reject. "Craig, you're not wrong about any of the individual pieces. The boards work. The guns work. The perimeter works. But the system you've built is a magnet for the thing that overwhelms the system. The better your defenses, the more they come. The more they come, the closer to threshold. The closer to threshold —"
 
 "I heard you." His voice had an edge now. Not anger: the frustration of a competent man being told by a child that competence is the problem. "And I hear what you're not saying, which is that you want me to take down the boards and turn off the generator and put away the guns and just. Sit in the dark. Like your church group."
 
 "I want you to stop drawing them to your house. Turn off the generator at night. Stop the bullhorn. Reduce the signals. If the count drops below —"
 
-"And if it doesn't drop? If they stay? If more come anyway? Then I've given up my power and my light and my ability to defend my family and I'm sitting in the dark with nothing. Is that what you're recommending?"
+"And if it doesn't drop? If they stay? If more come anyway? Then I've given up my power, my light, my ability to defend my family and I'm sitting in the dark with nothing. Is that what you're recommending?"
 
 Brett racked the shotgun's slide: not loading it, just cycling the action, the mechanical sound of a statement being made. "This is the kid from the trailer park. The one who plays video games." He said "video games" as one says "finger-painting." "He's here to tell us how to survive? Dad, come on."
 
-I looked at Brett. He was everything the apocalypse was supposed to reward: strong, brave, young, capable. He could run faster than me, fight harder, lift more, endure more. In every survival scenario except this one, Brett Lyle would outlive me by decades. In this one, his strengths were what opened the trapdoor under him.
+I looked at Brett. In every survival scenario ever written except this one, Brett Lyle outlives me by forty years.
+
+In this one his strengths were the trapdoor.
 
 "I'm not telling you how to survive," I said to Craig. "I'm telling you what's happening to your perimeter. What you do with the information is your decision."
 
-Tammy had been standing in the kitchen doorway, listening. She hadn't said a word. She looked at me now with a specific kind of attention I'd seen on Sienna's face: someone evaluating something she hadn't decided about yet.
+Tammy still hadn't said a word. She looked at me now with a specific kind of attention I'd seen on Sienna's face: someone evaluating something she hadn't decided about yet.
 
 "The count," Tammy said. "You said twenty-seven. You've been tracking it?"
 
@@ -2233,7 +2522,7 @@ The trucker went quiet.
 
 Craig turned back to me. The anger had shifted. Still there, but underneath it now was something rawer. "And what if they're sick? What if this is a disease, and somewhere out there somebody's working on a cure? What if six months from now there's a treatment, and you've already gone out with your knife and your threshold and your *math*, and the people you thinned could have been saved?" His voice cracked on the last word. He caught it. "You want to put a number on Verna Rydell? She taught Sunday school for thirty years. She's standing in my yard right now. And you're telling me to go cut her throat because your spreadsheet says the number's too high."
 
-I had no answer. Not because he was wrong. He might not be wrong. We didn't know. Moss hadn't said the conversion was irreversible. She hadn't said it was reversible either. The absence of data cut both ways, and Craig was standing in the gap where the data should be and filling it with hope, which was the most human thing you could do and possibly the most dangerous.
+I had no answer. Not because he was wrong. He might not be wrong. We didn't know. Moss hadn't said the conversion was irreversible. She hadn't said it was reversible either. The absence of data cut both ways, and Craig was standing in the gap where the data should be and filling it with hope.
 
 Tammy was standing in the kitchen doorway. She hadn't spoken. She was looking at me with an expression I couldn't read: not anger, not agreement. Something more complicated. The look of a woman who'd already done the math I was proposing and arrived at the same answer and hated herself for it.
 
@@ -2241,9 +2530,9 @@ Tammy was standing in the kitchen doorway. She hadn't spoken. She was looking at
 
 He opened the door. I walked through it. The door closed behind me hard enough to rattle the chrysanthemum pot.
 
-I stood on the porch and my hands were shaking. Not from fear. From the collision between knowing I was right and knowing Craig was also right, and that both things being true meant there was no good answer, only less terrible ones. I'd proposed killing people. I'd done it calmly, with data, in a man's living room, to his face. Craig had called it murder and I couldn't argue because the only difference between what I'd described and murder was a spreadsheet.
+I stood on the porch and my hands were shaking. It was not fear that time either.
 
-This was exactly how Craig had felt when Jim tried. The vanity I'd carried here — *my data is better than your faith, my framework is sharper than your training* — had produced something worse than the same result. Jim had been dismissed politely. I'd been thrown out. And I deserved it, not because I was wrong about the numbers but because I'd said the unsayable thing out loud in the wrong room and expected math to make it clean.
+I'd proposed killing people. I'd done it calmly, with data, in a man's living room, to his face. He called it murder and I couldn't argue, because the only difference between what I'd described and murder was a spreadsheet.
 
 ---
 
@@ -2257,7 +2546,7 @@ I walked back to the corner of Cedar. Sienna was there, leaning against a mailbo
 
 "I pushed too hard. Said something I shouldn't have."
 
-She waited for more. I didn't give her more. After a few seconds she stopped waiting, and that was one of the things I was learning about Sienna. She could hear the silence where the words should be and she didn't try to fill it.
+She waited for more. I didn't give her more. After a few seconds she stopped waiting. She could hear the silence where the words should be and she didn't try to fill it.
 
 We walked back to the church. She walked beside me and the space between us was comfortable in a way it hadn't been a week ago. I noticed this and filed it and did not examine it because examining it would raise my heart rate.
 
@@ -2296,7 +2585,7 @@ I opened the notebook.
 
 On Day 15, we walked to the pharmacy.
 
-I want to describe this honestly, which means I need to tell you what a supply run looks like when the supplies you need aren't weapons or ammunition but pills that suppress your ability to be afraid. In every movie, in every game, the supply run is a set piece. Tactical gear, loaded weapons, a van with the engine running. Somebody says "let's move" and music plays and people do cool things under pressure. This was not that.
+In every movie, in every game, the supply run is a set piece. Tactical gear, loaded weapons, a van with the engine running. Somebody says "let's move" and music plays and people do cool things under pressure. This was not that.
 
 This was four people sitting in a church basement for two hours arguing about breathing.
 
@@ -2310,9 +2599,11 @@ This was four people sitting in a church basement for two hours arguing about br
 
 "Marcus, if it produces the same result, it's the same thing. We've been over this."
 
-They'd been over it. This argument ran underneath every conversation like a creek under a road. Jim and I had fought it to a draw. Marcus opted out by drinking bourbon. Dale by carving. Sienna by running push-ups until her arms shook. Exhausted muscles don't produce the same stress cascade as rested ones. We all got to the same place by different roads. The organism didn't care about the road.
+They'd been over it. That argument ran under every conversation we had like a creek under a road. Marcus opted out of it with bourbon, Dale with a knife, Sienna with push-ups until her arms shook.
 
-The plan was simple because complicated plans produce anxiety. Marcus and Jim would walk eight blocks east on Maple Street to the Ozark Family Pharmacy. Sienna and I would watch from the steeple. Ruth, Dale, and Maria would stay in the basement. If anything went wrong, if Sienna or I saw the walkers in trouble, we would do nothing. That was the plan. Do nothing. Because running to help was the most natural, most human, most lethal response available, and the plan had to account for our instinct to be decent, and the way it accounted for it was by forbidding it.
+The organism didn't care about the road.
+
+The plan was simple because complicated plans produce anxiety. Marcus and Jim would walk eight blocks east on Maple Street to the Ozark Family Pharmacy. Sienna and I would watch from the steeple. Ruth, Dale, and Maria would stay in the basement. If anything went wrong, if Sienna or I saw the walkers in trouble, we would do nothing. That was the plan. Do nothing. Because running to help was the most natural, most human, most lethal response available. The plan had to account for our instinct to be decent, and the way it accounted for it was by forbidding it.
 
 We did have one contingency. The hand-crank radio from Henderson's house was positioned on the church roof, wedged against the steeple base where it wouldn't blow off. If Jim and Marcus got into trouble, Sienna would climb out and crank it. Continuous noise, loud, from an elevated position two blocks away. The hymnal experiment had shown thirty seconds of attention from a single sound. A sustained broadcast should buy longer. Enough for two men to change direction, take a side street, disappear. It wasn't much. It was what we had.
 
@@ -2326,7 +2617,7 @@ Maria's eyes had the calculating look. "That's also how you'd test whether they 
 
 Jim was uncomfortable. I could see it in the way his hands pressed together. But he didn't object. Observation wasn't killing. Containment wasn't violence. "After the pharmacy," he said. "One thing at a time."
 
-The idea stayed on the table. Tabled, which in a small group is its own form of approval: the acknowledgment that the question deserved an answer.
+The idea stayed on the table. Tabled, which in a group that size is its own form of approval.
 
 Maria had argued against the mission entirely. "Jim has forty days of metoprolol. Ruth has twenty-five of atenolol. Dale has —" She'd paused, calibrating whether to say it. "Dale has his situation. We have time. Why risk two people for supplies we don't need this week?"
 
@@ -2354,9 +2645,9 @@ Sienna was beside me in the steeple. The space was narrow enough that our should
 
 "I can hear you. You're loud when you're stressed." She paused. "And when you're nervous."
 
-I chose to interpret "nervous" as referring to the mission and not to the eighteen-inch gap between her shoulder and mine. I adjusted my breathing and said nothing and she said nothing and the silence had a lot of things in it.
+I chose to interpret "nervous" as referring to the mission and not to the eighteen-inch gap between her shoulder and mine. I adjusted my breathing, said nothing. She said nothing. The silence had a lot of things in it.
 
-Through the binoculars: Jim and Marcus reached the end of the church's block. Turned were visible: three on Maple, two in a yard on the cross street.
+Through the binoculars: Jim and Marcus reached the end of the church's block.
 
 I keyed the walkie-talkie. "Three on Maple, north side. Two more in the yard on the cross street, east. You're clear on the south sidewalk."
 
@@ -2364,7 +2655,7 @@ Jim's hand moved to his belt: a brief acknowledgment tap, not a verbal reply. We
 
 Jim and Marcus walked past the three on Maple. Steady pace. No eye contact. The Turned tracked them, that slow head-turn, and didn't approach.
 
-Block two. A cluster of four Turned near a stop sign. I could see them before Jim and Marcus could: the elevation gave me a full block of advance warning.
+Block two. I could see around the corner and they could not, which was the whole reason I was in a steeple.
 
 "Four at the stop sign, block two. Tight cluster. Recommend the south side. Give them twenty feet."
 
@@ -2390,7 +2681,7 @@ Marcus stopped. He'd been steady for four blocks, his depression a chemical anch
 
 "He hasn't had bourbon in five hours. He rationed it for the walk, nothing beforehand, so his reflexes are sharp. But the rebound is hitting. Remember? Alcohol suppresses short-term, then the anxiety spikes. He's in the rebound window right now."
 
-I watched Marcus through the binoculars. He was standing in the middle of Maple Street, fifty feet from the pharmacy, and his hand was shaking and the two Turned in the parking lot were watching him. Not approaching. But watching, with that tilt, that evaluation.
+I watched Marcus through the binoculars. He was standing in the middle of Maple Street, fifty feet from the pharmacy. His hand was shaking. The two Turned in the parking lot were watching him. Not approaching. But watching, with that tilt, that evaluation.
 
 I keyed the radio. Kept my voice low, steady: the tone mattered as much as the words. "Jim. The two in the lot are watching but not moving. You have time. Marcus needs a minute."
 
@@ -2402,19 +2693,19 @@ Marcus opened his eyes. Nodded. They walked to the pharmacy.
 
 The pharmacy had been looted.
 
-The front door was broken: someone had put a rock through the glass in the first days. Inside, through the binoculars, I could see the mess: shelves knocked over, products scattered, the wreckage of a panicked raid. But as Marcus and Jim moved through the store, I could see what had been taken and what hadn't.
+The front door was broken: someone had put a rock through the glass in the first days. That was the whole of what eight blocks and a pair of binoculars gave me — a broken front, and then, the moment they stepped through it, nothing at all. I sat in a steeple looking at a building with two men somewhere inside it and was, for the next eleven minutes, the least useful person in Johnson County.
+
+What follows I got that evening from Marcus, who had gone down every aisle with a flashlight.
 
 Gone: the narcotics cabinet, smashed open, emptied. The OxyContin, the Vicodin, the Xanax: every controlled substance that people knew by name and reputation, stripped clean. The antibiotics, amoxicillin, azithromycin, ciprofloxacin, gone, because antibiotics are the thing you know you need in a disaster.
 
-Still there: metoprolol. Atenolol. Propranolol. Carvedilol. Bottles of beta-blockers sitting on shelves, undisturbed. Sertraline. Fluoxetine. Escitalopram. SSRIs, untouched. Clonazepam. Lorazepam. Anxiolytics, dusty and perfect. Buspirone. Hydroxyzine. The things that would have saved lives, sitting on shelves because people understood pain and didn't understand the trapdoor that was killing them.
+Still there: metoprolol. Atenolol. Propranolol. Carvedilol. Bottles of beta-blockers sitting on shelves, undisturbed. Sertraline. Fluoxetine. Escitalopram. SSRIs, untouched. Clonazepam. Lorazepam. Anxiolytics, dusty and perfect. Buspirone. Hydroxyzine. The things that would have saved lives. Every one of them in stock.
 
-The right supplies were always there. Nobody took them because nobody knew.
-
-Jim and Marcus loaded a bag. Through the binoculars I watched Marcus reading labels, selecting bottles, organizing by type. He was methodical now: the tremor was gone, replaced by the focus of a task. Jim kept watch. The two Turned in the parking lot had drifted to the far side, drawn by something to the east.
+What I could see was the parking lot. The two Turned in it had drifted to the far side, drawn by something to the east, and the doorway stayed empty for eleven minutes, and then Jim came out of it backward with a bag in his hand.
 
 "Route's clear back to block two," I radioed. "The cluster at the stop sign has dispersed: one left, stationary. Recommend the same path, south sidewalk."
 
-Jim's voice came through the static: the first time he'd transmitted. "Copy. Five minutes." The brevity was Jim: no wasted words, no wasted signal.
+Jim's voice came through the static, the first time he'd transmitted. "Copy. Five minutes."
 
 They made it back at 11:47 AM. Ninety minutes, round trip, for a walk that in the old world would have taken twenty minutes. Marcus came through the side door and set the bag on the folding table and unzipped it and inside were four months of metoprolol, three months of SSRIs, two months of benzodiazepines, and a collection of anxiolytics that nobody in the church except me could pronounce.
 
@@ -2424,9 +2715,9 @@ Ruth, descending the stairs, looked at the bottles. "That," she said, "is a meta
 
 Nobody argued with her.
 
-That night Jim broke out a bottle of grape juice he'd been saving in the sacristy — communion supplies, the good kind, not the Dollar General brand — and poured small cups for everyone, and we toasted nothing and everything, and Maria said "to surviving" and Ruth said "to antibiotics" and Marcus raised his cup and didn't say anything because he was smiling and Marcus smiling was rare enough to count as a toast on its own. Dale carved a small pill bottle out of a chunk of two-by-four and put it on the shelf next to the beagle and the cardinal, and when I asked him why, he said, "Because we did a hard thing and lived, and that should have a shape."
+That night Jim broke out a bottle of grape juice he'd been saving in the sacristy — communion supplies, the good kind, not the Dollar General brand — and poured small cups for everyone. We toasted nothing and everything. Maria said "to surviving." Ruth said "to antibiotics." Marcus raised his cup and didn't say anything, because he was smiling, and Marcus smiling was rare enough to count as a toast on its own. Dale carved a small pill bottle out of a chunk of two-by-four and put it on the shelf next to the others. When I asked him why, he said, "Because we did a hard thing and lived, and that should have a shape."
 
-We passed hours like that sometimes: not many, but enough. Enough to remember later. I don't narrate all of them because some things lose their meaning when you pin them down with words. But they happened more often than the fear, if I'm honest. The fear was louder but the ordinary hours were longer: the cups of grape juice, the chapters of the romance novel, the evenings where the only sound was Dale's knife and someone breathing the way you breathe when you're almost asleep. They would outweigh the crises by a factor of ten. The journal doesn't reflect this because journals are biased toward events, and sitting together in a basement drinking grape juice is not an event. But it should be.
+We passed hours like that sometimes. More often than the fear, if I'm honest. The fear was louder but the ordinary hours were longer: the cups of grape juice, the chapters of the romance novel, the evenings where the only sound was Dale's knife and someone breathing the way you breathe when you're almost asleep. They would outweigh the crises by a factor of ten. The journal doesn't reflect this because journals are biased toward events, and sitting together in a basement drinking grape juice is not an event. But it should be.
 
 ---
 
@@ -2448,7 +2739,7 @@ Sienna looked at her two pills like I'd handed her a dead insect.
 
 "It works until it doesn't. These are for when it doesn't."
 
-She put them in her pocket with the air of someone humoring a child, and I knew she'd carry them and I knew she'd never take them unless the alternative was turning. Sienna trusted her body the way Jim trusted his God. Completely, specifically, as a matter of identity. The propranolol wasn't medicine to her. It was an admission that the thing she'd built — the discipline, the breathing, the athlete's control over her own physiology — might not be enough. She wasn't wrong to resist that. She also wasn't wrong to carry them.
+She put them in her pocket with the air of someone humoring a child, and I knew she'd carry them and I knew she'd never take them unless the alternative was turning. Sienna trusted her body the way Jim trusted his God. Completely, specifically, as a matter of identity.
 
 Dale was sitting in his chair, carving. The beagle was finished. The bird was finished. It was a cardinal, I realized, the details emerging from the wood with the specificity of a man who noticed things and expressed them through his hands instead of his mouth. He was starting on something new. A turtle, I thought. Something with a shell.
 
@@ -2458,7 +2749,7 @@ He didn't look up. "I know."
 
 "Suboxone isn't a pharmacy medication. It's clinic-dispensed. The nearest clinic —"
 
-"Fort Smith. I know." His knife moved. The wood curled. "Eighteen days is thirteen now. I've been counting."
+"Fort Smith. I know." His knife moved. The wood curled. "Sixteen days is thirteen now. I've been counting."
 
 I set a book on the table between us: the PDR, the Physician's Desk Reference, brick-thick, that Marcus had grabbed from behind the pharmacist's counter. I'd been through it already, cross-referencing everything we had against everything that could theoretically touch an opioid receptor.
 
@@ -2508,9 +2799,9 @@ He stopped. The knife was still. Maria, in the pantry closet, had her back to us
 
 ---
 
-On Day 16, the day between the pharmacy run and the stupidest thing I've ever done, Marcus answered his own question.
+On Day 16, Marcus answered his own question.
 
-He didn't ask permission. Marcus wasn't a committee person. He'd asked the question on Day 12 and nobody had answered it and the silence had been eating at him the way the flask ate at him: a low, persistent hunger for resolution. So at 7 AM, while Jim was on morning watch in the steeple and the rest of us were eating cold oatmeal in the basement, Marcus put on his jacket and picked up the hand hatchet from the tool bag and went out the side door.
+He didn't ask permission. Marcus wasn't a committee person. He'd asked the question on Day 12. Nobody had answered it, and the silence had been eating at him the way the flask ate at him: a low, persistent hunger for resolution. So at 7 AM, while Jim was on morning watch in the steeple and the rest of us were eating cold oatmeal in the basement, Marcus put on his jacket and picked up the hand hatchet from the tool bag and went out the side door.
 
 I know this because Jim radioed down. His voice was flat, controlled, the voice of a man watching something he couldn't stop. "Marcus is outside. He's walking toward the lot. He has the hatchet."
 
@@ -2528,11 +2819,11 @@ I saw the shift.
 
 It happened in the Turned's eyes first: a snap, like a lens focusing. The vacant drift locked onto Marcus with a precision that hadn't been there a second ago. Then the body changed. Blue Polo dropped into a crouch so fast it looked like his strings had been cut, but it wasn't a collapse. It was a coil. Low, weight on the balls of his feet, knees bent, and his hands came up. Fingers spread. Curled. Not fists. Claws, the fingers hooked and rigid, the posture of something that had hunted before on worlds that weren't this one.
 
-The smile was gone. What replaced it was *hunger.* A focused, predatory stare that tracked Marcus like a cat tracking a bird through glass. The face wasn't vacant anymore. It was *intent* — every muscle taut, the jaw slightly open, the eyes locked and unblinking and radiating something older than human expression had words for.
+The smile was gone. What replaced it was *hunger* — a focused, predatory stare that tracked Marcus like a cat tracking a bird through glass, every muscle taut, the jaw slightly open, the eyes locked and unblinking, radiating something older than human expression had words for.
 
 Blue Polo rose onto his toes. And he began to move.
 
-Fast. Quiet. Not the shuffling drift of a herder: a stalking, fluid advance, low to the ground, closing the distance on tiptoes with a silence that was worse than any sound. He moved like water moving downhill. Like something for which this movement was natural, practiced, ancient.
+Fast. Quiet. Not the shuffling drift of a herder: a stalking, fluid advance, low to the ground, closing the distance on tiptoes with a silence that was worse than any sound. He moved like water going downhill. Like something for which this movement was natural, practiced, ancient.
 
 Then the bark. Short. Sharp. A single percussive sound that came from Blue Polo's chest, not his throat: a vibration that carried across the parking lot and hit the other Turned like a switch being thrown.
 
@@ -2546,7 +2837,7 @@ He died like a person. The organism made him move like a predator and sound like
 
 Marcus didn't have time to look at what he'd done. The three hunters were coming. Fast, silent, converging from three directions on tiptoes with their claws up and their faces locked in that focused, predatory stare. Marcus turned and ran. He ran the way a man runs when the thing behind him doesn't need to breathe hard. Flat out, no looking back, the hatchet still in his hand and his boots slamming the gravel and behind him the three hunters moving in that terrible fluid silence, gaining, gaining.
 
-He made it to the side door with maybe five yards to spare. Jim had it open. Jim, who'd come down from the steeple in the time it took Marcus to cross the lot, who'd understood what was needed and been there, the way Jim was always there when someone was running toward a door. Marcus came through and Jim slammed it and the bolt engaged and outside I could hear them: not the drone, not the herding voices, but a sound I hadn't heard before: a low, continuous, focused breathing, three sets of lungs working in concert, punctuated by that bark, that short sharp coordination call, as they circled the building looking for another way in.
+He made it to the side door with maybe five yards to spare. Jim had it open. Jim, who'd come down from the steeple in the time it took Marcus to cross the lot, who'd understood what was needed and been there, the way Jim was always there when someone was running toward a door. Marcus came through and Jim slammed it and the bolt engaged. Outside I could hear them: not the drone, not the herding voices, but a sound I hadn't heard before: a low, continuous, focused breathing, three sets of lungs working in concert, punctuated by that bark, that short sharp coordination call, as they circled the building looking for another way in.
 
 They circled for forty minutes. Then, slowly, the hunting posture faded. They straightened. The claws relaxed. The focused stare went vacant. One by one they drifted back to their positions and resumed the standard herding posture, smiling, swaying, faces to the sun, as if nothing had happened. As if their bodies hadn't just been something else entirely.
 
@@ -2570,11 +2861,11 @@ The room was quiet. We'd added a new fear to the collection. Not just turning fr
 
 Dale picked up the hatchet with a dish towel, carefully, not touching the blade, and carried it to the backyard. He burned the wooden handle. Maria boiled the steel head in the church kitchen's largest pot for thirty minutes. She checked Marcus's blood pressure every hour for the rest of the day. 118/76. 120/78. 116/74. Normal. Normal. Normal.
 
-But normal vitals didn't mean safe. Not yet.
+But normal vitals didn't mean safe.
 
 That afternoon, from the steeple, I watched what the Turned did with the body.
 
-It took about three hours. The herders had drifted back to their positions after the hunting posture faded: all except two. These two knelt beside Blue Polo's body where it lay on the gravel, and they ate. Not frenzied. Not the swarm behavior. Methodical. Directed. The hunting mode applied to something that couldn't run. They pulled and tore with their hands, working through the soft tissue with an efficiency that said the organism had done this before, on other worlds, with other hosts. A third joined after twenty minutes, drawn by the behavior or the scent.
+It took about three hours. The herders had drifted back to their positions after the hunting posture faded: all except two. These two knelt beside Blue Polo's body where it lay on the gravel, and they ate. Not frenzied — not the swarm behaviour. Methodical. Directed. The hunting mode applied to something that couldn't run. They pulled and tore with their hands, working through the soft tissue with an efficiency that said the organism had done this before, on other worlds, with other hosts. A third joined after twenty minutes, drawn by the behavior or the scent.
 
 By late afternoon, what remained on the gravel was mostly skeletal. Bones, tendons, the durable architecture of a human body stripped of everything the organism could metabolize. The three feeders drifted back to their positions, faced the sun, and resumed the standard herding posture as if nothing had happened. The bones stayed on the gravel. Nobody went to collect them. The organism disposed of its dead by consuming them.
 
@@ -2582,17 +2873,36 @@ I watched the whole thing. I watched because watching was what I did and because
 
 In the steeple that evening, I wrote in the notebook:
 
-*Marcus killed a Turned today. It died like a person. But the organism detected his approach before he was close enough to swing. At ten feet, the Turned shifted. Dropped into a crouch, hands up, fingers curled like claws, rose onto its toes and came at Marcus in a stalking run that was silent and fast and nothing like the shuffling drift of the herders. The smile was gone. What replaced it was a predator. The bark brought three others and they all did the same thing: same crouch, same claws, same silent stalking advance.*
+*Marcus killed a Turned today. It died like a person. But the organism detected his approach before he was close enough to swing. At ten feet, the Turned shifted. Dropped into a crouch, hands up, fingers curled like claws, rose onto its toes and came at Marcus in a stalking run that was silent and fast, nothing like the shuffling drift of the herders. The smile was gone. What replaced it was a predator. The bark brought three others and they all did the same thing: same crouch, same claws, same silent stalking advance.*
 
 *The organism read Marcus before Marcus reached it. Not the hatchet: the approach. The deliberateness. A person walking past doesn't trigger it. A person walking toward it with intent does. The herding posture is a mask. Underneath it the organism is a predator wearing a person like a suit, and it has been reading predator approaches for longer than humans have existed.*
 
-*One-by-one elimination isn't a strategy. You can't sneak up on something that sees you coming. And even if you land the blow, Marcus did, the bark fires before the body falls. Every kill broadcasts your location to every Turned within earshot, and the ones that come aren't herders. They're hunters.*
+*One-by-one elimination isn't a strategy. You can't sneak up on something that sees you coming. And even if you land the blow — Marcus did — the bark fires before the body falls. Every kill broadcasts your location to every Turned within earshot, and the ones that come aren't herders. They're hunters.*
 
 *The hatchet is boiled. The blood is cleaned. Marcus's vitals are normal. We don't know if that means anything. We don't know if the organism transmits through blood. We don't know a lot of things. What we know is this: the Turned can be killed. They die like people. And the organism has infrastructure-level defense against individual elimination: a defense that turns every kill into a recruitment call for something worse than what you just killed.*
 
 *And afterward, the organism eats its dead. Three Turned knelt beside the body and consumed it over three hours. Methodical. Efficient. What's left is bones. The organism wastes nothing. The dead become calories for the living. The system is closed. Self-sustaining, self-fueling, and designed from the ground up to turn every loss into a gain.*
 
 *The organism has thought about this longer than we have.*
+
+---
+
+I have been sitting here for an hour with a question I should have asked on Day 2, and I am going to write it down even though I do not like where it goes.
+
+Transmitted from what, to what?
+
+Nobody touched Lisa Anderson. I had the binoculars on her from the moment she came out of her trailer to the moment she stopped, and nothing laid a hand on her. Nobody touched Mr. Pembrook. Nobody touched the fourteen people who went over in this town on the first night, because on the first night there was nothing here yet to bite anybody.
+
+It did not get into them that night. It was already in them. It has been in them since whenever it arrived — since September, if the comet is right — sitting in every cell of every person in Clarksville, doing nothing, waiting for a number in the blood to go high enough and stay there long enough.
+
+Which means it is in Jim. It is in Ruth and Dale and Maria and Marcus. It is in Sienna. It has been in me the entire time I have been writing about it as a thing that is outside.
+
+We boiled a hatchet today. I stood in that kitchen and watched Maria hold a steel head in a stockpot for thirty minutes to keep out a thing she has been carrying since the fall.
+
+I am not going to tell them. Not tonight. I have written down every single thing I have worked out since this started and handed it to whoever would take it, and tonight I am going to close this notebook and go to sleep on a pew in a room with six people who think the danger is on the other side of the door.
+
+That is the first time I have done that. I want it in the record that I know exactly what I am doing.
+
 ---
 
 
@@ -2602,11 +2912,11 @@ Two days after the pharmacy run I did the stupidest thing I have ever done, and 
 
 I went scouting. Alone. Without telling anyone.
 
-The reasoning was sound. This is the dangerous thing about bad decisions. They often start with good logic. We needed a map of the surrounding blocks: which houses were occupied by Turned, which were empty, which might have useful supplies. Sienna had been scouting, but her scouting was instinctive and unstructured. She'd go out, move fast, come back with impressions. I wanted data. Grid squares. Counts. An asset map cross-referenced with the Turned position log I'd been keeping from the steeple. And I wanted to do it myself because I was the one who understood the data, and because the pharmacy run had made me feel smart. The PDR research, the medication alternatives, the way I'd walked Dale through the pharmacology while everyone else was celebrating with grape juice. Smart became informed, informed became prepared, prepared became invulnerable. And invulnerable is the most dangerous feeling in the world because it's the one that makes you walk into a house alone at 5:30 AM with a notebook and no exit plan.
+The reasoning was sound. That is the part I would like on the record. We needed a map of the surrounding blocks: which houses were occupied by Turned, which were empty, which might have useful supplies. Sienna had been scouting, but her scouting was instinctive and unstructured. She'd go out, move fast, come back with impressions. I wanted data. Grid squares. Counts. An asset map cross-referenced with the Turned position log I'd been keeping from the steeple. And I wanted to do it myself because I was the one who understood the data, and because the pharmacy run had made me feel smart. The PDR research, the medication alternatives, the way I'd walked Dale through the pharmacology while everyone else was celebrating with grape juice. Smart became informed, informed became prepared, prepared became invulnerable. And invulnerable is the most dangerous feeling in the world because it's the one that makes you walk into a house alone at 5:30 AM with a notebook and no exit plan.
 
-Jim and Marcus had walked eight blocks and back. Sienna went to the military interchange. I was the one who hadn't gone anywhere except the steeple. But that wasn't the real reason I went. The real reason was vanity: the same vanity that had sent me to the Lyles, the belief that my understanding was superior, dressed up as initiative.
+Jim and Marcus had walked eight blocks and back. Sienna went to the military interchange. I was the one who hadn't gone anywhere except the steeple. But that wasn't the real reason. The real reason was the same one that had sent me to the Lyles.
 
-So I went. 5:30 AM, just after dawn. I left a note on the table — "Scouting nearby blocks, back by 8" — which I told myself counted as telling people. It did not. I left the walkie-talkie on the charging shelf. If I'd taken it, someone would have heard the click and woken up and asked where I was going, and I didn't want to be asked because being asked meant admitting this was a decision.
+So I went. 5:30 AM, just after dawn. I left a note on the table — "Scouting nearby blocks, back by 8" — which I told myself counted as telling people. It did not. I left the walkie-talkie on the charging shelf. If I'd taken it, someone would have heard the click and woken up and asked where I was going. I didn't want to be asked because being asked meant admitting this was a decision.
 
 The first three houses went fine.
 
@@ -2624,7 +2934,7 @@ Turned were coming. Not from one direction. From every direction. Walking in fro
 
 I had made myself a data point. Thirty-plus Turned, converging on a single-story house with plywood-on-nothing walls, and me inside with a backpack full of canned peaches and no exit I'd tested. The organism had detected me — maybe the glass crunching, maybe scent, maybe the collective's pattern recognition flagging a house that had changed state from "empty" to "occupied" — and it had sent the net.
 
-I fumbled for the sandwich bag in my pocket. Two propranolol tablets: my emergency supply, the ones we'd all been carrying since the pharmacy run. I dry-swallowed both. Propranolol takes twenty to thirty minutes to reach peak effect. I did not have twenty to thirty minutes. But you take the medicine anyway, the same way you buckle the seatbelt after you see the truck, because doing the thing you can do is better than standing still doing nothing.
+I fumbled for the sandwich bag in my pocket. Two propranolol tablets: my emergency supply, the ones we'd all been carrying since the pharmacy run. I dry-swallowed both. Propranolol takes half an hour to start working and an hour or more to do its best work. I did not have half an hour. But you take the medicine anyway, the same way you buckle the seatbelt after you see the truck, because doing the thing you can do is better than standing still doing nothing.
 
 I knew about the density threshold. I'd written about it. I'd warned Craig Lyle about it. And now I was inside the threshold, watching it build in real time, and the distance between understanding a concept and being inside the concept was the distance between reading about drowning and having water in your lungs.
 
@@ -2640,7 +2950,7 @@ My brain divided into two processes. Process one: rational analysis, calculating
 
 Process two won.
 
-I went out the back door. I ran. Thirty yards of gasping, wheezing sprint across the yard. I hit the chain-link fence and went over it with a coordination I did not know I possessed, fueled by the same adrenaline the organism was trying to harvest. I crashed through the weeds. I grabbed the concrete lid of the access port. It weighed maybe forty pounds, and I lifted it like it was cardboard because the body's emergency system has a turbo mode and it doesn't care about your usual limitations. I dropped into the tank.
+I went out the back door. I ran. Thirty yards of gasping, wheezing sprint across the yard. I hit the chain-link fence and went over it with a coordination I did not know I possessed, fueled by the same adrenaline the organism was trying to harvest. I crashed through the weeds. I grabbed the concrete lid of the access port. It weighed maybe forty pounds. I lifted it like it was cardboard, because the body's emergency system has a turbo mode and it doesn't care about your usual limitations. I dropped into the tank.
 
 It was partially drained. Decommissioned. But not empty. There was maybe ten inches of standing waste in the bottom, old and settled and black, and the smell was a physical substance, thick and wet and coated, entering through the nose and the mouth and the pores. My shoes sank into it. My stomach convulsed. I pulled the concrete lid back over the opening — scraping, grinding, and then dark, total dark — and I stood in human waste up to my shins in perfect blackness and pressed my hands over my mouth because vomiting is loud and loud is death.
 
@@ -2656,17 +2966,17 @@ First: silence. A gap, two, maybe three seconds, where the drone cut out and the
 
 Every Turned above me screamed at once. Not the mimicry voices, not the drone. A sound no human throat should make. Raw, shredding, the vocal cords tearing themselves apart to produce it. It came through the concrete lid and the four feet of earth and the standing waste and it filled the tank the way water fills a jar, all at once, total. It was the loudest thing I have ever heard. It was the sound of thirty human bodies being used as instruments by something that didn't know what volume would break them and didn't care. Later, at the Lyles', I would hear it from three blocks away and it would still be loud enough to vibrate the steeple floor. From four feet underground it was the mouth of hell opening directly above me.
 
-Moss had described this. "The collective behavior destabilizes." Five words. Clinical, measured, the careful language of a scientist summarizing data. Standing in a septic tank while thirty human bodies screamed themselves bloody above me, I understood with a horror that rearranged my whole model of the woman on the radio: she had heard this. She had heard this sound, or one like it, and she had gone back to her microphone and described it as "destabilizes." The understatement wasn't detachment. It was survival. If she'd described what it actually sounded like, no one listening would have stayed calm enough to keep listening.
+Moss had described this. "The collective behavior destabilizes." Four words. Clinical, measured, the careful language of a scientist summarizing data. Standing in a septic tank while thirty human bodies screamed themselves bloody above me, I understood with a horror that rearranged my whole model of the woman on the radio: she had heard this. She had heard this sound, or one like it, and she had gone back to her microphone and described it as "destabilizes." The understatement wasn't detachment. It was survival. If she'd described what it actually sounded like, no one listening would have stayed calm enough to keep listening.
 
-Then the destruction. Wood splitting, glass shattering, something heavy being overturned and overturned again. The ranch house was coming apart. The swarm had hit threshold and the patient herding had collapsed into something that had no strategy and no restraint: not aimed, not purposeful, just force. Raw collective force applied to whatever was in reach.
+Then the destruction. Wood splitting, glass shattering, something heavy being overturned and overturned again. The ranch house was coming apart. The swarm had hit threshold and the patient herding had collapsed into force applied to whatever was in reach.
 
-It went on for an hour. Maybe longer. In the dark, in the tank, with the waste soaking through my clothes and the smell destroying my ability to think about anything except not vomiting, I pressed my hands over my ears and counted prime numbers. Two, three, five, seven, eleven, thirteen, seventeen, nineteen, twenty-three, twenty-nine. I counted them because they were orderly and because orderly things were the only defense I had against the chaos above me. The primes were reliable. They followed rules. They didn't change their minds or tear through walls or use your mother's voice to lure you outside.
+It went on for an hour. Maybe longer. In the dark, in the tank, with the waste soaking through my clothes and the smell destroying my ability to think about anything except not vomiting, I pressed my hands over my ears and counted prime numbers. Two, three, five, seven, eleven, thirteen, seventeen, nineteen, twenty-three, twenty-nine. I counted them because they didn't change their minds or tear through walls or use your mother's voice to lure you outside.
 
 At 89 the primes stopped working.
 
 I don't mean I forgot the sequence. I mean the numbers stopped being a wall and became sounds my mouth made while the rest of me went somewhere else. Because the house above me was being torn apart and I was standing in human waste in the dark and I was fifteen years old and I was going to die here and nobody knew where I was because I'd left a *note*. The terror filled the tank the way the waste filled my shoes and I couldn't count around it the way you can't breathe around water.
 
-My heart was hammering. Not the managed rhythm Jim had taught, not the four-in-hold-six-out, but the runaway cascade — 140, 150, higher, the kind of heart rate that exists for one biological purpose, which is to fuel a sprint, and I couldn't sprint because I was in a concrete box four feet wide and if I pushed the lid off and ran they would tear me apart as they were tearing the house apart and that thought — the image of it, the sound of it translated to my body — pushed the rate higher and the rate pushing higher made the fear worse and the fear made the rate worse and I understood in a way I hadn't before that this was the loop, this was the trapdoor, this was how the organism won. Not by catching you. By letting your own chemistry do the catching.
+My heart was hammering. Not the managed rhythm Jim had taught, not the four-in-hold-six-out, but the runaway cascade — 140, 150, higher, the kind of heart rate that exists for one biological purpose, which is to fuel a sprint, and I couldn't sprint because I was in a concrete box four feet wide and if I pushed the lid off and ran they would tear me apart as they were tearing the house apart and that thought — the image of it, the sound of it translated to my body — pushed the rate higher and the rate pushing higher made the fear worse and the fear made the rate worse and there it was. Not by catching you. By letting your own chemistry do the catching.
 
 Then the warmth came.
 
@@ -2680,23 +2990,23 @@ So I did the only thing I could think of. I dropped my hands from my ears, bent 
 
 Not metaphorically. Not a splash. I plunged both hands into the black standing sewage at the bottom of the tank and brought them up to my face and pressed the filth against my nose and mouth and breathed in: a full, deliberate, gasping inhalation of the most revolting substance I had ever encountered. The smell hit my brainstem like a fist. My stomach convulsed so violently that I doubled over — and then my back spasmed and arched the other way, snapping me upright, and vomit came through my nose and my hands and sprayed against the roof of the tank inches above my head and rained back down on me and I kept retching, my body seizing in waves, every muscle firing at once like a medieval exorcism — spine arched, jaw locked open, eyes streaming, the contents of my stomach emptying themselves in every direction because the body had decided that *everything inside needed to come out right now*. The reflex was so total and so involuntary that every other signal — the warmth, the invitation, the gentle dissolution — was obliterated by the sheer biological imperative of *revulsion.*
 
-The warmth shattered. The softness at my edges snapped back into hardness. I was Nate again. Nate in a septic tank, Nate covered in filth, Nate retching in the dark with sewage on his face and tears streaming from his eyes, but *Nate.* The organism's invitation couldn't compete with the body's oldest and most violent reflex. Disgust is older than fear. It's the immune system's scream, and it doesn't negotiate and it doesn't dissolve. I had found the one feeling more powerful than terror: the body's absolute refusal to accept contamination.
+The warmth shattered. The softness at my edges snapped back into hardness. I was Nate again. Nate in a septic tank, Nate covered in filth, Nate retching in the dark with sewage on his face and tears streaming from his eyes, but *Nate.* Disgust is older than fear. It's the immune system's scream. It does not negotiate and it does not dissolve.
 
 I was shaking. I was crying. I was wiping sewage from my face with a sleeve already soaked in sewage, which accomplished nothing except smearing it around, and I was laughing: the high thin laugh of a person who has just done something so disgusting and so desperate and so *effective* that the only response left is the sound your brain makes when it can't process what you've done.
 
-I started the primes again. From 2. The numbers came back. Two, three, five, seven. The walls of the tank were solid. The dark was just dark. And somewhere around prime 23, the propranolol arrived. I felt it: not dramatically, not a wave, but a subtle downshift, as if someone had turned a dial I couldn't reach. My heart rate dropped from whatever catastrophic number it had been running and settled into something my body could sustain. Twenty-five minutes, give or take. The pills I'd swallowed in the living room, a lifetime ago, finally reaching the beta receptors they were designed for, blocking the adrenaline that had almost killed me. I counted, and this time the counting held, because behind the counting was the taste of sewage and the propranolol and the knowledge that I had been *that close* — seconds, maybe less. That knowledge was a better wall than any prime number. Cold, clenched, purposeful fear: the fear of a person who has seen the edge and will do anything to not go back.
+I started the primes again. From 2. The numbers came back. Two, three, five, seven. The walls of the tank were solid. The dark was just dark. And somewhere around prime 23, the propranolol arrived. I felt it: not dramatically, not a wave, but a subtle downshift, as if someone had turned a dial I couldn't reach. My heart rate dropped from whatever catastrophic number it had been running and settled into something my body could sustain. An hour and a half, maybe. The pills I'd swallowed in the living room, a lifetime ago, finally reaching the beta receptors they were designed for, blocking the adrenaline that had almost killed me. I counted, and this time the counting held, because behind the counting was the taste of sewage, the propranolol, the knowledge that I had been *that close* — seconds, maybe less. That knowledge was a better wall than any prime number. Cold, clenched, purposeful fear: the fear of a person who has seen the edge and will do anything to not go back.
 
-I got to 547 before the sounds stopped. I don't know if 547 is prime. I think it is. I never checked. It doesn't matter. What matters is that by the time the destruction ended I had been standing in a septic tank for approximately three hours and my legs had gone numb and my hands were shaking so badly I couldn't have held the binoculars if I'd had them and my entire body was coated in a film of waste that I could feel covering me like a straitjacket made from a rotting corpse.
+I got to 547 before the sounds stopped. I don't know if 547 is prime. I think it is. I never checked. It doesn't matter. What matters is that by the time the destruction ended I had been standing in a septic tank for approximately three hours. My legs had gone numb. My hands were shaking so badly I couldn't have held the binoculars if I'd had them and my entire body was coated in a film of waste that I could feel covering me like a straitjacket made from a rotting corpse.
 
-None of them came for the tank. I thought about this while I stood there: the analytical brain filling the hours, because thinking about *why* I was alive was easier than thinking about the fact that I was standing in sewage with vomit in my hair. The Turned track biochemical signatures: cortisol, adrenaline, the chemical scent of human stress. I had been panicking hard enough to nearly convert. They should have found me. But the sewage — the overwhelming, world-ending stench of decomposed human waste coating every inch of me — may have buried the signal. You can't smell fear through a septic tank. The organism relies on chemical detection the way a shark relies on blood in water, and I had dumped a tanker truck of sewage into the water. Whether this was why they ignored the tank or whether they simply didn't think to check, I don't know. But the thought lodged: the filthiest thing I've ever done might also have been the smartest.
+None of them came for the tank. I thought about this while I stood there: the analytical brain filling the hours, because thinking about *why* I was alive was easier than thinking about the fact that I was standing in sewage with vomit in my hair. The Turned track biochemical signatures: cortisol, adrenaline, the chemical scent of human stress. I had been panicking hard enough to nearly convert. They should have found me. But the sewage — the overwhelming, world-ending stench of decomposed human waste coating every inch of me — may have buried the signal. You can't smell fear through a septic tank. Whether this was why they ignored the tank or whether they simply didn't think to check, I don't know. But the thought lodged: the filthiest thing I've ever done might also have been the smartest.
 
 It didn't feel smart. It felt like I was already dead and this was one of the less popular afterlives. There were minutes in that tank, maybe more than minutes, when I thought that pushing the lid off and letting the swarm take me would be better than standing in this for one more second. Not because I wanted to die. Because the body has a threshold for disgust the same way the Turned have a threshold for density, and mine was redlining, and the part of my brain that calculates cost-benefit was whispering that death was at least *clean*. I didn't push the lid off. But I understood, in a way I hadn't before, that survival isn't always the thing you want. Sometimes it's just the thing you do because you're too stubborn or too scared or too numb to do the alternative.
 
 The frenzy burned out. Moss had described this: the swarm's feedback loop was self-limiting. The collective violence escalated to a peak and then the signal scattered, the coordination broke, and the Turned dispersed in ones and twos, dazed, almost confused, like people waking from a blackout. The footsteps above thinned. The drone faded. A deep silence settled: the silence of aftermath.
 
-I waited. I waited until it was fully dark. Hours after the last sound, hours of standing in the tank in the blackness with nothing to do but exist inside the consequences of my own confidence. Then I pushed the lid. It scraped. The night air hit me and I breathed it and it was the best breath I have ever taken and it was immediately followed by the worst, because the second breath carried my own smell back to me and I understood for the first time the full dimension of what I had done and what I was covered in and what I smelled like and I leaned over and dry heaved into the weeds and it didn't matter because nothing I produced could be worse than what was already on me.
+I waited. I waited until it was fully dark. Hours after the last sound, hours of standing in the tank in the blackness with nothing to do but exist inside the consequences of my own confidence. Then I pushed the lid. It scraped. The night air hit me and I breathed it and it was the best breath I have ever taken. It was immediately followed by the worst. The second breath carried my own smell back to me, and I understood for the first time the full dimension of what I had done and what I was covered in and what I smelled like. I leaned over and dry heaved into the weeds. It didn't matter. Nothing I produced could be worse than what was already on me.
 
-I walked back to the church. In the dark. By memory. Moving slow, step by step, through streets I'd mapped from the steeple but had never walked at night. The Turned were in their positions but scattered thin: the post-frenzy dispersal. None approached. The sewage theory held: the stench was a wall between me and anything that hunted by scent, and I moved through the night like something the world had already rejected.
+I walked back to the church. In the dark. By memory. Moving slow, step by step, through streets I'd mapped from the steeple but had never walked at night. The Turned were in their positions but scattered thin: the post-frenzy dispersal. None approached. The sewage theory held: the stench was a wall between me and anything that hunted by scent. I moved through the night like something the world had already rejected.
 
 ---
 
@@ -2708,7 +3018,7 @@ She saw me. She smelled me. Her face went through relief, then fury, then someth
 
 "Oh my God, Nate. Oh my *God.*"
 
-I walked past her. I couldn't talk. Not because I was choosing not to. Because the machinery of speech had been offline for six hours and I didn't know how to restart it. I went to the rain barrel behind the church and tipped it over myself. The water was cold and it wasn't enough, not nearly enough, but it ran over me and carried some of the waste away and I stood there in the dark while the water ran out and Sienna stood three feet away not touching me and not leaving.
+I walked past her. I couldn't talk. Not because I was choosing not to. Because the machinery of speech had been offline for six hours and I didn't know how to restart it. I went to the rain barrel behind the church and tipped it over myself. The water was cold and it wasn't enough, not nearly enough, but it ran over me and carried some of the waste away. I stood there in the dark while the water ran out. Sienna stood three feet away, not touching me and not leaving.
 
 "I thought you were dead," she said. Her voice was level. The level voice was worse than screaming would have been. "I thought you were inside that house when they tore it apart. I heard it. We all heard it. Ruth was praying. Dale stopped carving. Maria started counting the food supply because that's what Maria does when she thinks someone's died. She recalculates. And I stood at this door for six hours and I didn't know if you were dead or turned or —"
 
@@ -2728,7 +3038,7 @@ Another silence. Longer.
 
 She stared at me. The moonlight caught her face and I watched her process this — the horror, the absurdity, the specific lunacy of a fifteen-year-old boy standing waist-deep in sewage in the dark counting prime numbers while the world destroyed itself above him — and something in her expression broke and the break was not grief and was not fury. She laughed.
 
-It was short. One breath. More of a bark than a laugh. But it was real, and it was the first time I'd heard anyone laugh since before the Turned, and the sound of it cracked something in my chest that had been sealed shut for days.
+It was short. One breath. More of a bark than a laugh. But it was real. It was the first time I'd heard anyone laugh since before the Turned, and the sound of it cracked something in my chest that had been sealed shut for days.
 
 "It's not funny," I said.
 
@@ -2742,11 +3052,11 @@ It was short. One breath. More of a bark than a laugh. But it was real, and it w
 
 "Nate. Shut up. Come inside." She paused. "Actually, don't come inside. You can't come inside smelling like that. Jim has church donation clothes in the office. I'll get them. Burn what you're wearing."
 
-She went inside. I stood by the empty rain barrel in church-donation boxers and no shirt, shivering, holding my ruined clothes in a wad. When she came back with a pair of too-large khakis and a polo shirt that said ROTARY CLUB — DOVER CHAPTER on the chest, she handed them to me without looking and went back inside and I stood in the dark and got dressed and tried to feel something other than ashamed and failed.
+She went inside. I stood by the empty rain barrel in church-donation boxers and no shirt, shivering, holding my ruined clothes in a wad. When she came back with a pair of too-large khakis and a polo shirt that said ROTARY CLUB — DOVER CHAPTER on the chest, she handed them to me without looking and went back inside. I stood in the dark and got dressed and tried to feel something other than ashamed. And failed.
 
 ---
 
-I sat in the basement. My hands were still shaking. Jim had given me coffee — the last of the instant, reheated over a candle, terrible — and Ruth had looked at me once and said "You're an idiot" and gone back upstairs and that was Ruth's version of "I'm glad you're alive" and I understood the translation.
+I sat in the basement. My hands were still shaking. Jim had given me coffee — the last of the instant, reheated over a candle, terrible. Ruth had looked at me once and said "You're an idiot" and gone back upstairs. That was Ruth's version of "I'm glad you're alive," and I understood the translation.
 
 I opened the notebook. The pages were wrinkled, the notebook had been in my back pocket in the tank, and they smelled. Everything smelled. I would smell for days. The smell would become a joke and then a reference point and then a unit of measurement. Sienna would later say, during a particularly bad stretch of the trail, "This is about 0.6 septic tanks," and everyone would know exactly what she meant.
 
@@ -2756,19 +3066,21 @@ I opened the notebook. The pages were wrinkled, the notebook had been in my back
 
 *(1) Never go alone. I wrote this after Henderson's trailer. I didn't follow it. The lesson doesn't work if you don't follow it.*
 
-*(2) Always have an exit you've already tested. I went into a house I'd never been in through a window I'd never used and my only exit was a septic tank I found by luck. Luck is not a strategy.*
+*(2) Always have an exit you have already tested. I went into a house I had never been in, through a window I had never used, and the only way out was a hole in the ground I found by luck. Luck is not a strategy.*
 
-*(3) The swarm threshold is real. It's not a concept. It's the sound of a house being torn apart by thirty human bodies moving in coordinated frenzy with no self-preservation and no off switch. You cannot calm your way through it. You can only not be there when it happens.*
+*(3)*
 
-*(4) Confidence is the thing that nearly killed me. Not fear. Confidence. I went because the pharmacy run worked and because working made me feel like I knew what I was doing and knowing what you're doing is the most dangerous feeling in the world because it makes you forget that the world doesn't care what you know.*
+*My hand won't do the numbers tonight.*
 
-*(5) I almost turned. In the tank. The panic broke through the counting and I felt it: the warmth, the dissolving, the invitation. The organism doesn't fight you. It opens a door and waits. I stopped it by shoving my face into the waste and breathing in, because disgust is older than fear and the body's revulsion reflex overrides everything else. This is not a technique I can recommend. This is not a technique at all. It's what happens when a fifteen-year-old is out of options and discovers that the most disgusting thing in reach is also the only thing that can save him.*
+*Sienna stood at that door for six hours.*
 
-*(6) If your only option is a septic tank, take the septic tank. You will hate yourself but you will be alive to hate yourself and alive is the prerequisite for everything else.*
+*I almost went. In the tank, when the counting stopped working. I need it written down that it was not an attack and it was not frightening. It was kind. It was the kindest thing that has ever happened to me and I was about to say yes to it, and if anybody ever reads this they need to know that part, because nobody is going to warn you about the kind one.*
 
-*(7) Tell people where you're going. Take the radio. I left a note and left the walkie-talkie on the shelf because taking it meant someone would know and knowing meant arguing and arguing meant admitting I'd made a choice. A note is cowardice in written form. A radio left behind is cowardice in silence. If I'd had the radio, someone in the steeple could have warned me about the convergence. If I'd told someone, they'd have talked me out of going alone. Sienna stood at the door for six hours thinking I was dead and that is worse than the septic tank and worse than the swarm and worse than anything I've done in my life.*
+*I got out of it. I am not going to write down how tonight.*
 
-*(8) Sienna laughed. In the middle of the worst night of my life, while I was standing in the dark covered in sewage, she laughed. It was the first laugh since before the Turned. I think laughter might be a survival tool. Not because it's calming — it's not, it spikes the heart rate — but because it's the sound the brain makes when it encounters something so far outside its model that the only response is to reboot. She rebooted. I needed it more than I needed the rain barrel.*
+*Sienna stood at that door for six hours and she did not know if I was dead or turned and I left a note.*
+
+*I left a note.*
 
 I slept that night. I didn't mean to. I'd planned to stay awake, stay in the steeple, make up for the hours I'd cost the group. But the body overrules the plan. I fell asleep on the pew in the basement, still smelling like the tank despite two more washings, and I dreamed of the dark.
 
@@ -2794,7 +3106,7 @@ I understood. I'd been asleep. I'd been making sounds: the dream had been the ki
 
 "Septic tank and vomit. Still do, probably."
 
-He exhaled. The knife went into his back pocket. Casual, practiced, like he'd done this before. He had. I realized then that every night watcher had probably done this. Every time someone cried out in their sleep or sat up too fast or went quiet in a way that didn't sound like breathing, whoever was on watch had to make a decision. And they had to make it before the person was fully awake, because if the person waking up wasn't a person anymore, being close and unarmed was how you died.
+He exhaled. The knife went into his back pocket. Casual, practiced, like he'd done this before. He had. I realized then that every night watcher had probably done this. Every time someone cried out in their sleep or sat up too fast or went quiet in a way that didn't sound like breathing, whoever was on watch had to make a decision. And they had to make it before the person was all the way awake.
 
 "Go back to sleep," Marcus said. He sat back down in his chair.
 
@@ -2824,7 +3136,7 @@ The binoculars were in my hands and I was gripping them hard enough that the rub
 
 "You went into that house and left a *note*. That's not a decision. That's running away with documentation." She paused. "You're the smartest person I've ever met. You see things nobody else sees. But you use the smart to build reasons why you can't act, instead of plans for how to act better. And I'm telling you this because —" Her voice changed. Went quieter. "Because the next time you go alone and leave a note, I might not be standing at the door when you come back. And you need to decide whether that matters to you more than being right about your own limitations."
 
-She went downstairs. I sat in the steeple and looked through the binoculars and didn't see anything because my eyes were blurring and I told myself it was the cold air, but it wasn't the cold air.
+She went downstairs. I sat in the steeple and looked through the binoculars and didn't see anything because my eyes were blurring. I told myself it was the cold air. But it wasn't the cold air.
 
 ---
 
@@ -2847,7 +3159,7 @@ I was already moving to the stairs. "Let me see."
 
 In the steeple, through the binoculars, I found him. A small figure in the yard of a yellow clapboard house, sitting in the grass next to a swing set, knees to his chest, rocking. I couldn't hear the crying from this distance but I could see it in his body: the shaking, the way his head dropped and lifted, the convulsive rhythm of a child who has been alone too long and has reached the end of whatever reserves a seven-year-old has.
 
-Three Turned were visible on Birch Street. One block south of the child. Walking slowly, drifting, their standard patrol. They hadn't oriented toward him yet, but the crying — even at distance, even muffled by the glass of the steeple — was a sound that carried, and if I could see him from here, the Turned's network would register him soon. Crying is fear made audible. The organism would hear it the way a shark hears blood.
+Three Turned were visible on Birch Street. One block south of the child. Walking slowly, drifting, their standard patrol. They hadn't oriented toward him yet, but the crying — even at distance, even muffled by the glass of the steeple — was a sound that carried, and if I could see him from here, the Turned's network would register him soon. Crying is fear made audible.
 
 "We need to get him," Sienna said. She was behind me on the stairs, and her voice had a quality I hadn't heard before. Visceral, primal. This was not a strategic calculation for her.
 
@@ -2898,8 +3210,6 @@ He reached for her. She picked him up.
 And the three Turned on the next block swiveled toward them.
 
 ---
-
-Here is what I saw from the steeple and what I did about it.
 
 I saw Sienna pick up the child. I saw the child clutch her neck and press his face against her shoulder and I saw his body convulse with sobs — real sobs, the kind that shake the whole frame — and I saw the sound of those sobs ripple outward like a stone dropped in water because the three Turned on the south end of Birch had stopped drifting and were walking toward the yellow house with a purpose that wasn't their standard patrol.
 
@@ -2969,7 +3279,7 @@ It was on Sienna's left jaw, below the ear. Fresh: the skin darkening from red t
 
 Dale told me later. In pieces, the way Dale told everything. Carved out slowly, the details emerging one at a time.
 
-Sienna had come through the door and collapsed and Jim had caught her and the child, and Sienna was on the floor and she was safe and it should have been over. But it wasn't over. Her heart rate wasn't coming down. The sprint, the child's screaming, the Turned fifteen yards behind her: the adrenaline had momentum and being inside the church didn't stop the chemistry the way slamming a door stops a pursuer. She was on the floor and her eyes were wrong. Not closed. Open, but unfocused, the pupils blown wide, and she was making a sound that wasn't words and wasn't the drone but was somewhere between them, a low continuous moan that Dale said made the hair on his arms stand up because it sounded like the beginning of something.
+Sienna had come through the door and collapsed and Jim had caught her and the child, and Sienna was on the floor and she was safe and it should have been over. But it wasn't over. Her heart rate wasn't coming down. The sprint, the child's screaming, the Turned fifteen yards behind her: the adrenaline had momentum and being inside the church didn't stop the chemistry the way slamming a door stops a pursuer. She was on the floor and her eyes were wrong, and they were not closed. Open, but unfocused, the pupils blown wide, and she was making a sound that wasn't words and wasn't the drone but was somewhere between them, a low continuous moan that Dale said made the hair on his arms stand up because it sounded like the beginning of something.
 
 Jim had knelt beside her. He'd taken her face in his hands. He'd said her name — "Sienna. Sienna, look at me. You're safe. You're in the church. Sienna." And she'd looked at him but the look wasn't recognition. It was the blank, smooth, unfocused gaze of someone whose self was leaving the building.
 
@@ -2987,7 +3297,9 @@ Sienna came to about four minutes later. Confused, disoriented, the bruise alrea
 
 She'd looked at him for a long time. Then she'd said, "Good."
 
-That was it. Good. The word of a person who understood exactly what had almost happened and who was grateful to be conscious and bruised and alive and still herself, and who knew that Jim had done the hardest thing anyone had done since the world ended: not the punch, which was mechanics, but the decision.
+That was it. *Good.*
+
+Not the punch. The punch was mechanics. The decision.
 
 Jim was still in the pew. He didn't look up. Ruth was beside him but not touching him. Present, not intruding. The group had rearranged itself around the event as water rearranges around a stone: Dale carving, Maria counting, Ruth attending, Jim sitting with the weight of what saving someone cost when saving them looked like violence.
 
@@ -3035,7 +3347,9 @@ She almost smiled. The ghost of the laugh she'd given me after the septic tank. 
 
 Caleb was asleep in Maria's lap. She'd taken him when Jim couldn't hold anything anymore, and the boy had curled against her with the instinct of a child who doesn't care whose arms they are as long as arms exist. Seven years old. Pajamas and one shoe. He'd survived for days alone in a house where his parents had turned, hiding under his bed, drinking water from the bathroom tap, eating cereal from the box. He'd come outside because he couldn't stand being alone anymore, and that was louder than the fear. He was crying in the yard because he was choosing company over safety.
 
-Seven years old and he'd made a choice that most adults couldn't make. Sienna had honored that choice by running. I had honored it by not running. And the organism had learned, because it was always learning, that the small, crying ones could draw the fast, brave ones into range.
+Seven years old and he'd made a choice most adults couldn't make.
+
+And the organism had learned, because it is always learning, that the small crying ones will bring the fast brave ones into range.
 
 I didn't write this last thought in the journal. Some observations are too ugly to record.
 
@@ -3061,7 +3375,7 @@ I didn't say anything. I waited.
 
 "I think it means the organism has access to procedural memory. Motor patterns. Muscle memory. That's not the same as consciousness, Jim. A recording of a person isn't a person."
 
-"At what point does the recording stop being the person?" He looked at me now. His eyes were red from the day and from the night and from the punch. "If I played you a recording of your mother's voice — her actual voice, saying something she actually said — would you tell me there's no part of her in that recording?"
+"At what point does the recording stop being the person?" He looked at me now. His eyes were red from the day, from the night, from the punch. "If I played you a recording of your mother's voice — her actual voice, saying something she actually said — would you tell me there's no part of her in that recording?"
 
 The question landed wrong. He knew it landed wrong. He didn't apologize because the question wasn't about apology. It was about the line between a person and the residue of a person, and he was asking me to tell him where that line was because he'd just punched a seventeen-year-old girl to keep her on one side of it and a man he'd served coffee to had just killed a man who might have been on the other side of it and Jim needed to know, needed someone to tell him, that those two acts weren't the same thing.
 
@@ -3100,8 +3414,6 @@ I watched them die.
 
 I want to say that first because everything else I write about this night is going to be analysis: the thing I hide behind. You should know that what happened to the Lyles was not a data point. It was people dying while I watched through binoculars from a church steeple and did nothing. Three I'd met: the couple from the subdivisions, the trucker from the highway. Others I hadn't. The bullhorn had kept drawing them in, survivors and Turned alike, and I don't know how many people were inside that house when it came apart. Craig and Tammy and Brett. The couple whose names I never learned. The trucker who'd confirmed the interchange story to Craig's face and been filed under "one bad night." Maybe more. Enough to make what happened next not a family tragedy but something larger and worse.
 
-I am going to describe it in detail because you need to see what I saw to understand the decisions I make in the next two weeks. Decisions that involve other people's lives. You need to know what the threshold looks like.
-
 ---
 
 Three weeks in. Day 21. The count around the Lyles' house had been climbing since Day 10 and I had been tracking it from the steeple with the obsessive precision of a kid who understands that numbers are the only language the universe respects.
@@ -3110,7 +3422,7 @@ Day 10: 21. Day 13: 27. Day 15: 31. Day 18: 38. Day 20: 44.
 
 Day 21, 6 PM: 51.
 
-The bullhorn had stopped. Craig had finally turned it off, maybe because of what I'd told him, maybe because the batteries died. The generator still ran. The lights still burned. The flag still hung. And the Turned still came, drawn by the residual signals: the electromagnetic noise, the human activity, the smell of food and sweat and fear leaking through plywood seams. Once a concentration starts, it sustains itself. The Turned attract more Turned the way a snowball collects mass. Craig could turn off every device in the house and it wouldn't matter now. The critical mass was already there. The system had its own momentum.
+The bullhorn had stopped. Craig had finally turned it off, maybe because of what I'd told him, maybe because the batteries died. The generator still ran. The lights still burned. The flag still hung. And the Turned still came, drawn by the residual signals: the electromagnetic noise, the human activity, the smell of food and sweat and of fear, leaking through plywood seams. Craig could have turned off every device in that house and it would not have mattered by then.
 
 I told Jim at noon. "Fifty-one. The behavior's changed. They're circling, not standing. The spacing has compressed. I think tonight."
 
@@ -3136,7 +3448,7 @@ Craig came to the door with his rifle. Not slung across his chest. In his hands,
 
 Two minutes. Craig stepped back and closed the door. Didn't slam it. Just closed it, the way you close a door on someone who isn't worth the energy of slamming. Jim stood on the porch for a few seconds, his hand half-raised — the gesture he'd been about to make, the shoulder-touch, the pastoral instinct — and then he lowered it and turned and walked back. The Turned let him pass. Jim's calm was impenetrable and the organism had long since stopped trying.
 
-He came back to the church and sat in his chair and folded his hands and said nothing, and the nothing he said was the loudest thing I'd heard all week. I wanted to ask what Craig had said. I didn't need to. Craig had said what I'd given him the ammunition to say, and Jim had absorbed it the way Jim absorbed everything. Silently, completely, adding it to the weight he carried without complaint.
+He came back to the church, sat in his chair, folded his hands, said nothing — and the nothing he said was the loudest thing I'd heard all week. I wanted to ask what Craig had said. I didn't need to. Craig had said what I'd given him the ammunition to say, and Jim had absorbed it the way Jim absorbed everything. Silently, completely, adding it to the weight he carried without complaint.
 
 ---
 
@@ -3186,13 +3498,13 @@ I saw it happen. Through the binoculars, in the moonlight, I saw the change. It 
 
 Then they roared.
 
-Every Turned in the mass screamed at the same instant: a sound that crossed the three blocks between us and hit the steeple like a pressure wave. I felt it in the floor, in my teeth, in the binoculars vibrating against my face. It was the sound I'd heard through four feet of concrete in the septic tank, but from here I could see what made it: sixty-plus human mouths open wider than mouths should open, heads thrown back, throats distended, producing a collective scream so loud it shredded the vocal cords making it. I could see, through the binoculars, in the moonlight, blood on chins, on necks, the soft tissue of the throat tearing under the force of the sound and the sound not stopping. It carried for miles. It was a summoning call and a declaration and a sound that said *the patience is over* in a language older than speech.
+Every Turned in the mass screamed at the same instant: a sound that crossed the three blocks between us and hit the steeple like a pressure wave. I felt it in the floor, in my teeth, in the binoculars vibrating against my face. It was the sound I'd heard through four feet of concrete in the septic tank, but from here I could see what made it: sixty-plus human mouths open wider than mouths should open, heads thrown back, throats distended, producing a collective scream so loud it shredded the vocal cords making it. I could see, through the binoculars, in the moonlight, blood on chins, on necks, the soft tissue of the throat tearing under the force of the sound and the sound not stopping. It carried for miles. It was a summoning call, a declaration, a sound that said *the patience is over* in a language older than speech.
 
 Through the binoculars I saw Craig and Brett freeze. The roar did what gunfire hadn't. It reached past their training and grabbed the animal underneath. Brett's shotgun dropped to his side. Craig's head snapped toward the sound and I saw his face: not the controlled discipline of a deputy, but the white-eyed shock of a man who has just realized that the thing he's been fighting isn't what he thought it was. They ran for the door. Brett first, Craig behind him, Tammy pulling them in. The door slammed shut.
 
 It didn't matter. The door was already irrelevant.
 
-And from beyond the house — from blocks away, from the roads and the yards and the dark spaces between houses — I could see them coming. Turned I'd never catalogued, emerging from positions I didn't know existed, running. Not walking. Not drifting. *Running* — full sprint, the hunting crouch abandoned, arms pumping, bare feet slapping asphalt, converging on the house from every direction like iron filings pulled toward a magnet. The roar had carried for miles and every Turned within range had answered it. The count went from seventy to something I couldn't track, a hundred, more, dark shapes streaming in from the north, the south, the east, pouring down residential streets and across yards, and they were all running and the sound of their feet was a drumroll building toward something that had no name.
+And from beyond the house — from blocks away, from the roads, the yards, the dark spaces between houses — I could see them coming. Turned I'd never catalogued, emerging from positions I didn't know existed, running. Not walking. Not drifting. *Running* — full sprint, the hunting crouch abandoned, arms pumping, bare feet slapping asphalt, converging on the house from every direction like iron filings pulled toward a magnet. The roar had carried for miles and every Turned within range had answered it. The count went from seventy to something I couldn't track, a hundred, more, dark shapes streaming in from the north, the south, the east, pouring down residential streets and across yards, and they were all running and the sound of their feet was a drumroll building toward something that had no name.
 
 Then they went insane.
 
@@ -3202,13 +3514,13 @@ I timed it. Timing things is what I do when I can't do anything else. The altern
 
 Four minutes for the plywood. The boarded windows went in sequence. North side first, then east, then the front. They didn't push the plywood off. They *dismantled* it. Fingers hooked under edges, pulling in different directions, the wood splitting along the grain as twenty hands tore it apart like bread. I could hear the wood splitting from the steeple: a sound like bones cracking, continuous, overlapping.
 
-The walls went next. A man, I couldn't identify him in the moonlight, lowered his head and drove it into the brick façade on the east side. Not once. Over and over, a rhythmic battering that sent chips of mortar spraying with each impact. The brick didn't give but the mortar between the bricks did, and after six or seven blows he was pulling bricks out of the wall with bloody hands and the ones behind him were climbing through the gap before it was wide enough, squeezing their bodies through jagged openings, the brick edges tearing skin and muscle as they forced themselves through and they did not slow down. Others were punching through drywall on the interior walls — I could hear the crumbling, the gypsum giving way, and through the broken windows I could see them inside the house, climbing over each other, pulling down ceiling joists, tearing open closet doors, moving through the structure the way fire moves through wood — consuming it from the inside out.
+The walls went next. A man, I couldn't identify him in the moonlight, lowered his head and drove it into the brick façade on the east side. Over and over, a rhythmic battering that sent chips of mortar spraying with each impact. The brick didn't give but the mortar between the bricks did, and after six or seven blows he was pulling bricks out of the wall with bloody hands and the ones behind him were climbing through the gap before it was wide enough, squeezing their bodies through jagged openings, the brick edges tearing skin and muscle as they forced themselves through and they did not slow down. Others were punching through drywall on the interior walls — I could hear the crumbling, the gypsum giving way, and through the broken windows I could see them inside the house, climbing over each other, pulling down ceiling joists, tearing open closet doors, moving through the structure the way fire moves through wood — consuming it from the inside out.
 
 One of them reached the roof through the attic access and began tearing at the rafters from above. Others climbed the exterior and met him there. They pulled the roof apart in sections: not lifting it off but disassembling it, rafter by rafter, sheathing board by sheathing board, with the methodical frenzy of something that didn't know how to stop. A roof section collapsed and fell into the house and took six of them with it and the ones it fell on kept moving under the debris, still tearing, still pulling, broken arms still swinging at the framing around them. One crawled out from under a section of ridge beam with his ribcage visibly deformed — the ribs on his left side pushed inward, the chest wall caved — and he got up and went back to the wall he'd been pulling apart. The organism didn't register damage. The body was a tool and the tool was expendable.
 
-They attacked each other. Not deliberately. Incidentally, the way people shove through a crowd that's in front of them. When two Turned reached for the same section of wall, they fought for it, clawing, biting, shoving, and the one that lost didn't retreat. It turned on the nearest surface and kept destroying, or it kept tearing at the back of the one that won. I watched through the binoculars as a Turned woman pulled a man off a window frame by the shoulders, threw him to the ground, and went through the window herself. The man got up with a dislocated shoulder, the arm hanging wrong, swinging loose, and started battering the wall beside the window with his good arm, then his bad arm, then his head.
+They attacked each other, and not deliberately. Incidentally, the way people shove through a crowd that's in front of them. When two Turned reached for the same section of wall, they fought for it, clawing, biting, shoving, and the one that lost didn't retreat. It turned on the nearest surface and kept destroying, or it kept tearing at the back of the one that won. I watched through the binoculars as a Turned woman pulled a man off a window frame by the shoulders, threw him to the ground, and went through the window herself. The man got up with a dislocated shoulder, the arm hanging wrong, swinging loose, and started battering the wall beside the window with his good arm, then his bad arm, then his head.
 
-From inside the house, Brett's shotgun fired three more times. Each blast lit the broken windows from within. Strobe flashes, yellow-white, snapshots of the interior filling with bodies. I could see the impacts through the gaps in the plywood, Turned jerking backward, falling, and the ones that fell got up. Not all of them. Some didn't get up. But the ones that did got up with holes in them and kept coming, and the ones that didn't were trampled by the ones behind them, and then the shotgun stopped.
+From inside the house, Brett's shotgun fired three more times. Each blast lit the broken windows from within. Strobe flashes, yellow-white, snapshots of the interior filling with bodies. I could see the impacts through the gaps in the plywood, Turned jerking backward, falling, and the ones that fell got up. Some didn't. But the ones that did got up with holes in them and kept coming, and the ones that didn't were trampled by the ones behind them, and then the shotgun stopped.
 
 Craig's rifle fired twice. Three times. Then a gap. Then once more.
 
@@ -3230,7 +3542,7 @@ I didn't go downstairs. I didn't tell anyone. They knew. They'd heard the sounds
 
 Sometime before dawn I must have dozed, because Craig was alive. He was on the bullhorn, standing on his porch, and the words coming out were my rules — "Stay calm. Stay small. Stay quiet." — but read backward, scrambled, the syntax inverted so the meaning collapsed in on itself. "Quiet stay. Small stay. Calm stay." He was grinning, the wrong grin, the Turned grin, and reading from my notebook, holding it up, and the pages were blank. He read the blank pages into the bullhorn and the sound that came out was the drone, the summoning call, and the Turned were coming from every direction but they were coming toward *me*, toward the steeple, and the steeple was swaying —
 
-I jerked awake. My hand went to my wrist. One hundred and six. I pressed my back against the louver frame and counted it down in the cold air, watching my breath cloud, watching the parking lot below where the Turned stood in their positions, watching the Lyles' house, the dark shape three blocks north, and the house was still standing and for one disoriented second I thought it hadn't happened yet, that the dream was the memory and the memory was the dream, and then the second passed and the house was rubble and the flag was in the mud and I was awake and Craig was dead and the steeple was not swaying.
+I jerked awake. My hand went to my wrist. One hundred and six. I pressed my back against the louver frame and counted it down in the cold air, watching my breath cloud, watching the parking lot below where the Turned stood in their positions, watching the Lyles' house, the dark shape three blocks north, and the house was still standing and for one disoriented second I thought it hadn't happened yet, that the dream was the memory and the memory was the dream, and then the second passed, the house was rubble, the flag lay in the mud, I was awake and Craig was dead, and the steeple was not swaying.
 
 At first light I raised the binoculars.
 
@@ -3240,7 +3552,7 @@ The Turned had scattered. Post-frenzy dispersal: the same pattern I'd observed a
 
 The damage was extraordinary. Through the binoculars I could see the cost of what the swarm had done to itself. A woman sat in the rubble with both arms broken below the elbow, the forearms bent at angles that made my stomach clench, and she was trying to stand and couldn't because her arms couldn't push her up and she kept trying, the broken limbs folding under her weight, and the organism kept making her try. A man stood near the remains of the porch with his jaw hanging loose on one side, dislocated or broken, the lower teeth visible in a way they shouldn't have been. Others had torn hands, crushed fingers, scalps split open from battering brick, chest walls caved from being buried under debris. One, the headbatter from the east wall, stood swaying with his forehead caved in, the skull visibly deformed, and he was still upright, still blinking, still tracking movement. The organism maintained function. It didn't maintain the body.
 
-At least fifty of them were on the ground. Not standing. Not moving. Lying in the debris with the stillness that means nothing is operating anymore: the blood loss too great, the internal damage too severe, the ribs that had broken inward finally cutting the arteries they'd been grinding against for an hour. They'd destroyed themselves against the house the way moths destroy themselves against a light, and the destruction hadn't registered as a reason to stop. The frenzy had run until the bodies failed.
+At least fifty of them were on the ground and none of them were getting up. Lying in the debris with the stillness that means nothing is operating anymore: the blood loss too great, the internal damage too severe, the ribs that had broken inward finally cutting the arteries they'd been grinding against for an hour. They'd destroyed themselves against the house the way moths destroy themselves against a light, and the destruction hadn't registered as a reason to stop. The frenzy had run until the bodies failed.
 
 The ones that were still moving had noticed the ones that weren't.
 
@@ -3250,17 +3562,17 @@ Not frantically. Not the frenzy. This was the hunting behavior. Directed, purpos
 
 Across the debris field, the same thing was happening in three other places. The living Turned consuming the dead ones. The swarm's own casualties becoming the swarm's next meal. By the time the sun was fully up, the bodies on the ground were being reduced: not to nothing, not yet, but to less. The soft tissue going first. The bones last.
 
-The organism had designed a system with no waste. The frenzy destroyed the structure. The frenzy destroyed some of the Turned. The survivors ate the destroyed. The calories fueled the next cycle. I was watching a closed loop, self-sustaining, and the efficiency of it was the most horrifying thing I'd seen since the world ended because it meant the organism hadn't made a mistake. The self-destruction wasn't a flaw. It was a feature. The swarm was designed to lose bodies, and the bodies were designed to be consumed, and the whole thing ran like a machine that burned its own parts for fuel.
+The self-destruction wasn't a flaw in it. It was a machine that burned its own parts for fuel, and it had not made a mistake, and I had just watched it run.
 
 And sitting in the steeple, watching the last of it wind down, I understood what the roar was. What it changed. What it meant.
 
-The herding — the voices, the patience, the psychological pressure — that was sophisticated. Subtle. It could break individuals. But it couldn't break walls. It couldn't breach a fortified position. The organism had run up against the same problem every army in history had run up against: how do you take a fortress? How do you breach a defended position when the defenders won't come out?
+The herding could break a person. It could not break a wall. The organism had run into the problem every army in history has run into, which is how you get at people who will not come out.
 
 The roar was the answer. Not a sound: a *weapon*. A biological siege engine that required no general, no strategy, no coordination beyond the trigger itself. The hunting crouch gathered them. The roar flipped the switch. And what came after, the frenzy, the mindless, self-destructive assault, was the organism's solution to fortification. It didn't need to be smart. It needed to be *total*. Sixty bodies thrown against a structure with no regard for damage, no retreat instinct, no pain response. That was enough to take any house, any building, any wall that humans could build. The bodies were the battering ram and the battering ram was disposable because the dead fed the living and the living would do it again tomorrow.
 
-This was an evolved behavior. Not learned. Not improvised. *Evolved* — refined across whatever timescale the organism operated on, designed to solve the specific problem of a species that builds shelters and hides inside them. The biological equivalent of a doomsday weapon: unstoppable, indiscriminate, and deployed automatically when the conditions were met. No thought required. No leadership. Just a threshold, a trigger, and then annihilation.
+No thought required. No leadership. A threshold, a trigger, and then annihilation.
 
-Every fortress humanity had ever built — every wall, every bunker, every fortified position — was a problem this organism had already solved. The military checkpoints. The National Guard barricades. The boarded houses and the gated communities and the concrete shelters where people were huddling right now, believing that walls would save them. The organism would herd. It would wait. It would gather. And when the count hit critical, the roar would come, and what followed would reduce any structure to rubble and any defender to calories.
+Every fortress humanity had ever built — every wall, every bunker, every fortified position — was a problem this organism had already solved. The military checkpoints. The National Guard barricades. The boarded houses, the gated communities, the concrete shelters where people were huddling right now, believing that walls would save them. The organism would herd. It would wait. It would gather. And when the count hit critical, the roar would come, and what followed would reduce any structure to rubble and any defender to calories.
 
 Craig Lyle had fortified his home and the organism had erased it in forty-three minutes. The Pentagon would take longer. But not much.
 
@@ -3284,7 +3596,7 @@ I filed this. It mattered, and I'd think about it later. Right now I needed to g
 
 I came down from the steeple at 7 AM. The group was in the basement. Jim was sitting with his head bowed. Ruth was reading her Bible — the pocket King James, not her novel — reading it the way people read when they need something and don't know what. Dale was carving. The turtle was nearly finished. Caleb was asleep on a pew, curled around the beagle Dale had given him.
 
-Sienna looked at me. I looked at her. I sat down on a folding chair and I put my head in my hands and I stayed like that for a long time and nobody spoke because there was nothing to say that was equal to what we'd heard in the night.
+Sienna looked at me. I looked at her. I sat down on a folding chair, put my head in my hands, stayed like that for a long time. Nobody spoke because there was nothing to say that was equal to what we'd heard in the night.
 
 When I raised my head, Marcus handed me a cup of water and said "Drink this" in the tone of voice you use with someone in shock. I drank it. It tasted like nothing.
 
@@ -3324,7 +3636,7 @@ The first was the one I'd show people:
 
 **JOURNAL ENTRY #11:**
 
-*I think I'm in charge now. Not like a leader. Like the kid in group projects who ends up doing everything because nobody else will. The apocalypse is the worst group project of all time.*
+*I think I'm in charge now. Not like a leader — Like the kid in group projects who ends up doing everything because nobody else will. The apocalypse is the worst group project of all time.*
 
 The second I didn't show anyone. It arrived while I was watching the roof come down, and it wasn't grief. It was analysis.
 
@@ -3349,7 +3661,7 @@ The second I didn't show anyone. It arrived while I was watching the roof come d
 
 The day after the Lyles, we held a meeting that lasted four hours and resolved almost nothing, because the apocalypse has not simplified human social dynamics even slightly.
 
-The meeting was in the basement. Eight people around a folding table: Jim at the head because he was the pastor and it was his church and some structures persist even when the world they were built for doesn't. Ruth to his right, Bible on the table in front of her like a gavel. Marcus to his left, flask in his jacket but not out. He hadn't drunk in two days, the pharmacy's anxiolytics replacing the bourbon in a transition Maria had orchestrated whether Marcus wanted her to or not. Dale and Maria together, Dale's hands empty because he'd left the carving in the sanctuary with Caleb, who was building a small zoo of wooden animals on a pew. Caleb had two jobs now: the zoo and the chickens. We'd found them three days after Sienna brought him in: three hens in a backyard coop two houses down on Birch, alive and indignant, surviving on weeds and beetles and the grit of animals too stupid to know the world had ended. Caleb fed them every morning — scraps from the pantry, water from the rain barrel — with the solemn focus of a surgeon. He'd named them Triceratops, Steggy, and Rex. The names were non-negotiable. The chickens did not care what they were called. They cared about the scraps. Caleb cared about being needed by something that wasn't afraid of him, and the chickens provided this because chickens are afraid of everything except the person holding food.
+The meeting was in the basement. Eight people around a folding table: Jim at the head because he was the pastor and it was his church and some structures persist even when the world they were built for doesn't. Ruth to his right, Bible on the table in front of her like a gavel. Marcus to his left, flask in his jacket but not out. He hadn't drunk in two days, the pharmacy's anxiolytics replacing the bourbon in a transition Maria had orchestrated whether Marcus wanted her to or not. Dale and Maria together, Dale's hands empty because he'd left the carving in the sanctuary with Caleb, who was building a small zoo of wooden animals on a pew. Caleb had two jobs now: the zoo and the chickens. We'd found them three days after Sienna brought him in: three hens in a backyard coop two houses down on Birch, alive and indignant, surviving on weeds, on beetles, on the grit of animals too stupid to know the world had ended. Caleb fed them every morning — scraps from the pantry, water from the rain barrel — with the solemn focus of a surgeon. He'd named them Triceratops, Steggy, and Rex. The names were non-negotiable. The chickens did not care what they were called. They cared about the scraps. Caleb cared about being needed by something that wasn't afraid of him, and the chickens provided this because chickens are afraid of everything except the person holding food.
 
 I had, briefly, tried to discuss the chickens' tactical applications with Sienna. The organism responded to sound; chickens produced sound involuntarily and at volume; therefore, a chicken released at a strategic distance could function as an auditory decoy, drawing Turned attention while —
 
@@ -3401,7 +3713,7 @@ I turned another page.
 
 The table was quiet.
 
-"A stray. Tabby. It had been living in the dumpster enclosure. She cornered it — methodically, between the dumpster and the fence — and she killed it and she ate it. Not frenzied. Not the swarm behavior. Hunting. A single Turned individual solving a caloric problem." I paused. "The cat scratched her. Clawed her arm, deep. And when it scratched her, she made the bark, and the Carhartt man, fifty yards away, turned and started walking toward her. She'd been attacked and the sound came out like a reflex. Like a dinner bell and a distress call at once. He arrived, saw the cat was dead, and went back to his patrol. But the implication,"
+"A stray. Tabby. It had been living in the dumpster enclosure. She cornered it — methodically, between the dumpster and the fence — and she killed it and she ate it, and not in the frenzy. Hunting. A single Turned individual solving a caloric problem." I paused. "The cat scratched her. Clawed her arm, deep. And when it scratched her, she made the bark, and the Carhartt man, fifty yards away, turned and started walking toward her. She'd been attacked and the sound came out like a reflex. Like a dinner bell and a distress call at once. He arrived, saw the cat was dead, and went back to his patrol. But the implication,"
 
 "If you fight one of them," Sienna said, "the sound brings more."
 
@@ -3429,7 +3741,23 @@ Jim: "He's always known where we are."
 
 "Jim has thirty days of metoprolol at current dose. Ruth has eighteen days of atenolol. The pharmacy run bought time, but not enough, and there isn't another pharmacy in safe range. Dale's Suboxone is at three days. When it runs out, his withdrawal will spike his catecholamines and he'll need to be managed with propranolol and benzodiazepines, which are stopgaps, not solutions. The medications are a bridge. We need the bridge to reach somewhere."
 
-I closed the notebook.
+I closed the notebook. Then I opened it again, because there was a fifth thing and I had been sitting on it for nine days.
+
+"There's one more. I worked it out the night Marcus killed the man in the parking lot and I didn't tell you, and I want to say first that not telling you was the wrong call and I knew it at the time."
+
+Nobody said anything. Jim put his coffee down.
+
+"Nothing touched Lisa Anderson. Nothing touched Mr. Pembrook. On the first night there was nothing in this town yet that could have touched anybody, and fourteen people went over anyway. It isn't passed to you. It's already in you. It has been since September, since the comet, in every person in this building, and all the walls have ever done is keep out the thing that frightens us into switching it on."
+
+Ruth said, "In all of us."
+
+"In all of us. Right now."
+
+Maria was the first one to follow it all the way down, because Maria always is. "Then there is no such thing as a safe room."
+
+"There's no such thing as a safe room. There's only a room where nothing has happened yet." I made myself keep going. "We boiled a hatchet. I stood there and let you do it."
+
+---
 
 "Dr. Moss is in Fayetteville. She has data. She has medication. She's mentioned a supply in her broadcasts. She has a frequency that disrupts the Turned's coordination. She has the one thing we don't have: a plan beyond next week. Every day we stay here, every clock gets closer to zero. The density rises. The food depletes. The medications diminish. The organism adapts. We can stay and watch the numbers converge, or we can go."
 
@@ -3455,7 +3783,7 @@ We'd been talking about hunting in the abstract. Steeple observations, patrol pa
 
 "The approach triggers the shift," I said. "If you're walking toward one with intent — with a rope, a net, anything that signals 'I'm here to interact with you' — it reads the approach the same way it read Marcus. The organism doesn't distinguish between killing intent and capturing intent. It distinguishes between passive proximity and deliberate approach."
 
-"So we can't kill them and we can't catch them," Ruth said. "What exactly can we do?"
+"So we cannot kill them and we cannot catch them," Ruth said, and did not ask the next part, because it was sitting on the table where anyone could pick it up.
 
 Maria leaned forward. Her voice had the quality it got when she'd finished calculating and was about to deliver the answer. "We can use them."
 
@@ -3463,9 +3791,9 @@ The table was quiet.
 
 "Every behavior they have is a response to a stimulus. Herding responds to human proximity and fear. Hunting responds to the bark and to deliberate approach. Swarming responds to density. Every response is predictable. Every predictable response is a lever." She looked around the room. "The question isn't 'can we kill them.' The question is 'can we make their own behavior work against them.' Craig tried to fight them with guns and the fighting is what killed him. But what if you didn't fight? What if you just... arranged the furniture?"
 
-The room was processing this, shifting from "can we destroy them?" to "can we redirect them?" Maria had arrived at the same place I'd reached in the steeple, watching the roof come down. Different direction: behavioral engineering instead of physics.
+Maria had walked to the same place I'd got to in the steeple watching a roof come down, and she'd come at it from the other side — furniture instead of physics.
 
-"She's right," I said. "The organism is predictable. It responds to stimulus the way a machine responds to inputs. If we map the inputs — sound triggers herding attraction, deliberate approach triggers hunting, density triggers swarming — then we can manipulate the outputs. We don't need to be stronger than them. We need to be smarter about where we put them."
+"She's right," I said. "We don't have to be stronger than them. We have to be smarter about where we put them."
 
 Jim looked at me. He didn't say anything. But I could see him holding two things at once: the grief for what we were discussing and the recognition that discussing it might be the thing that kept his congregation alive.
 
@@ -3475,11 +3803,11 @@ We moved on. We formalized four protocols. Four, not three. The first was the qu
 
 The second was newcomer verification. If we encountered survivors on the trail. Jim's coffee method, refined. The first gate was conversation at distance. Twenty feet, no closer. Sienna's rooftop experiment had proved the Turned couldn't sustain real dialogue; they produced fragments, habitual phrases from their old lives, but couldn't track context or generate novel responses. Three questions was usually enough. If the person answered like a person — tracking the thread, responding to content, adjusting tone — you moved to gate two: fine motor tasks up close. Sipping from a cup, adjusting grip as the liquid cooled, the micro-corrections that degraded in Turned. Two gates. Anyone who cleared both was probably still a person.
 
-The third was the watch rotation callback. "The watch rotation is the most important job we have," Jim said, "and nobody wants to do it because nobody wants to be the person who has to decide, in the dark, whether the person in the next pew is still a person." On the trail, with no basement and no walls, the watch would be even more critical. We'd sleep in shifts. The watcher would have the cuff and a flashlight and the worst job in the world.
+The third was the watch rotation callback. "The watch rotation is the most important job we have," Jim said, "and nobody wants to do it because nobody wants to be the person who has to decide, in the dark, whether the person in the next pew is still a person." On the trail, with no basement and no walls, the watch would be even more critical. We'd sleep in shifts. The watcher would have the cuff, a flashlight, the worst job in the world.
 
 The fourth was distraction doctrine. I laid out what we knew by type: "Herding Turned respond to sound and light. Any stimulus that might mean a panicking human. A continuous noise draws them and holds their attention for thirty seconds to a minute. Hunters are harder. Directed, problem-solving, noise works only briefly because they're already locked on a target. And swarmers —" I stopped. Everyone at the table had heard the roar. I didn't need to explain what came after it. "Swarmers are beyond distraction. Beyond everything. You saw what they did to a brick house with a man with a rifle inside it. The only distraction protocol for a swarm is *don't be there.*" The hand-crank radio would travel with us. Standard procedure for any high-risk movement: position a noise source away from the group's path before proceeding.
 
-The loops intersected and diverged and re-intersected and at one point Ruth and Maria had a disagreement about food rationing that was actually a disagreement about whether leaving was an act of courage or an abandonment of everything they'd built, and at another point Dale said "I'll go wherever you need me to go" in a voice that was so flat and so steady that I realized he was already grieving his Suboxone and had made his peace with whatever came after, and that Dale's version of bravery was quieter and harder than any version I'd encountered.
+The loops intersected and diverged and re-intersected and at one point Ruth and Maria had a disagreement about food rationing that was actually a disagreement about whether leaving was an act of courage or an abandonment of everything they'd built, and at another point Dale said "I'll go wherever you need me to go" in a voice so flat and so steady that I understood he had already buried the next three weeks and did not intend to discuss it.
 
 Jim hated leaving.
 
@@ -3541,7 +3869,7 @@ I sat in the steeple and I didn't move and I didn't make a sound because the thi
 
 The cold settled over me. Below, the Turned shifted in the parking lot, restless, hungry, learning. Twenty-three of them now. Twenty-three and counting.
 
-In three days we'd leave this church and walk sixty miles through the worst terrain in the state: a seventy-two-year-old woman, a seven-year-old boy, a man in withdrawal, a pastor whose faith was cracking, a truck driver who missed his daughter, a girl who ran toward crying children, and me: a hundred and eighty pounds, winded on stairs, capable of looking at a house full of dead people and calculating the load-bearing capacity of a gravel cliff.
+In three days we'd leave this church and walk sixty miles through the worst terrain in the state: a seventy-two-year-old woman, a seven-year-old boy, a man in withdrawal, a pastor whose faith was cracking, a truck driver who missed his daughter, a girl who ran toward crying children, and me: a hundred and ninety-five pounds, winded on stairs, capable of looking at a house full of dead people and calculating the load-bearing capacity of a gravel cliff.
 
 This was the team. God help us.
 ---
@@ -3576,7 +3904,7 @@ Marcus knelt over it with a carpenter's pencil, tracing routes. I knelt across f
 
 "No vehicles," Sienna said. She'd heard Marcus's argument before, in the basement, but she repeated it for the room. "A car engine is the loudest thing in a silent world. Start a truck and every Turned in a half-mile knows where you are."
 
-"Could we push a vehicle?" Dale asked. He was standing by the stairs, empty-handed. He'd left the knife and wood with Caleb. His hands kept flexing.
+"Could we push a vehicle? Roll it, I mean. No engine." Dale was standing by the stairs, empty-handed. He'd left the knife and the wood with Caleb, and his hands kept flexing on nothing. "A person can push a car a long way if he's got a reason."
 
 "Downhill, maybe, for short stretches. But the terrain between here and Fayetteville doesn't do 'short downhill stretches.' It does ravines and ridgelines and creek crossings that would stop a tank." Marcus traced a line on the map, north from our position, into the contour cluster. "The Ozark Highlands Trail."
 
@@ -3594,7 +3922,7 @@ I looked at the map. The contour lines in the Boston Mountains were dense. Tight
 
 "It solves three problems," I said. "Population density. Zero in the forest. Terrain advantage: the Turned's coordination is optimized for open ground and built environments. Dense forest with ravines disrupts the signal. And navigation: the trail is blazed. White aluminum markers on trees. We don't need a GPS. We need eyes."
 
-"And it creates three problems," Marcus said. He wasn't arguing against it, only completing the analysis. "Physical difficulty: the OHT gains and loses thousands of feet of elevation. Ruth can barely do a flat mile. Caleb is seven. You —"
+"Creates three problems, though," Marcus said. He wasn't arguing against it. He was finishing the load-out in his head the way he'd done it for twenty years. "It goes up and down. The OHT gains and loses thousands of feet. Ruth can barely do a flat mile. Caleb is seven. You —"
 
 "Get winded on stairs. You've mentioned."
 
@@ -3646,11 +3974,11 @@ Not his. His rig was a tractor-trailer parked on a service road with a load of i
 
 "Atwoods is south of town," he said, tracing the route on the map we'd taped to the sanctuary wall. "Three miles down the highway. We drive there, we pull every Turned between here and the store toward the south end of town. By the time we leave tomorrow morning, the north side, our exit route, should be cleaner."
 
-It was the first time anyone had proposed using the engine noise as a weapon instead of a liability. The truck drew Turned. We'd known this since Day 1. But drawing them *away*, pulling them south toward the highway while the church sat north, that was Marcus thinking like a driver. You don't just haul a load. You read the road ahead.
+Fifty-eight days of treating the engine as the thing that would kill us and it took a truck driver about four seconds to turn it into a tool. You don't just haul a load. You read the road ahead.
 
-"We need everyone who can carry," Maria said, already working the logistics. "We can't haul everything in one truck run if we're parking at a distance. Everyone goes except Ruth, Jim, and Caleb."
+"Five," Maria said, before anyone had asked. "One truck run at that distance, parked that far out, is five people carrying. Everyone except Ruth, Jim and Caleb."
 
-Six of us went. Marcus drove. Maria rode shotgun with her list. Sienna, Dale, and I sat in the truck bed with the tailgate down. As the truck pulled onto Highway 21, I watched the Turned in the church parking lot, the half-dozen that had been orbiting our sanctuary for three weeks, pivot toward the sound. Head-turns. The slow gravitational drift. Then, as the truck moved south, they followed. Not fast. But south, toward the highway, away from the church. That was the point.
+Six of us went. Marcus drove. Maria rode shotgun with her list. Sienna, Dale, and I sat in the truck bed with the tailgate down. As the truck pulled onto Highway 21, I watched the Turned in the church parking lot, the half-dozen that had been orbiting our sanctuary for three weeks, pivot toward the sound. Head-turns. The slow gravitational drift. Then, as the truck moved south, they followed. South, toward the highway, away from the church.
 
 Marcus parked a quarter mile from Atwoods. Close enough to walk, far enough that the sound would draw Turned to the truck rather than the store. He left the engine running. He opened the glove box and found what a man like Leonard Fenn keeps in a glove box: a tire gauge, a church bulletin, and a Merle Haggard album. He put the CD in. Merle Haggard singing "Mama Tried" to an empty highway, the speakers buzzing, the engine idling underneath. A beacon of noise. Everything within a quarter mile would drift toward it.
 
@@ -3660,15 +3988,17 @@ Atwoods was a farm and ranch supply: the kind of place that sold feed corn and f
 
 "Walmart's picked clean," he'd said the night before. "Two weeks of panic buying and then the Turned moved in. Atwoods is different. People raided the food and the guns. Nobody thought to grab sleeping bags."
 
-He was right. The front windows were broken but the store was largely intact. The gun cases were empty, glass shattered, every rifle and shotgun gone in the first week. The ammunition shelves were bare. But the camping aisle was almost untouched. In the logic of panic, people had grabbed weapons and food and left behind the things that would actually keep them alive in the woods.
+He was right. Gun cases empty, glass shattered, ammunition shelves bare. The camping aisle was almost untouched.
 
-We moved fast. Maria had her list, written on the back of a church bulletin. Backpacks. Real hiking packs with internal frames and hip belts, not the canvas military surplus we'd been planning on. Eight of them, sized as close as we could manage. Sleeping bags rated to twenty degrees. Tarps. Lightweight, waterproof, the kind hunters used for ground blinds. Sleeping pads, the thin foam rolls that wouldn't do much but would keep you off the cold ground. Three two-person tents, which Maria argued about for a full minute — a tent is four pounds you carry up every ridge for the rest of your life — and then took anyway, because Ruth was seventy-two and Caleb was seven and Jim's color had been wrong for a week. A water filter and purification tablets. Two camp stoves and fuel canisters. A cooking pot and a skillet. Headlamps with extra batteries. Fire starters. First aid kits. Paracord. Duct tape.
+We moved fast. Maria had her list, written on the back of a church bulletin. Backpacks. Real hiking packs with internal frames and hip belts, not the canvas military surplus we'd been planning on. Eight of them, sized as close as we could manage. Sleeping bags rated to twenty degrees. Tarps. Lightweight, waterproof, the kind hunters used for ground blinds. Work boots, because Atwoods is a farm store and the boot wall was untouched — people had taken the food and the guns and left the thing that would actually carry them out of the county. Leather, steel shank, sized by trying them on in the aisle in the dark. We got five of the eight of us into something that fit. Sienna's feet are a women's eleven and there was nothing on that wall for her, and she said it did not matter and wore the canvas donation sneakers sixty miles, and I have thought about that more than she knows. Wool socks by the bag, for everyone, no sizing required. Carhartt jeans off a table, stiff as cardboard, in whatever waist we could find. Sleeping pads, the thin foam rolls that wouldn't do much but would keep you off the cold ground. Three two-person tents, which Maria argued about for a full minute — a tent is four pounds you carry up every ridge for the rest of your life — and then took anyway, because Ruth was seventy-two and Caleb was seven and Jim's color had been wrong for a week. A water filter and purification tablets. Two camp stoves and fuel canisters. A cooking pot and a skillet. Headlamps with extra batteries. Fire starters. First aid kits. Paracord. Duct tape.
 
-Marcus lingered in the hunting section. The gun cases were empty but the archery wall still had stock. Compound bows too complex for panicked looters to figure out, and three crossbows in their boxes. He took a crossbow, a case of bolts, and a sharpening kit. "Quieter than a gun," he said. "And bolts are reusable." He also grabbed hatchets — small ones, the kind you'd use to split kindling — and a hunting knife for everyone. Eight blades. We weren't going into the mountains unarmed.
+Marcus lingered in the hunting section. The gun cases were empty but the archery wall still had stock. Compound bows too complex for panicked looters to figure out, and three crossbows in their boxes. He took a crossbow, a case of bolts, and a sharpening kit. "Quieter than a gun," he said. "And bolts are reusable."
 
-In the camping food aisle, we loaded freeze-dried meals. Mountain House, Backpacker's Pantry: the kind of food that weighed nothing and lasted forever and tasted like salted cardboard and would keep you walking. We took everything on the shelf. We also took energy bars, trail mix, instant oatmeal, powdered drink mixes. Calories that were light enough to carry and dense enough to matter.
+Jim's shotgun stayed in the office closet. Nobody argued about it and nobody brought it up, and I have wondered since whether that was a decision the group made or one it avoided making. He left the shells on the desk beside it, which I think was his way of saying it was still a gun and it was still there and he was still not going to be the one who took it. He also grabbed hatchets — small ones, the kind you'd use to split kindling — and a hunting knife for everyone. Eight blades. We weren't going into the mountains unarmed.
 
-We loaded up. Six people carrying what we'd normally throw in a truck bed. Packs on our backs, sleeping bags under arms, the freeze-dried meals distributed between us in plastic bags. The crossbow across Marcus's shoulders. The hatchets clinking in Dale's pack. Three miles back to the church, on foot, loaded like mules.
+Freeze-dried meals off the shelf, every one of them, food that weighed nothing and lasted forever and tasted like salted cardboard and would keep you walking. Energy bars, oatmeal, powdered drink mixes.
+
+Then three miles back to the church on foot, loaded like mules.
 
 We could hear the truck before we saw it. Merle Haggard was still playing — "Silver Wings," now — but the sound was different, muffled, coming through bodies. The Turned had found it. A dozen of them, maybe fifteen, clustered around the truck in the slow gravitational drift, drawn to the engine and the music, standing in the road with their heads tilted toward the speakers. Some were touching the truck. Hands on the hood, on the fenders, the patient, purposeless contact of organisms drawn to vibration. The truck had done its job. It had pulled them south, away from the church, and now they stood around it like congregants at a service none of them understood.
 
@@ -3694,23 +4024,31 @@ The envelope was open now. The contents were a woman in blue scrubs who had said
 
 We walked. The hospital fell behind us. My hands were shaking on the pack straps: not the adrenaline shake, not the threshold shake, the grief shake, the one that comes from holding something sealed for twenty-three days and watching it crack open on a sidewalk at walking pace with fifty pounds of camping gear on your back.
 
-Nobody else had seen her. Marcus had. He walked beside me and said nothing, which was the right thing.
+Nobody else had seen her. Marcus had. He walked beside me for about a mile and then said, without turning his head:
+
+"You want to know the worst part of mine?"
+
+I didn't say anything.
+
+"It isn't that she's gone. I don't know that she's gone. It's that I've got a version in my head where she's fine and a version where she isn't, and I have to feed both of them every single morning or one of them wins." He shifted the pack. "Yours just got decided. I'm not going to stand here and tell you that's better. I've thought about it a lot and I don't know."
+
+That was the entire conversation. He never once looked at me during it, which is the only reason I could stand it.
 
 The shaking stopped. Something harder replaced the grief. Something dense, with edges. The grief was an open wound. This was the wound closing around a piece of metal.
 
 I was angry.
 
-Cold. Structural. The anger of a machine recalibrating. The organism had taken my mother. The organism operated through fear. Human fear, human biology, the panic response that turned hospitals into conversion factories and neighborhoods into herds. The organism hadn't chosen my mother specifically. It had built a system where a night-shift nurse in a hospital full of terrified patients had zero chance of survival. The system had worked exactly as designed, and my mother was standing in a parking lot with bare feet because she had been inside it when it activated.
+Cold. Structural. It hadn't chosen her. It had built a thing where a night-shift nurse in a room full of frightened people had no chance at all, and she left the house for it at a quarter to six on a Friday because she was always early.
 
 I wanted to burn the parking lot. I wanted to burn the hospital. I wanted to walk back there and. What? What would I do? Hit them? They were Turned. They didn't feel it. Scream at them? They'd smile. The anger had no target it could reach and no action it could take and it sat in my chest like a hot coal with nowhere to go.
 
-And underneath, something less rational, something I recognized as unfair even as I felt it. Anger at the Turned themselves. At the fifteen people standing in that parking lot who had been nurses and orderlies and patients and who had *let the fear take them.* I knew — I knew with the analytical part of my brain, the part that had read the textbook — that they hadn't chosen it. That the conversion mechanism was biological, involuntary, a cascade of neurochemical responses that no amount of willpower could override once the threshold was crossed. I knew this. The anger didn't care. The anger said: they panicked. They let the fear win. Their fear fed the cascade that took her. Their weakness killed my mother.
+And underneath, something less rational, something I recognized as unfair even as I felt it. Anger at the Turned themselves. At the fifteen people standing in that parking lot who had been nurses and orderlies and patients and who had *let the fear take them.* They hadn't chosen it. I knew that better than anybody alive and the anger did not care. The anger said: they panicked. They let the fear win. Their fear fed the cascade that took her. Their weakness killed my mother.
 
 It was not rational. It was not fair. I did not care.
 
 And deeper. Anger at myself. I'd known since Day 1. I'd done the math. Night shift, first night, a hospital. I'd known and I'd sealed it in an envelope and I'd sat in a church basement writing in a notebook while she stood in a parking lot with bare feet. I was too slow. Too comfortable. Too willing to sit at a window and calculate instead of act. If I'd been faster, if I'd been someone else entirely, would it have mattered? Probably not. The math said no. But the anger said *you didn't even try.*
 
-We walked the three miles back to the church. I carried two packs, mine and one of the extras, and the sleeping bags and the hatchets and the weight of what I'd seen. None of it was as heavy as it should have been. The anger was doing something unexpected. It was making the weight lighter. Every step, the anger lifted with me. Not grief. Grief makes you heavy. Anger makes you fast. I noticed this, the way the anger functioned as fuel.
+We walked the three miles back to the church. I carried two packs, mine and one of the extras, and the sleeping bags, the hatchets, the weight of what I'd seen. None of it was as heavy as it should have been. The anger was doing something unexpected. It was making the weight lighter. Every step, the anger lifted with me. Not grief. Grief makes you heavy. Anger makes you fast.
 
 I didn't tell anyone what I'd seen or felt. Grief I could have shared. Grief has a script, people know what to say. But this anger had no script. I carried it the way I carried everything: sealed, sorted, filed.
 
@@ -3718,7 +4056,7 @@ I didn't tell anyone what I'd seen or felt. Grief I could have shared. Grief has
 
 Maria took command of the packing.
 
-In twenty-two days she'd turned the church's pantry from a disorganized food bank closet into a precision logistics operation. Now she applied the same ruthless accounting to the Atwoods haul. She laid everything out on the sanctuary floor — eight packs, eight sleeping bags, the tarps, the pads, the stoves, the food, the blades — and counted and weighed and organized. Every ounce miscalculated had a human cost.
+She laid everything out on the sanctuary floor — eight packs, eight sleeping bags, the tarps, the pads, the stoves, the food, the blades — and counted and weighed and organized. Every ounce miscalculated had a human cost.
 
 Calories per person per day: 1,800 minimum, 2,400 for the walking pace we'd need. Weight per person: fifteen pounds maximum for Jim and Ruth, twenty for Marcus and Sienna, ten for Caleb, who would carry nothing because he was seven and would need to be carried himself when the trail got steep.
 
@@ -3730,15 +4068,15 @@ I would carry twenty-five. Maria decided this without consulting me.
 
 "Then improve your cardio. You have two days." She handed me a pack: one of the Atwoods hiking packs, green, with a frame that dug into my lower back before I'd even loaded it. "Start walking laps around the church yard. Now."
 
-I walked laps. Sienna walked with me. We walked in loops around the church, the gravel crunching under our shoes — the truck had drawn most of the Turned south, but a few had drifted back, two or three in the parking lot tracking us with their slow head-turns — and we walked and walked and Sienna set the pace and I matched it and my lungs burned and my legs ached and she didn't slow down and I didn't ask her to because asking would have meant admitting I couldn't keep up and admitting I couldn't keep up would have meant — well. I didn't want to admit it. Not to her.
+I walked laps. Sienna walked with me. We walked in loops around the church, the gravel crunching under our shoes — the truck had drawn most of the Turned south, but a few had drifted back, two or three in the parking lot tracking us with their slow head-turns — and we walked and walked and Sienna set the pace and I matched it and my lungs burned and my legs ached and she didn't slow down and I didn't ask her to because asking would have meant admitting I couldn't keep up and admitting I couldn't keep up would have meant — well. I didn't want to admit it to her.
 
 Sienna thought I was sulking. I could feel it in the way she kept glancing at me: the sidelong assessment, the small frown, the expression of a girl who'd seen me retreat into my own head before and was calibrating whether to push or wait. She'd seen the version of me that withdrew. The quiet, passive version that sat at a window and watched. She was looking at me and seeing that version, the one she'd spent three weeks learning to identify.
 
 She was wrong. I wasn't withdrawing. I was burning. The anger from the hospital parking lot was still in my chest, hot and dense, and the walking wasn't making it smaller: the walking was feeding it, because the walking hurt, and the pain felt earned. My lungs burning and my legs aching and the Turned in the parking lot tracking us with their slow head-turns, the smiles, always the smiles, and every smile was the smile in the hospital parking lot, the one on my mother's face, and the anger flared at each one like a match touched to gasoline.
 
-On the sixth lap, the impulse to stop hit me like a wall. Not pain. Laziness. The specific, philosophical laziness that says *this is enough, you've proven the point, sit down.* The belief that the world owed me the right to quit when I was tired. I recognized it like my own handwriting. Familiar, personal, mine. I'd been carrying this particular lie my whole life, the one that said effort had a reasonable limit and I'd reached it and anything beyond was someone else's job. In the old world, that lie had cost me grades and friendships and the respect of people who'd tried to push me. In this world, it would cost me my legs on day three of the trail and everyone else's survival along with them.
+On the sixth lap, the impulse to stop hit me like a wall. Not pain. Laziness. The specific, philosophical laziness that says *this is enough, you've proven the point, sit down.* The belief that the world owed me the right to quit when I was tired. I recognized it like my own handwriting. Familiar, personal, mine. I'd been carrying this particular lie my whole life, the one that said effort had a reasonable limit and I'd reached it and anything beyond was someone else's job. In the old world, that lie had cost me grades, friendships, the respect of people who'd tried to push me. In this world, it would cost me my legs on day three of the trail and everyone else's survival along with them.
 
-I didn't stop. Not because I overcame the laziness, not because Sienna was watching, because the anger wouldn't let me. The anger said: *you don't get to stop. You sat at a window. You sat in a church basement. You sat while she stood in a parking lot with bare feet. You don't get to sit anymore.* The pain in my legs was something I owed. The burning in my lungs was a debt. Mercy for myself was the same weakness that had kept me at the window on Day 1, and mercy for myself was over.
+I didn't stop. Not because I overcame anything. Because the anger wouldn't let me. The anger said: *you don't get to stop. You sat at a window. You sat in a church basement. You sat while she stood in a parking lot with bare feet. You don't get to sit anymore.* The pain in my legs was something I owed. The burning in my lungs was a debt. Mercy for myself was the same weakness that had kept me at the window on Day 1, and mercy for myself was over.
 
 "You're doing fine," she said, on the fourth lap.
 
@@ -3764,7 +4102,7 @@ I didn't say anything.
 
 "I did do what I could."
 
-"No. You did everything you were *comfortable* doing. You walked over there once, said your piece, and walked back. When he didn't listen, you filed it under 'not my problem' because you'd already decided you weren't the kind of person who could make someone listen. You decided that before you walked over there. You decided it before you decided to go. You decided it on Day One, when you sat at your window and watched Lisa Anderson get taken and said 'I'm fifteen and I weigh a hundred and eighty pounds' like those numbers were a verdict instead of a starting point."
+"No. You did everything you were *comfortable* doing. You walked over there once, said your piece, and walked back. When he didn't listen, you filed it under 'not my problem' because you'd already decided you weren't the kind of person who could make someone listen. You decided that before you walked over there. You decided it before you decided to go. You decided it on Day One, when you sat at your window and watched Lisa Anderson get taken and said 'I'm fifteen and I weigh a hundred and ninety-five pounds' like those numbers were a verdict instead of a starting point."
 
 I stopped walking. She stopped with me.
 
@@ -3778,17 +4116,13 @@ I stopped walking. She stopped with me.
 
 The Turned in the parking lot swayed. A bird — an actual bird, a real one, alive — crossed the parking lot and landed on the church sign. We stood in the gravel and my lungs burned and my legs ached and the thing Sienna had just said was sitting in my chest like a stone, heavy and cold and true.
 
-But true in a way she didn't intend. She meant: *be brave. Try harder. Take responsibility.* She was talking to the passive boy who watched from windows and decided the odds weren't worth it. She was right about that boy. But the boy standing next to her was holding an anger she couldn't see, and her words were landing in it like stones in a furnace.
-
-*You did everything you were comfortable doing.* Yes. Stop being weak. Stop flinching. The Turned want to eat you, and what was human in them is gone, and mercy is the comfortable lie, and the comfortable lie will get you killed.
-
-*You sat at your window and watched Lisa Anderson get taken.* Yes. I sat. I calculated. I was too slow, too soft, too willing to be comfortable while the world burned. I deserved the pain in my legs and the burning in my lungs and the chafing and the exhaustion because the pain was what I'd earned by being the version of myself that sat and watched.
+But true in a way she didn't intend.
 
 She didn't know what she was feeding. She thought she was lighting a fire under a passive kid. She was pouring accelerant on a blaze she couldn't see.
 
 "The old world could afford what you're doing," she said, quieter now. "The comfortable lies. The *I'm not that kind of person* excuse. The old world had margins. Room for people to hide inside their own limitations and still survive. This world consumes people who don't adapt. You know this. You wrote it in the notebook. You just haven't applied it to yourself."
 
-*This world consumes people who don't adapt.* The Turned in the parking lot, smiling. The fifteen people in the hospital parking lot, smiling. My mother. They hadn't adapted. They'd panicked, let the fear take them, and the world had consumed them. Sienna meant something humane by "adapt." She meant: grow, push yourself, become who you need to be. But the anger heard something else. The anger heard: *what was human is gone. The ones who couldn't adapt are gone. Mercy is what the old world could afford. This world can't.*
+Sienna meant something humane by *adapt.* She meant grow, push yourself, become who you need to be. The anger heard: *mercy is what the old world could afford.*
 
 I started walking again. She walked with me. The next lap was faster. The pace was punishment and the punishment was fuel and the fuel made me faster and the faster I walked the more my legs burned and the more my legs burned the less I thought about the parking lot and the less I thought about the parking lot the angrier I got that the only way to stop thinking about it was pain.
 
@@ -3808,7 +4142,7 @@ Ruth said, "The trail doesn't need flattening. I need better knees."
 
 Jim said, "I'll pray for those too."
 
-Marcus and Dale made a second run: the bike shop on Main Street. They came back with seven bicycles, two of them electric with charges that Marcus estimated at fifteen to twenty miles. Ruth and Jim got the e-bikes. The plan was simple: ride twenty miles to the OHT trailhead on Forest Service Road 1003, leave the bikes, start walking. Twenty miles of road we wouldn't have to hike. Twenty miles of pavement before the real suffering began.
+Marcus and Dale made a second run to the bike shop on Main Street and came back with seven bicycles, two of them electric. Ruth and Jim got the e-bikes. Twenty miles of pavement to the trailhead that we would not have to walk.
 
 During the packing, Marcus brought up the chickens. Not the leaving-them-behind part. The other part.
 
@@ -3822,9 +4156,9 @@ Nobody mentioned it again.
 
 Later, Caleb tugged on Marcus's sleeve. "What about Triceratops and Steggy and Rex?"
 
-Marcus looked at me. I looked at the floor. The chickens couldn't come. We were biking to the trailhead, then hiking sixty miles of mountain trail with packs that already weighed more than Caleb did. There was no version of the plan that included three hens.
+Marcus looked at me. I looked at the floor. The chickens couldn't come. We were biking to the trailhead, then hiking sixty miles of mountain trail with packs that Maria had already cut twice. There was no version of the plan that included three hens.
 
-"They'll be okay here," Marcus said. "Plenty of bugs in that yard. They got along fine before us."
+"They'll do all right here," Marcus said. "Plenty of bugs in that yard. Reckon they got along fine before us."
 
 Caleb was quiet. Not the loud, protesting quiet of a child who might argue: the still quiet of a child who had learned in the past two weeks that "we can't" was the answer to most questions now, and that the things you loved were the things you left behind, and that arguing didn't change this.
 
@@ -3844,19 +4178,19 @@ I looked at him. "You've never met Dr. Moss."
 
 He was probably right. The brain does that. Takes scattered data and assembles it into narratives during sleep. It didn't mean anything. Except that Jim had described a woman at a desk correcting printouts, and when we reached the university two and a half weeks later, Dr. Moss's desk was covered in exactly the printouts he'd described, and she did have kind eyes, and she did say something about the math being close, and Jim looked at me when she said it and said nothing, and I said nothing, and neither of us needed to.
 
-Marcus packed the CB radio. He'd been listening every evening, catching fragments of Moss's broadcasts, confirming she was still there, still transmitting, still offering what she had. The last fragment, caught the night before: "— the frequency emitter has a range of approximately eighty meters. Within that radius, the Turned's collective coordination is disrupted. They become individuals again. Disoriented. Passive. The emitter buys time. It is not a solution. But time is what —" Static.
+Marcus packed both radios and the gel battery for the big one, and left his spare boots behind to make the weight. He'd caught a fragment the night before: *"— the emitter has a range of approximately eighty metres. Within that radius the collective coordination is disrupted. It buys time. It is not a solution. But time is what —"* Static.
 
-Eighty meters. A circle of safety in a world that had none. It was waiting for us on the other side of the mountains, and all we had to do was walk sixty miles of trail and another thirty-five of highway through the most rugged terrain in the state at the pace of a seventy-two-year-old woman without anyone's heart rate crossing a line that none of us could see.
+Eighty metres. A circle of safety on the far side of ninety-five miles, at the pace of a seventy-two-year-old woman, with nobody's heart rate crossing a line none of us could see.
 
-That last night Jim held a real service: not the brief candle-and-psalm services he'd been doing on Wednesdays. Hymns. A reading from Ecclesiastes. A silence at the end that lasted so long I thought he'd forgotten what came next, and then I realized the silence *was* what came next, and that the silence was the sermon.
+The silence at the end of it lasted so long I thought he had forgotten what came next, and then I understood that the silence was what came next, and that the silence was the sermon.
 
 Afterward, nobody went to bed. We sat in the basement and talked about things that had nothing to do with tomorrow. Ruth described her first year of teaching: the room she was given, the chalk that was always the wrong color, the principal who called her "dear" until she told him to stop. Marcus talked about Ava's birthday party and the purple frosting and how she'd insisted on a theme of "dogs in space" and he'd built her a cardboard rocket ship with a stuffed beagle inside. Maria said the filing system at the law firm was the only beautiful thing she'd ever created, and the way she said "beautiful" — serious, without irony — made everyone go quiet for a moment because she meant it.
 
-Dale gave Sienna the cardinal he'd carved. She turned it in her hands, feeling the feathers he'd cut into the wood, and said, "My mom has a cardinal that comes to our feeder every morning," and Dale said, "I know. You told me," and I didn't know when she'd told him that, which meant there were conversations happening in this basement that I wasn't part of, which meant the group had grown its own connective tissue without me organizing it, and that was the best thing I'd learned in three weeks.
+Dale gave Sienna the cardinal he'd carved. She turned it in her hands, feeling the feathers he'd cut into the wood, and said, "My mom has a cardinal that comes to our feeder every morning," and Dale said, "I know. You told me," and I didn't know when she'd told him that, which meant there were conversations happening in this basement that I wasn't part of, which meant the group had grown its own connective tissue without me organizing it.
 
 Sienna and I ended up on the stairs, which was our spot when we needed to talk without an audience. She had her knees pulled up, her chin resting on them. I sat one step below because the stairs were narrow and proximity required negotiation.
 
-She knew. I could feel it: the silence between us had changed. Before, her silences were tactical, the pauses of a girl choosing her next challenge. This one was careful. She was sitting next to a thing she'd been told not to touch.
+She knew. She was sitting next to a thing she had been told not to touch.
 
 She didn't mention my mother. She didn't ask if I was okay. She said:
 
@@ -3872,7 +4206,7 @@ She didn't mention my mother. She didn't ask if I was okay. She said:
 
 "Deal."
 
-She went to the basement. I sat on the stairs for a while longer, listening to the sounds of people settling. Blankets rustling, whispered goodnights, the small coughs and sighs that mean a room full of humans is transitioning from awake to asleep. These were the sounds of my congregation, and I use that word deliberately because Jim would understand it and because it's the right one.
+She went to the basement. I sat on the stairs a while longer, listening to blankets rustling, whispered goodnights, the small coughs of a room full of people going to sleep. My congregation. I use the word on purpose.
 
 I sat in the steeple one last time. The parking lot, the road, the trailer park across Highway 21. My trailer was still there. Lot 7, the one with the dented mailbox and the propane tank I'd knocked with my hip on the night of my first mistake. Somewhere inside it, on a shelf above the washer-dryer, *Brunner & Suddarth's Medical-Surgical Nursing* sat where I'd left it, open to the chapter on the autonomic nervous system, the passage about cognitive dissonance circled in pencil.
 
@@ -3888,9 +4222,9 @@ Tomorrow we walked.
 
 *I saw my mother today. She was standing in the hospital parking lot in her blue scrubs. She was smiling. The organism's smile, not hers. I am not going to write about this yet. I am going to carry it the way I carry everything. In the part of my brain that processes data without feeling it. The data is: she is gone. The feeling is: I can't.*
 
-*There is something else. Not grief. Something with edges. I expected sadness and I got that, but underneath the sadness is something harder, something that does not sit still the way grief sits still. I am not going to write about that either. Not yet. It is useful in a way that frightens me.*
+*There is something else. Not grief. Something with edges. I expected sadness and I got that, but underneath the sadness is something harder, something that does not sit still the way grief sits still. I am not going to write about that either, yet. It is useful in a way that frightens me.*
 
-*I am terrified. My resting heart rate is 68. The gap between those two facts is the only thing keeping me alive.*
+*I am terrified. My resting heart rate is 78. The gap between those two facts is the only thing keeping me alive.*
 
 
 # Chapter 19: The First Mile
@@ -3933,13 +4267,13 @@ Then me.
 
 I was last because I was slowest. Physics. Going uphill on legs that had never climbed anything steeper than the stairs to the school library, with thirty-two pounds of pack shifting on my back like a drunk passenger. The hip belt dug into the tops of my hip bones: a grinding pressure that started as discomfort and became pain within the first half mile. The shoulder straps pulled backward, hauling at my collarbones, making me lean forward on the uphills until my center of gravity was somewhere in front of my knees and every step felt like catching a fall.
 
-Jim caught up with me on the second switchback. He was breathing hard — seventy-three years old, bad knees, carrying twenty pounds — but he was walking with the economy of a man who'd done this before. He had. Fort Benning, 1971. He'd never talked much about the Army, but the trail brought it out of him the way the church had brought out his faith: automatically, without thinking.
+Jim caught up with me on the second switchback. He was breathing hard — seventy-three years old, bad knees, carrying twenty pounds against the fifteen Maria had allocated him, which nobody had mentioned and everybody had noticed — but he was walking with the economy of a man who'd done this before. He had. Fort Benning, 1971. He'd never talked much about the Army, but the trail brought it out of him the way the church had brought out his faith: automatically, without thinking.
 
 "Stop," he said. He put his hands on my pack and pulled it upward, cinching the hip belt tighter, transferring the weight from my shoulders to my hips. "The shoulders carry the pack. The hips carry the weight. If your collarbones hurt, your belt's too loose." He adjusted the sternum strap, I hadn't even known what it was for, and the pack settled against my back like it had been redesigned. It wasn't comfortable. But it was possible in a way it hadn't been thirty seconds earlier.
 
 "Shorter steps on the uphills," he said. "You're reaching. Every long step costs you twice. Once for the reach, once for the lift. Short steps, flat feet, let the legs push, not pull." He demonstrated: the short, shuffling gait that looked slow but covered ground, the feet landing flat rather than heel-first, the knees never fully extending. Military pace. I'd thought he was walking slowly because he was old. He was walking slowly because he knew how.
 
-He fell back to Ruth without saying anything else. The advice was delivered the way Jim delivered everything. Briefly, practically, without suggesting he expected gratitude. My back was still soaked. The pack still trapped heat against my spine and the sweat had nowhere to go and by the next switchback my shirt was plastered to my skin and the shirt was rubbing against the pack frame in a way that would, by nightfall, produce a raw stripe across both shoulder blades that would hurt for five days. But the hip belt carried the weight now instead of my collarbones, and the short steps cost less than the long ones, and the difference between Jim's advice and no advice was the difference between making the ridgeline and not.
+He fell back to Ruth without saying anything else. The advice was delivered the way Jim delivered everything. Briefly, practically, without suggesting he expected gratitude. My back was still soaked. The pack still trapped heat against my spine and the sweat had nowhere to go and by the next switchback my shirt was plastered to my skin and the shirt was rubbing against the pack frame in a way that would, by nightfall, produce a raw stripe across both shoulder blades that would hurt for five days. But the belt carried it now instead of my collarbones, and thirty seconds of a seventy-three-year-old's attention was the difference between making that ridgeline and not.
 
 By the first switchback I was breathing hard. By the second I was sweating through my shirt despite the cold. By the third I was making sounds that were technically breathing but sounded more like a large animal being slowly inflated. And somewhere around the third switchback my inner thighs began to chafe: the fabric of my jeans, damp with sweat, grinding against skin with every step, a specific humiliation I was not going to mention to anyone, least of all Sienna, who was walking thirty yards ahead with the easy stride of a person whose body was designed for this.
 
@@ -3981,7 +4315,7 @@ He assigned them personalities. Steggy was scared of heights. Rex was brave but 
 
 "It's very big," Triceratops said, in Caleb's voice. "We should eat something."
 
-Dale, walking beside him, shaking, withdrawing, carving a fox from cedar with hands that wouldn't stay still. Dale listened to every word and didn't say anything because he understood that the boy was doing the same thing he was doing with the knife. Holding something. Making it matter. Keeping his hands busy so the rest of him could survive the walk.
+Dale, walking beside him, shaking, withdrawing, carving a fox from cedar with hands that wouldn't stay still. Dale listened to every word of it and said nothing, because the boy was doing exactly what he was doing with the knife.
 
 Dale's hands were shaking. Not the cold: the Suboxone. He'd taken his last dose that morning. The withdrawal wouldn't hit fully for another twelve to twenty-four hours, but the edge of it was there: a tremor in the fingers, a tightness in the jaw. He carved as he walked, and the carving was a little rougher than usual, the strokes a little less controlled, and I watched him from behind, measuring, cataloguing, unable to help.
 
@@ -3991,7 +4325,7 @@ On the last rock scramble before the ridge, Marcus stopped and cut a length of r
 
 "Walking stick," he said. "Use it."
 
-Within an hour everyone had one. Marcus cut them from cane and small hardwood saplings, sizing each to the user. The difference was immediate: a third point of contact on the rocky sections, something to brace against on the steep descents, a way to test footing before committing weight. I hadn't known I needed one until I had it. Then I couldn't imagine walking without it.
+Within an hour everyone had one. Marcus cut them from cane and small hardwood saplings, sizing each to the user. I hadn't known I needed one until I had it. Then I couldn't imagine walking without it.
 
 We made the ridgeline by late afternoon. Seven hours for three miles. In the old world, an hour's walk. In this world, an odyssey.
 
@@ -4029,7 +4363,7 @@ We went through everything. The psychology of discarding was harder than the wei
 
 We left the shovel. The extra water containers. The second pot. The heavy cans. We ate what we could that night, added them to the stew, forced ourselves full. Two of the three tents went; we'd keep one for Ruth and Caleb and sleep under tarps. The redundant paracord. A bag of tools nobody had used. By the time we were done, the discard pile looked like a yard sale on a sandstone shelf, and the packs were five pounds lighter, and five pounds was the difference between arriving and not.
 
-"All you think about when you're walking is food," Marcus said, watching the pile. "All you think about when you're resting is gear. What you can drop. What you don't need. That's hiking. That's the whole thing."
+"Walking, all you think about is food," Marcus said, watching the pile. "Resting, all you think about is gear. What you can drop. What you don't need." He shrugged. "That's it. That's the whole trip."
 
 Jim held a prayer. Short: "Thank you for this day. Thank you for these legs. Particularly Ruth's, which performed heroically."
 
@@ -4059,7 +4393,7 @@ I almost told her. Almost said: *I'm angry all the time and the anger is the onl
 
 "I'm tired," I said. "First day."
 
-She studied me. Then she let it go: not because she believed me, but because she understood that pushing wouldn't work. Not tonight. She settled her head back against my shoulder and stayed.
+She studied me. Then she let it go: not because she believed me, but because she understood that pushing wouldn't work tonight. She settled her head back against my shoulder and stayed.
 
 I was sitting on a rock in the Boston Mountains at eleven o'clock at night with a girl's head on my shoulder and the Milky Way overhead and I was happy. Briefly, illogically happy. The anger was still there underneath, patient and dense. The happiness passed. The anger didn't. Both things on the record.
 
@@ -4087,7 +4421,7 @@ This was not the same day. This day had a hill and the hill had a top and I was 
 
 Sienna was a few feet away, not speaking. The wind was cool — the sun low, starting its slide toward the ridgeline — and on the distant horizon, past the last visible ridge, lightning flashed. Silent. Too far for thunder. Just light, pulsing in the clouds, the sky doing something vast and indifferent to our presence.
 
-I knew I would remember this moment for the rest of my life. Standing on a sandstone ridge in the Ozarks, breathing hard, sweat cooling on my back, Sienna a few feet away just breathing, lightning on the horizon and the wind in the last of the oak leaves and the trail behind us and the trail ahead and the silence that wasn't empty but full. Full of the specific, unrepeatable fact of being alive in a place I had earned the right to stand.
+Sandstone ridge in the Ozarks, breathing hard, sweat cooling on my back, Sienna a few feet away just breathing, lightning on the horizon and the wind in the last of the oak leaves and the trail behind us and the trail ahead, and the silence that wasn't empty but full. Full of the specific, unrepeatable fact of being alive in a place I had earned the right to stand.
 
 I didn't say any of this. Neither did she. We stood there until Marcus called up from the switchback below, and then we kept walking.
 
@@ -4103,7 +4437,9 @@ We didn't discuss it. We didn't ration. We stood in the greenhouse and ate. Marc
 
 I picked up a cantaloupe. It was heavy, cool from the shade, the rind rough under my fingers. I cut it open and the smell hit me — sweet, dense, the smell of something alive and ripe and real — and I ate it standing in the corner of the greenhouse with my back to the group because my hands were shaking and I didn't want anyone to see.
 
-The juice ran down my chin. I was crying. Not from grief, not from anger. From cantaloupe. From the sweetness of it, the coolness, the way it tasted like something that had been made specifically for this moment by whatever force arranges the universe. I had never tasted anything this good. I would never taste anything this good again. No billionaire, no celebrity chef, no president or king would ever taste what I was tasting, because this couldn't be bought. It had to be earned. It had to be earned by standing in sewage expecting to die, by hauling a hundred and eighty pounds over thousands of feet of elevation change, by eating freeze-dried beef stew that tasted like salted regret for three days straight. The capacity to appreciate this cantaloupe, cool, sweet, perfect, was not because it was the best cantaloupe ever grown. It was because I had earned the tongue to taste it.
+The juice ran down my chin. I was crying. Not from grief, not from anger. From cantaloupe. From the sweetness of it, the coolness, the way it tasted like something that had been made specifically for this moment by whatever force arranges the universe. No billionaire, no chef, no president was going to taste what I was tasting, because it could not be bought. It had to be paid for in a septic tank and six hundred vertical feet and three days of freeze-dried beef stew that tasted like salted regret.
+
+It was not the best cantaloupe ever grown. I had earned the tongue to taste it.
 
 I did not even like cantaloupe.
 
@@ -4146,9 +4482,9 @@ The creek crossings became ritual, and the ritual was Jim's. He'd established it
 
 We became obsessive about socks. Dry socks were gold. We carried extras in ziplock bags and inspected our feet at every stop with the meticulous seriousness of people on a medication timeline that tightened with every lost mile. Jim checked Dale's feet every evening because Dale's circulation was compromised by the withdrawal and the numbness in his toes meant he couldn't feel the hot spots forming. He checked Caleb's because Caleb was seven and would walk on a nail and not mention it. He checked everyone's because Jim Whittaker had spent thirty years as a pastor visiting hospital rooms and fifty years since basic training remembering what happens to feet you don't inspect.
 
-The bathing was worse than the walking. Every two days, Jim made us do it. Strip down at a creek crossing and wash. Not a suggestion. An order, delivered in the same voice he used for foot inspections, the voice that didn't leave room for negotiation. November creek water in the Ozarks is not cold the way a swimming pool is cold. It is cold the way a medical event is cold: the kind that locks your lungs and turns your skin into something that doesn't feel like yours. You grit your teeth and you get in and you scrub with a bandana and a sliver of soap and the cold is so total, so absolute, that your body stops registering it as temperature and starts registering it as pain.
+The bathing was worse than the walking. Every two days, Jim made us do it. Strip down at a creek crossing and wash. It was never put as a suggestion. An order, delivered in the same voice he used for foot inspections, the voice that didn't leave room for negotiation. November creek water in the Ozarks is not cold the way a swimming pool is cold. It is cold the way a medical event is cold: the kind that locks your lungs and turns your skin into something that doesn't feel like yours. You grit your teeth and you get in and you scrub with a bandana and a sliver of soap and the cold is so total, so absolute, that your body stops registering it as temperature and starts registering it as pain.
 
-But you do it. Because Jim had seen what happened to soldiers who didn't wash in the field: the rashes that spread, the chafing that split open, the blisters that went septic, the fungal infections that turned feet into something you didn't want to look at. "Three days without washing and your skin starts working against you," he said. "A week and you've got sores. Two weeks and you've got infections we can't treat with what we're carrying." So we washed. We did it at the last creek crossing of the day, close to where we'd camp, and we hung everything wet on lines strung between trees near the fire. Shirts, socks, pants dripping onto the leaf litter, the camp looking like a refugee laundromat. We wore our sleeping bags like puffy togas while the clothes dried, huddled around the flames smelling like woodsmoke and creek water, and in the morning everything smelled like smoke. But it was cleaner smoke. Smoke over skin that had been scrubbed, smoke in fabric that had been wrung out and dried. Caleb screamed every time — a short, outraged scream, the scream of a seven-year-old who had accepted the end of civilization but drew the line at cold water — and Ruth laughed at him, which made him furious, which made Ruth laugh harder, and the laughter carried downstream past the rocks and into the hollow where nothing heard it.
+But you do it. We washed at the last crossing of the day and hung everything on lines strung between trees near the fire, and we wore our sleeping bags like puffy togas while the clothes dried. In the morning everything smelled like smoke. Caleb screamed every time — a short, outraged scream, the scream of a seven-year-old who had accepted the end of civilization but drew the line at cold water — and Ruth laughed at him, which made him furious, which made Ruth laugh harder, and the laughter carried downstream past the rocks and into the hollow where nothing heard it.
 
 At a crossing on the fifth day out, Marcus stopped mid-creek. Knee-deep, water moving around him, perfectly still. He was looking at something none of us could see.
 
@@ -4166,7 +4502,7 @@ Eight people. Two small fillets. Maria divided it — of course Maria divided it
 
 "That's the best thing I've ever eaten," Caleb said, and he was not wrong.
 
-Marcus didn't spear another fish. He tried — every creek crossing for the next three days, the cane stabbing down, the water churning — but the first one had been luck and Marcus knew it and the fish knew it and the creeks kept their protein after that. But the memory of the bass carried. It became the story we told when the freeze-dried packets tasted like nothing, which was always: *remember the fish?*
+Marcus never speared another one. He tried every crossing for three days and the creeks kept their protein after that. But the memory of it carried, and it became the thing we said when the freeze-dried packets tasted like nothing, which was always. *Remember the fish?*
 
 Sienna did not get blisters. She crossed the creeks with the sure-footed grace of a person whose body and the terrain were on speaking terms. The rest of us plodded. Sienna sauntered.
 
@@ -4182,7 +4518,7 @@ At a creek crossing on the sixth day out, she brought me water. I was sitting on
 
 I didn't answer because she was right and I didn't want her to be right and the anger said: *the pain IS the point. The pain is what you owe. Getting there is what you owe them.* She waited for an answer that didn't come, then touched my shoulder — briefly, lightly, as you'd touch someone who might flinch — and went back to her position in the line.
 
-She'd been doing this. Small things. The water. A hand on my arm at a steep descent. Walking beside me on the downhills even when the trail narrowed, talking about nothing: her track coach's obsession with split times, the specific physics of a 400-meter race, how the third turn was where you either committed or died. She was trying to pull me out of wherever I'd gone. She could see I was somewhere she couldn't reach, and her instinct — the same instinct that made her sprint through a herd of Turned to save Caleb — was to close the distance.
+She'd been doing this for days. The water. A hand on my arm at a steep descent. It was the same instinct that put her in a street with a screaming child on her hip. Close the distance.
 
 I let her talk. I gave her the half-smile she was looking for. The anger stayed where it was.
 
@@ -4198,9 +4534,7 @@ He walked. He carved. The cedar piece had become a fox. Ears back, body low, run
 
 On the worst night — the fifth day out, the peak, the place where the withdrawal stopped being a condition and became a siege — he couldn't hold the knife steady enough to cut. The tremor had graduated from his hands to his arms, the muscles firing in spasms that turned every stroke into a gouge. He tried three times. Three ugly gashes across the fox's flank, ruining the grain he'd been following for days. He stared at it. Then he threw it. Hard, sidearm, into the dark beyond the firelight. It hit a tree and disappeared into the leaves and Dale crawled into his sleeping bag shaking and didn't say anything and nobody said anything to him because there was nothing to say to a man fighting a war inside his own chemistry.
 
-In the morning he went and found it. I watched him from my sleeping bag: the early light, the frost on the ground, Dale on his hands and knees in the leaves turning over sticks and bark until his fingers closed on the half-finished fox. He brushed it off. Studied the gouges. Put it in his coat pocket without trying to fix them. He carried it like that for the rest of the trail: the finished fox in one pocket, the ruined one in the other. A matched set. What the hands could do, and what the shaking had done, and both of them his.
-
-The trail and the withdrawal were the same thing. Both were survived by putting one foot in front of the other. Both punished you for stopping. Both lied. Told you the pain was permanent, that the suffering was the destination rather than the road. Dale had been doing this for twelve years. The trail was just a new surface for the same walk.
+In the morning he went and found it. I watched him from my sleeping bag: the early light, the frost on the ground, Dale on his hands and knees in the leaves turning over sticks and bark until his fingers closed on the half-finished fox. He brushed it off. Studied the gouges. Put it in his coat pocket without trying to fix them. He carried it like that the rest of the trail. The finished fox in one pocket and the ruined one in the other, and both of them his.
 
 "Rock bottom was just training," he said, on the sixth night, sitting by the fire with the fox in his hands. "Turns out every meeting I went to, every check-in, every time I sat with a craving and didn't use. I was practicing for this. The craving is the same thing. The fear, the chemical demand, the body screaming at you to do the thing that will kill you because it feels like relief. Same mechanism. Different substance."
 
@@ -4269,6 +4603,76 @@ Dale carved by firelight. He'd started a turtle: the shell emerging in careful h
 Maria put her hand on his knee. Deliberate, firm, the hand of a woman who had spent six years watching this man fight something invisible and had learned that the fight sometimes needed a physical anchor.
 
 ---
+Marcus found her on the eighth night.
+
+He'd been running the set every evening since we left the church, sitting apart from the fire with the wire thrown over whatever branch was highest, working up and back across both bands and getting the sound a dead band makes, which is not silence but a kind of grey weather. Moss had been nothing for seven nights. He kept at it anyway because Marcus does not stop doing a thing on the grounds that it isn't working yet.
+
+Then he sat up.
+
+"Got somebody."
+
+He turned the volume as far as it went and set the unit on a flat rock and we all stopped what we were doing, and what came out of it was a woman's voice, unhurried, reading.
+
+*"Gerald Pruitt.*
+
+*"Thirty-one years on Bethel Road. A metal building with one window in it and a box fan wedged in the doorway from May to September, and the smell in that shop was two-cycle oil and cut grass and the cigarettes he was not supposed to be smoking, and you could find it from the end of the drive with your eyes shut.*
+
+*"He would not take money from a widow. He would take a pie. He would take a jar of something. He would stand in that doorway with his hands gone black to the wrist and argue you down from cash to a pie, and he would win, because he had all day and you did not.*
+
+*"He sharpened my father's blade every spring. Every spring. He would hold it up to that one window and turn it in the light and hand it back and say, there. Now go on.*
+
+*"Gerald Pruitt."*
+
+A pause. Long enough that Marcus reached for the dial and then didn't.
+
+She turned a page. We could hear the room she was in — a small close sound, a kitchen sound, a chair.
+
+*"Vera Lindenmuth.*
+
+*"Forty-one years of piano in the front room on Sycamore, and she never raised the price, not once, so that by the end there were mothers walking their children up that porch who had never had to ask what a lesson cost, because it was the same three dollars their own mothers had counted out onto the same table. A metronome she did not use. A dish of the orange candy that nobody likes. That upright with the sun coming across it at four in the afternoon so the dust stood up in the air over the keys, and you would play through it, and it would move.*
+
+*"Again, she would say. And you would play it again. And she would say it again, and the light would come off that upright and go out of the room and up the wall, and you would still be playing it.*
+
+*"Vera Lindenmuth."*
+
+She read for a long time. Nine people.
+
+A man who drove the school bus on the Ozone route for eleven years and knew, without a list, which three houses to wait the extra minute at, and waited it, in the dark, in January, with the heater going and the door open.
+
+A woman who had, for forty years, made the phone calls that nobody else in a family will make.
+
+A man who kept bees and gave the honey away in jars that he wanted back, and got them back, and washed them, and filled them again.
+
+She was not fast. She left gaps. Between the names you could hear the room she was in — a chair, a page, once a dog resettling itself on a floor — and once, in the middle of a sentence about a woman who had cooked for a church for thirty years, she stopped, and there was nothing for about six seconds, and then she started the sentence again from the beginning and got through it that time.
+
+Then she said a name and did not go straight on.
+
+*"Kaylee Bratcher.*
+
+*"She was nineteen and she worked the window at the Sonic on Rogers and she had built herself a system for remembering what the regulars ordered. Which car. Which stall. Which drink, and how much ice, and she had a — she had a whole thing about the ice.*
+
+*"She explained it to me one time. At length. I did not ask her to. I was in a hurry and she explained the entire system to me through a car window in the middle of July and I said uh huh, uh huh, and took my drink and left, and I could recite it to you right now, tonight, every part of it.*
+
+*"She was nineteen."*
+
+And then a long one. Long enough that Marcus looked over at Sienna. We could hear her breathing, not badly, just — there, near the microphone, the way you breathe when you are waiting to find out whether you are going to be able to do the next part.
+
+*"Kaylee Bratcher."*
+
+She did not say how any of them died. She did not say when. She never used the word *lost* and she never used the word *gone.* She gave the name, and then she built the room the person had stood in, and then she gave the name again.
+
+She never identified herself. She never asked whether anyone was receiving. She did not, at any point, address a listener.
+
+At the end she said, *"That's all I have tonight,"* and the channel went to grey weather.
+
+Nobody around the fire said anything for a while.
+
+"Same time tomorrow?" Sienna said, eventually.
+
+Marcus checked his watch, which had stopped in the first week and which he had continued to wear. "Eight-forty," he said. "Give or take."
+
+She was there at eight-forty.
+---
 
 On the ninth day out we encountered our first Turned on the trail.
 
@@ -4302,7 +4706,7 @@ The sentence came out flat and certain and the anger inside me said *yes.* The t
 
 Marcus looked at me. Something in my voice — the eagerness, the way I'd said "have to" when I meant "want to" — registered in his expression. He was calibrating whether the fifteen-year-old beside him was making a tactical decision or an emotional one.
 
-"He's right," Sienna said, from behind us. Her voice was quiet. "He'll pick someone off. It's what they do when they're alone. They hunt. The collective ones herd. The solitary ones stalk." She'd been watching the Turned longer than anyone except me. She knew the behavioral modes. "If we don't deal with him now, we deal with him tonight. In the dark. When he has every advantage."
+"He's right," Sienna said, from behind us. Her voice was quiet. "He'll pick someone off. The ones in a bunch push you somewhere. That one's going to wait until it's dark and take whoever's at the back." She'd been watching the Turned longer than anyone except me. She knew the behavioral modes. "If we don't deal with him now, we deal with him tonight. In the dark. When he has every advantage."
 
 Marcus unslung the crossbow. None of us were experienced with it. Marcus had practiced in the church yard, hitting a target at twenty yards maybe six times out of ten, and a target that stood still in good light was not a man in camo moving through hickories at forty yards.
 
@@ -4318,7 +4722,7 @@ Marcus was already reloading, fumbling the bolt into the rail, hands not quite s
 
 Marcus fired. The second bolt hit the hunter's thigh. He stumbled, went down, got back up. The call was still going. That sustained, inhuman broadcast, and I was counting seconds in my head, calculating range, wondering how far the sound carried in these hollows and whether anything was close enough to hear and respond.
 
-"There's nothing within range," Sienna said, reading my face. "We haven't seen Turned in two days. The nearest population center is twenty miles east."
+"There's nothing out here," Sienna said, reading my face. "I've been up and down this trail all day and I haven't seen one in two days. There's nothing to walk to for twenty miles."
 
 She was probably right. The forest had been empty. But "probably" was not a word that kept people alive.
 
@@ -4340,7 +4744,7 @@ Sienna was beside me. She didn't touch me. Close enough that I could feel her pr
 
 I looked down at the hunter. The camo. The harness. The compound bow, still lying where it had fallen from the tree stand. A man who had sat in a tree and waited for deer and who had been good at waiting and whose patience had survived the conversion and whose patience had almost been turned on a seven-year-old boy.
 
-The hatchet in my hand. The blood. The body in the leaves. The physical reality of killing — the sound, the resistance, the way a human body does not want to stop being a body — was nothing like the clean calculations in the notebook. This was meat and bone and the horror of doing violence with your hands rather than your mind.
+The hatchet in my hand. The blood. The body in the leaves. The physical reality of killing — the sound, the resistance, the way a human body does not want to stop being a body — was nothing like the clean calculations in the notebook. This was meat and bone, the horror of doing violence with your hands rather than your mind.
 
 And underneath the horror. Satisfaction. Small, cold, precise. The organism had lost one body. One set of hunting skills it couldn't repurpose. One threat that would never circle back to Caleb in the dark. The satisfaction and the horror occupied the same space and neither displaced the other.
 
@@ -4356,7 +4760,7 @@ Five minutes. The forest was quiet. Wind in the canopy. A creek somewhere below 
 
 Marcus cleaned the crossbow bolts. He didn't look at me while he did it. Dale held Caleb and murmured the nothing-words that hold children together. Maria checked Ruth's pulse. Routine, automatic, the nurse's instinct that kept running even when the world had stopped. I cleaned the hatchet on the leaves and put it back on my belt, my hand didn't want to let go of it and I made it let go.
 
-I picked up the compound bow. It was where it had fallen from the tree stand. Scuffed, the cam wheels caked with dirt, the string still taut. The quiver was on the platform above, and I climbed up to get it. Six broadhead arrows. The tree stand smelled like weeks of occupation: the specific, animal smell of a body that had sat in one place through rain and sun and the slow erasure of everything that had made it human. I slung the bow across my pack and clipped the quiver to the frame. Another weapon. Another weight. The pack dug harder into my shoulders and the extra pounds were a different kind of carrying: not gear, not food, not the logistical weight Maria had calculated and distributed. This was the weight of what I'd taken from the body on the ground, and I carried it silently, without asking whether I should.
+I picked up the compound bow. It was where it had fallen from the tree stand. Scuffed, the cam wheels caked with dirt, the string still taut. The quiver was on the platform above, and I climbed up to get it. Six broadhead arrows. The tree stand smelled like weeks of occupation: the specific, animal smell of a body that had sat in one place through rain, through sun, through the slow erasure of everything that had made it human. I slung the bow across my pack and clipped the quiver to the frame. Another weapon. Another weight. The pack dug harder into my shoulders and the extra pounds were a different kind of carrying: not gear, not food, not the logistical weight Maria had calculated and distributed. This was the weight of what I'd taken from the body on the ground, and I carried it silently, without asking whether I should.
 
 We walked on. Behind us, the hunter lay in a wash of late-afternoon light: the golden hour, the sun low enough to turn the oak canopy into stained glass, bronze and amber, the light falling in shafts through the thinning leaves and landing on the forest floor in warm pools. A breeze came through the hollow, cool and gentle, carrying the smell of dead leaves and cedar and the faint mineral sweetness of the creek below. A cardinal landed on a branch ten feet from the body. It sang, two notes, a pause, two notes, the territorial call, bright and clean and utterly indifferent. The forest was doing the thing it had always done: being beautiful. The golden light on the hillside. The birdsong. The cool November air that tasted like nothing had ever gone wrong. And on the ground beneath it, in the same light, the body. Camo dark and wet, the hatchet marks visible, the tree stand empty above him like a pulpit nobody would use again. The beauty did not pause for what we'd done. The violence did not diminish the beauty. The two things existed in the same frame and the frame held them without comment, the way these mountains had held a century of logging and hunting and living and dying without ever changing their expression. I turned away. The image stayed: the cardinal singing over the body in the golden light, the blood spattered on the fall leaves... and it would stay for a long time.
 
@@ -4376,15 +4780,15 @@ On the afternoon after the hunter, I caught Sienna looking at me. She was walkin
 
 She'd watched me call for the hunter's death. She'd watched me walk toward him with the hatchet. She'd watched me swing it: not once, not cleanly, but the ugly repeated work of someone who didn't know how to kill efficiently and did it anyway. And she'd watched me afterward. Standing over the body without looking away. Climbing the tree stand and taking his bow. Cleaning the hatchet and putting it back on my belt with hands that were steady when they shouldn't have been.
 
-She was trying to reconcile two people. The boy from the trailer park who sat at a window and wrote in a notebook and made self-deprecating jokes and let her lean against his shoulder under the stars. And the boy on the trail who'd said "we have to kill him" with an eagerness that didn't belong in a fifteen-year-old's voice, who was carrying a dead man's bow on his pack and walking faster because of it.
+She was trying to make two people be one person, and one of them was carrying a dead man's bow and walking faster because of it.
 
 She turned forward without saying anything. The distance between us on the trail was thirty yards and the distance between us in every other way was something I couldn't measure and didn't know how to close.
 
-Conversations happened on the downhill, when breathing was easier. Marcus told stories about hauling loads through these mountains: the grades that killed transmissions, the ice storms that turned the passes into skating rinks, the time he jackknifed a trailer on a switchback and had to wait six hours for a tow truck that never came. Ruth corrected everyone's grammar. Caleb asked questions about everything — why trees lost their leaves, why the creek water was brown, why rocks had stripes — and Jim answered each one with the patient, slightly inaccurate explanations of a man who cared more about engaging curiosity than being correct.
+Conversations happened on the downhill, when breathing was easier. Marcus told the one about jackknifing a trailer on a switchback and waiting six hours for a tow truck that never came. Ruth corrected everyone's grammar. Caleb asked why the creek water was brown, and Jim answered with the patient, slightly inaccurate explanation of a man who cared more about engaging curiosity than being correct.
 
 The pace built. Three miles the first day. Four on the second. By the ninth day we were making five, sometimes six, the bodies adapting the way Marcus had promised, the legs finding their strength, the lungs expanding, the rhythm settling into something sustainable. Even Ruth moved faster: not by much, but measurably, her walking stick planted with more confidence, her steps surer on the rocks.
 
-I lost weight. Not dramatically, maybe five pounds, maybe eight, but enough that my pants were looser and the pack felt lighter and the uphills were incrementally less catastrophic. The chafing faded as the jeans broke in and my thighs toughened. The shoulder bruises hardened into something that hurt less. The body was adapting. The body I'd been apologizing for was doing the thing I needed it to do, and the doing was changing it, and the changing was its own kind of answer to the question Sienna had asked in the church parking lot.
+I lost weight. I had no scale and no way to know, and I guessed at it the way you guess at anything you cannot measure, which is conservatively and wrong. Ten pounds, I thought. Maybe twelve. Enough that the belt needed another notch and the pack felt lighter and the uphills were incrementally less catastrophic. The chafing faded as the jeans broke in and my thighs toughened. The shoulder bruises hardened into something that hurt less. The body was adapting. The body I'd been apologizing for was doing the thing I needed it to do, and the doing was changing it, and the changing was its own kind of answer to the question Sienna had asked in the church parking lot.
 
 By the tenth day out, Dale's hands were steady. Not still, not completely, but the tremor had faded to something you'd only notice if you were looking for it, and I was always looking. The worst had passed. The sweating had stopped. The cramping had eased. His heart rate was down to 82. Still elevated, but manageable, safe. He carved the turtle with clean, controlled strokes, the hexagonal plates of the shell emerging with the precision his hands hadn't been capable of three days earlier.
 
@@ -4402,13 +4806,16 @@ In the morning the world was slightly less wrong than it had been the night befo
 
 *The worst thing that happened to Dale gave him the exact skills this world requires. Wrong reasons. Right answers. The pattern holds.*
 
-*The forest is beautiful. The journal has been a catalog of horrors and the forest deserves better. The oaks are bronze. The ridgelines are blue. The air tastes like nothing and nothing is the best thing I've tasted in a month.*
+*The forest is beautiful. The journal has been a catalog of horrors and the forest deserves better. The oaks are bronze. The ridgelines are blue. The air tastes like nothing.*
 
-*I told Marcus we had to kill the hunter. The decision was correct. But I wanted it. When I said "we have to kill him," the emphasis in my head was on "kill," not "have to." I hated it and it felt satisfying and both of those are true at the same time. Somewhere between the necessity and the satisfaction there is a line and I don't know which side I'm facing. The person on the wrong side of it is not someone my mother would recognize.*
+*I told Marcus we had to kill the hunter. When I said "we have to kill him," the emphasis in my head was on "kill," not on "have to."*
 
-*Jim prayed for him. Jim always prays for them. Jim is the line: the person who does the necessary thing and carries the cost without letting the cost change what he carries it with. I am not Jim. But I need to learn what Jim knows, or the thing with edges will become the only thing I am.*
+*It felt good.*
 
-*The envelope is open. I expected grief. I got grief and something else, something that paces where the grief sits still. The trail is where I use it. Every uphill. Every switchback. The thing with edges makes the pack lighter and I am not going to examine that too closely because I need it to work.*
+*I was going to put down that it also felt terrible, and then I noticed that I put that part in every single time, and I have started wondering who exactly I am putting it in for.*
+
+*Jim prayed for him. Jim always prays for them.*
+
 
 *Sienna is trying to reach me the way you try to reach someone on the other side of a window. She doesn't know the window is there.*
 
@@ -4432,7 +4839,7 @@ We pushed the carts through the gaps. The wheels rattled over broken glass and a
 
 The Turned were more numerous here. Closer to population centers, closer to the small towns strung along the highway like beads on a wire. We saw them among the cars. Singles and pairs drifting through the lanes like shoppers in an abandoned lot. One sat in a driver's seat with both hands on the steering wheel, staring through the windshield, going nowhere. Another stood at a gas pump outside a Shell station, a credit card in her right hand, the ritual of fueling preserved without function. She swiped the card against the dead reader while we passed. Swiped it again. The motion was smooth, practiced, the muscle memory of a thousand fill-ups persisting after everything else had been taken.
 
-None of them hunted us. The bones in the ditches told the story: the highway had provided. Six weeks of abandoned vehicles meant six weeks of people who hadn't made it out of their cars, and the organism had fed. The caloric pressure that turned solitary Turned into stalkers wasn't there. They were sated, drifting, the lazy patience of predators after a kill. We were not interesting enough to chase. Not yet.
+None of them hunted us. The bones in the ditches told the story: the highway had provided. Six weeks of abandoned vehicles meant six weeks of people who hadn't made it out of their cars, and the organism had fed. The caloric pressure that turned solitary Turned into stalkers wasn't there. They were sated, drifting, the lazy patience of predators after a kill. We were not interesting enough to chase, yet.
 
 We gave them wide berth, pushing the carts onto the shoulder, into the gravel, waiting for them to pass. The highway was exposed — no tree cover, no ridgelines to hide behind — but it was fast. Seven miles the first day. Eight the second. The flat ground and the cart wheels were doing what the trail couldn't.
 
@@ -4440,15 +4847,15 @@ On the second day we came around a curve and found the food truck.
 
 It had jackknifed across both lanes: a converted box truck, faded red, the side panel reading UNCLE DEL'S SMOKEHOUSE in hand-painted letters that were peeling at the edges. The back doors had burst open on impact and the contents had scattered across the highway. Paper plates, napkins, plastic forks, an industrial-sized jug of barbecue sauce that had shattered and left a dark stain on the asphalt like old blood. The food was gone. Whatever had been edible — the meat, the bread, the coleslaw in plastic tubs — had been consumed. By Turned, by animals, by time. What remained was packaging and bones.
 
-The bones were in the ditch. Not scattered. Concentrated, the way debris collects in an eddy. Skulls and femurs and ribcages, some still connected, most not. Picked clean. The Turned feed. I knew this from observation, from the journal, from six weeks of data. But seeing the evidence was different from knowing it, and the evidence was thorough. The bones were pale in the November light. Some had tooth marks.
+The bones were in the ditch, and they had not been scattered. Concentrated, the way debris collects in an eddy. Skulls and femurs and ribcages, some still connected, most not. Picked clean. The Turned feed. I knew this from observation, from the journal, from six weeks of data. But seeing the evidence was different from knowing it, and the evidence was thorough. The bones were pale in the November light. Some had tooth marks.
 
 Caleb asked what they were and Marcus said "deer" without hesitating and the lie was so smooth and so necessary that nobody corrected it.
 
 We passed the food truck by climbing the embankment on the right side, hauling the carts up through the gravel and weeds, and coming back down on the other side. The Turned in the area — four of them, drifting among the wreckage — didn't follow. They stayed near the truck, near the bones, near the residual smell of what had once been food. The organism's caloric drive, operating at the most basic level. Stay near the food source. Wait.
 
-That evening, at camp, Marcus got a response on the CB.
+That evening, at camp, Marcus got a response.
 
-He'd been trying every night since the trail, sitting apart from the fire, the handheld CB from the church pressed to his ear, cycling through channels, listening to static. On the trail the mountains had blocked the signal. On the highway the terrain opened up, and seven miles north of Lake Fort Smith, with a clear line of sight down the valley toward Fayetteville, the static broke.
+He'd been calling every night since we left the church — not listening, calling, his own voice going out on a wire strung over a branch and nothing at all coming back. Then, seven miles north of Lake Fort Smith, with the wire strung between two pines and the sun long down, the static broke.
 
 "— repeat, this is University of Arkansas research station, Dr. Moss speaking. If you are receiving this broadcast —"
 
@@ -4466,7 +4873,7 @@ The pause was three seconds. It felt longer.
 
 Another pause. Then: "We have an emitter running. Eighty-meter radius. When you reach the campus, approach from the north. Razorback Road. The emitter covers the life sciences building and the surrounding quad. Stay calm, keep your heart rates down, and come straight to us. I'll have the door open."
 
-Marcus looked at me across the fire. The CB crackled with static and the faint hum of the frequency. Audible even through the tiny speaker, a sound I'd never heard but that Jim had dreamed about on Day 7. A tuning fork pressed against the bones of the earth.
+Marcus looked at me across the fire. The radio crackled with static and the faint hum of the frequency. Audible even through the tiny speaker, a sound I'd never heard but that Jim had dreamed about on Day 7. A tuning fork pressed against the bones of the earth.
 
 "Copy," Marcus said. "We'll be there."
 
@@ -4474,7 +4881,7 @@ He told her about the journal. Brief, factual: the way Marcus told everything. A
 
 "Bring the journal," she said. "Bring everything."
 
-The CB went to static. Marcus clipped it to his belt and came back to the fire and didn't say anything for a while. Then he said, "She sounds tired."
+The set went to static. Marcus killed the power and came back to the fire and didn't say anything for a while. Then he said, "She sounds tired."
 
 "She's been broadcasting for six weeks," I said.
 
@@ -4488,9 +4895,9 @@ The roadblock appeared on the afternoon of the second day on the highway. We cam
 
 The National Guard had been here.
 
-I recognized the setup from the kind of reading I used to do. Wikipedia deep dives, military logistics, the organizational patterns of emergency response. Jersey barriers across both lanes, the heavy concrete dividers that separate highway traffic, arranged in a staggered pattern that forced approaching vehicles to slow and weave. Concertina wire spiraling around the perimeter in thick coils, the razor-sharp kind, military grade, designed to entangle and cut. Two Humvees inside the compound: one upright with its doors open, the other on its side, the undercarriage facing the hillside like a dead animal exposing its belly. A command tent, collapsed, the olive-drab canvas pooled on the ground. A generator, silent, fuel cans scattered around it. Sandbag positions at the corners, the bags split and leaking sand that mixed with the gravel.
+I knew what I was looking at from two in the morning on Wikipedia, which is where I learned everything I know. Jersey barriers across both lanes, the heavy concrete dividers that separate highway traffic, arranged in a staggered pattern that forced approaching vehicles to slow and weave. Concertina wire spiraling around the perimeter in thick coils, the razor-sharp kind, military grade, designed to entangle and cut. Two Humvees inside the compound: one upright with its doors open, the other on its side, the undercarriage facing the hillside like a dead animal exposing its belly. A command tent, collapsed, the olive-drab canvas pooled on the ground. A generator, silent, fuel cans scattered around it. Sandbag positions at the corners, the bags split and leaking sand that mixed with the gravel.
 
-They'd set up a checkpoint to control refugee flow. The highway was the secondary route between Alma and Fayetteville: not the interstate, not the main evacuation corridor, but the road people would take when the interstate was gridlocked. The Guard had positioned here to screen, direct, manage the flow. Then the flow had overwhelmed them, or the organism had, and the checkpoint had become a monument.
+A checkpoint on the road people take when the interstate is already gridlocked. Then the flow overwhelmed them, or the organism did, and the checkpoint became a monument.
 
 Cars were backed up on both sides. The south approach, our side, had a line of vehicles stretching back maybe a quarter mile, stopped in both lanes, some with doors open, some with the windows smashed. People who had stopped in time. Behind them, the evidence of people who hadn't: a sedan rear-ended into the back of a pickup, the hood crumpled, airbags deployed and hanging like deflated lungs. A semi that had jackknifed trying to stop, its trailer slewed across the shoulder, the cab hanging over the edge of the drop on the left. The guardrail was twisted where the semi had gone partially through it. Bent metal, bolts sheared, a fifty-foot drop beyond to the rocks and scrub below. The semi's trailer dangled, half on the road, half over nothing.
 
@@ -4516,11 +4923,11 @@ I'd read about it years ago, The Eskimo wolf knife. You take a knife blade, coat
 
 The razor wire was the knife. The frenzy was the wolf.
 
-I should say I didn't want it. That's what the journal should record: the reluctance, the moral weight, the boy who didn't want to become the kind of person who engineers a slaughter. And that boy existed. He was in there somewhere, behind the anger, behind the weeks of trail and the parking lot and the smile.
+I should say I didn't want it. That's what the journal should record: the reluctance, the moral weight, the boy who didn't want to become the kind of person who engineers a slaughter. And that boy existed. He was in there somewhere, behind the anger, behind the weeks of trail, the parking lot, the smile.
 
 But the truth is more complicated than the boy.
 
-Part of me had been waiting for this. The anger — the thing with edges that I'd carried since Clarksville, that had fueled every uphill, that had turned physical pain into something I used instead of something I endured — the anger had been looking for a target it could actually reach. Not the organism, which was everywhere and nowhere. Not myself, whose self-inflicted suffering on the trail was satisfying but pointless. The anger wanted something it could *do.* A way to punish the thing that had taken my mother, even if the punishment landed on the bodies the thing was wearing. I would not yet know the cost.
+Part of me had been waiting for this. The anger — the thing with edges that I'd carried since Clarksville, that had fueled every uphill, that had turned physical pain into something I used instead of something I endured — the anger had been looking for a target it could actually reach. Not the organism, which was everywhere and nowhere. Not myself, whose self-inflicted suffering on the trail was satisfying but pointless. The anger wanted something it could *do.* A way to punish the thing that had taken my mother, even if the punishment landed on the bodies the thing was wearing.
 
 The roadblock was the first opportunity I'd had to hurt it.
 
@@ -4578,6 +4985,40 @@ Jim looked at Dale. Something passed between them: the pastor and the addict, tw
 Sienna would not or could not look at me.
 
 ---
+That night she did not read a name.
+
+Marcus had the set on the ground between his boots with the volume low, because we were two hundred yards above a highway with a hundred and thirty of them on it. Nobody had said much since the hillside. Maria had gone through the food twice. Dale had his hands around a cup with nothing in it.
+
+Eight-forty. The channel opened and she started, and there was no name at the front of it, and after about four words you could feel everybody around that fire notice.
+
+*"The corner of Vine and Sixth. Ten past seven in the morning, and this was October, so the light was still coming in low and long and orange down that street and everything it touched looked better than it was.*
+
+*"There was a woman on that corner with two children waiting on the bus. I was stopped at the light. I was stopped at that light for maybe ninety seconds and I have thought about it for eleven years.*
+
+*"They had a game. I never understood it. One of them would say a word and the other one would fall down. That was the whole game as far as I could tell. Say a word, fall down. And the mother — she was not watching her phone, and she was not standing off to the side of it the way you do when you are tired and it is early and you have already been up for two hours.*
+
+*"She played. She said the word. She fell down.*
+
+*"She fell down on a sidewalk on a Tuesday in her work clothes at ten past seven in the morning, and those children screamed the way children scream when an adult does the thing properly, and she got up and brushed off the back of her skirt and did it again.*
+
+*"Then the bus came, and the doors did that noise, and they got on, and she stood there and waved at a window until it turned.*
+
+*"I did not know her. I never learned one of their names and I never will and I am putting it in anyway.*
+
+*"It happened. It was a Tuesday in October and it happened and I saw it."*
+
+She stopped. The room she was in was quiet. Somewhere in it, a clock.
+
+*"That's all I have tonight."*
+
+Grey weather.
+
+Ruth got up and went to her tent without saying anything to anyone, which Ruth did not do. Dale looked into his empty cup for a while. Marcus turned the set off and sat with it in his hands.
+
+Sienna was across the fire from me. She did not look at me, and she did not stop looking at the fire, and when she spoke it was not to anybody in particular.
+
+"Eight hours," she said.
+---
 
 We went in before dawn.
 
@@ -4599,7 +5040,7 @@ The car took three tries. The first, a Camry in the backed-up traffic, was dead.
 
 Static. Marcus hit the CD button. A disc was still in the player.
 
-Taylor Swift. "Shake It Off." The opening beat — bright, bouncy, absurdly cheerful, a song about haters and dancing and the specific problems of being famous and beautiful — filled the Malibu and spilled out through the open door and echoed off the limestone walls of the highway cut and carried, carried, carried into the November morning like a signal flare made of sound. A pop song for a slaughter. The contrast was so obscene it almost made me laugh.
+Taylor Swift. "Shake It Off." The opening beat — bright, bouncy, absurdly cheerful, a song about haters, about dancing, about the specific problems of being famous and beautiful — filled the Malibu and spilled out through the open door and echoed off the limestone walls of the highway cut and carried, carried, carried into the November morning like a signal flare made of sound. A pop song for a slaughter. The contrast was so obscene it almost made me laugh.
 
 We ran.
 
@@ -4639,7 +5080,7 @@ I watched through the binoculars. The analytical brain was recording. The rage w
 
 Then the others came.
 
-I hadn't counted them because I hadn't seen them. They came from the woods on both sides. From the hillsides, from the hollows, from the county roads and forest service roads and the small towns scattered through the mountains between Alma and Fayetteville. People who had been fleeing on this secondary route when the organism caught them. People who had turned on the highway and wandered into the trees. People who had been drifting for weeks through the Ozark woods, alone or in pairs, drawn by nothing, going nowhere, until the sound of a hundred frenzied voices gave them somewhere to go.
+I hadn't counted them because I hadn't seen them. They came from the woods on both sides. From the hillsides, from the hollows, from the county roads, the forest service roads, the small towns scattered through the mountains between Alma and Fayetteville. People who had been fleeing on this secondary route when the organism caught them. People who had turned on the highway and wandered into the trees. People who had been drifting for weeks through the Ozark woods, alone or in pairs, drawn by nothing, going nowhere, until the sound of a hundred frenzied voices gave them somewhere to go.
 
 They came in tens, then twenties. Through the tree line on the right. Up the embankment from the drop on the left, climbing, somehow, the ones who could still climb. From the backed-up cars on both approaches, emerging from vehicles I'd counted as empty. The count I'd done from the hillside, a hundred and thirty, had been the visible population. The actual population was the visible plus the invisible, the ones in the woods, the ones in the hollows, the ones I hadn't seen because I hadn't looked hard enough or far enough or with enough respect for the possibility that I was wrong.
 
@@ -4686,7 +5127,7 @@ That is all I will ever say about this. What happened is not for a journal or a 
 
 We walked back at dusk. I don't remember the walk. I remember her hand on my elbow — once, brief, guiding me around a root — and I remember the group's faces when we emerged from the tree line. Marcus's face. Dale's face. Jim's face. I did not look at any of them. I could not look at anyone. Nothing was running. The analytical brain was offline. Whatever remained was something older and simpler: a body that could walk and a pair of eyes that could see and a mouth that would not open.
 
-I did not speak. Not that evening, not that night. They built a fire and I sat apart from it. Someone brought me water and I didn't drink it. Someone brought me food and I didn't eat it. Caleb brought me the wooden beagle and put it in my lap and went back to Marcus without a word and the beagle sat there on my thigh, small and wooden and carved by steady hands, and I did not pick it up and I did not put it down.
+I did not speak. Not that evening, not that night. They built a fire and I sat apart from it. Someone brought me water and I didn't drink it. Someone brought me food and I didn't eat it. Caleb brought me the wooden beagle and put it in my lap and went back to Marcus without a word and the beagle sat there on my thigh, small and wooden, carved by steady hands, and I did not pick it up and I did not put it down.
 
 They let me be. There was nothing else to do.
 
@@ -4694,7 +5135,7 @@ They let me be. There was nothing else to do.
 
 The next morning I was functional. Not repaired. Functional. Something had restarted in the night, the way a generator restarts when the fuel line clears. I ate. I drank. I packed. I walked.
 
-Nobody mentioned it. Nobody asked. The silence around what had happened on the hillside was complete and permanent: a thing witnessed that did not need words because the words would have been smaller than the thing. Sienna walked near me but not beside me. She did not bring it up. She would never bring it up. We would never talk about it.
+Nobody mentioned it. Nobody asked. Sienna walked near me but not beside me. She did not bring it up. She never brought it up.
 
 Some things survive by being buried. This was one of them.
 
@@ -4714,17 +5155,29 @@ I passed her. I didn't look away. I looked at her directly, completely, recordin
 
 Caleb was on Marcus's back, face buried in Marcus's shoulder. Marcus was talking to him: a low, steady murmur about nothing, about truck stops, about what kind of ice cream was best, keeping the boy's world small and warm while he picked the path through the wire and the blood, keeping Caleb's face turned away from the worst of it, which was all of it.
 
-Jim walked last. He walked through the blood with his head bowed and his lips moving and he was praying. For the dead, for the Turned, for the people who had been people before they were meat on wire. I watched him and I understood that Jim's prayer and my math had arrived at the same event from different directions, and that the event was the same regardless of which road you took to get there, and that the difference between us was not in the outcome but in what we carried afterward.
-
-Jim would carry the prayer. I would carry the woman in the wire.
+Jim walked last. He walked through the blood with his head bowed and his lips moving and he was praying. For the dead, for the Turned, for the people who had been people before they were meat on wire. Jim would carry the prayer. I would carry the woman in the wire.
 
 That night, camped in a pulloff a mile north of the roadblock, I wrote by flashlight. The fire was too far from where I was sitting, and I was sitting apart because I didn't want to be near people and I didn't want to be alone. I'd washed the blood off my shoes in a creek but the smell was still there. In my clothes, in my hair, in the skin of my hands where the wire had cut me. The cuts on my palms were shallow but they stung and I didn't bandage them because the stinging felt correct.
 
-This was the first thing I'd written since the hillside. Something had been offline for most of a day: the breakdown, the woods, the silence, the walk through the blood. Now it was back, and the first thing the machinery did with its restored capacity was try to process what had happened by writing it down, because that's what the machinery does, because I am the machinery and the machinery is me and the writing is the only tool I have that works on the things that break me.
+This was the first thing I'd tried to write since the hillside. Something had been offline for most of a day — the breakdown, the woods, the silence, the walk through the blood — and that night it came back far enough to hold a pen and not one inch further.
 
 **JOURNAL ENTRY #15:**
 
-*We killed approximately three hundred people yesterday. I say "approximately" because I lost count when the second wave came out of the woods. I say "people" because I don't know what else to call them. I say "we" because it was my idea.*
+*We killed approximately three hundred people yesterday.*
+
+*Approximately because I lost count when the second wave came out of the woods. People because I don't know what else to*
+
+*It was my idea.*
+
+*I can't do this tonight. I'm going to*
+
+---
+
+That is the whole of what I wrote that night. Four lines by flashlight in a pulloff and I could not get to the end of two of them.
+
+The rest of the entry I wrote three weeks later in a dormitory room with the lights on, and I am leaving both halves in, and I am marking where one stops and the other starts. Everywhere else in this book I have not marked the seams. Here I am going to, because these pages are going into a manual for people I will never meet, and somebody reading it at two in the morning in a stockroom somewhere needs to be able to tell the difference between what a person can put down on the night and what a person can put down after.
+
+**JOURNAL ENTRY #15, continued. Written Day 44.**
 
 *I planned for a hundred and thirty. I planned it with math and with a hunting technique I'd read about on Wikipedia at two in the morning three years ago when I should have been sleeping. The Eskimo wolf knife. I taught myself how Eskimo hunters kill wolves and I applied it to human beings and the application worked and then kept working after I wanted it to stop.*
 
@@ -5310,7 +5763,7 @@ And underneath all of that, in the place where I actually live, the machinery ra
 
 We made the trade.
 
-I could dress that up. Maria did the counting, and Maria is the one who says *know the cost*, and the cost was Ruth's blood pressure and Caleb's calories and twenty-five miles of highway with nothing in the carts. She kept the propranolol and the atenolol. She handed over the diazepam and most of the clonazepam. Twelve cans of beans, a bag of rice, a sleeve of jerky, a gallon of water.
+I could dress that up. Maria did the counting, and Maria is the one who says *know the cost*, and the cost was Ruth's blood pressure, Caleb's calories, twenty-five miles of highway with nothing in the carts. She kept the propranolol and the atenolol. She handed over the diazepam and most of the clonazepam. Twelve cans of beans, a bag of rice, a sleeve of jerky, a gallon of water.
 
 I stood there and let it happen and did not say a word, and I knew exactly what I was doing, and I did it anyway. Add it to the pile.
 
@@ -5338,13 +5791,13 @@ The distance between what I'd done and what Phil was doing was a matter of dosag
 
 I found the error later. Not there, standing in front of him, where it would have been worth something. Later.
 
-He lost eleven people in nine days and nobody in the four weeks since, and he had set those two numbers beside each other and drawn a line between them. But the world between those two numbers is not the same world. The Turned near him rooted. The density moved. The easy food ran out and the herding fell off with it. Phil had one group, no control, and half a dozen variables he could not hold still, and he had built a permanent regime on top of the difference.
+He lost eleven people in nine days and nobody in the four weeks since, and he had set those two numbers beside each other and drawn a line between them. But the world between those two numbers is not the same world. The density moved. The easy food ran out and the herding fell off with it. Phil had one group, no control, and half a dozen variables he could not hold still, and he had built a permanent regime on top of the difference.
 
 It would not have changed his mind. I have gone over that too, and it wouldn't; he had a chart and four weeks and a nephew who was breathing. But I could have said it. I didn't, and the reason I didn't is that he asked me in a way that assumed I would have nothing, and I obliged him.
 
 A quarter mile past the gas station, a farmhouse sat back from the highway behind a collapsing fence. The house was empty. Door open, curtains moving in the wind. But behind it, in a tilted coop with chicken wire peeling off the frame, something was alive and making sounds about it.
 
-Three hens. Brown, fat, furious. Surviving on gravel and weeds and whatever insects had the misfortune of crossing their path. They'd outlasted the apocalypse through the only strategy chickens know: being too dumb and too angry to die.
+Three hens. Brown, fat, furious. Surviving on gravel, on weeds, on whatever insects had the misfortune of crossing their path. They'd outlasted the apocalypse through the only strategy chickens know: being too dumb and too angry to die.
 
 Caleb heard them before anyone else. His head came up over the rim of the cart — he'd been riding in it since the gas station, legs dangling — and his face did something I hadn't seen since before the roadblock. Hope. The specific, dangerous hope of a seven-year-old who has lost something and is seeing it returned in a different shape.
 
@@ -5374,7 +5827,7 @@ Ruth took the towel out of the cart, the one Maria had lined it with, and draped
 
 Silence. Immediate, total. The chickens stopped moving, stopped squawking, stopped existing as a tactical problem. Three birds, convinced it was nighttime, tucked their heads and went to sleep in a shopping cart on Highway 71.
 
-"Chickens sleep when it's dark," Ruth said. Not unkindly. The voice of a woman who had grown up in rural Arkansas and had waited precisely long enough for the boy with the notebook to embarrass himself before intervening. "You don't need to sedate them. You need a towel."
+"Chickens sleep when it's dark," Ruth said, and not unkindly. The voice of a woman who had grown up in rural Arkansas and had waited precisely long enough for the boy with the notebook to embarrass himself before intervening. "You don't need to sedate them. You need a towel."
 
 Marcus made a sound. It might have been a cough.
 
@@ -5393,11 +5846,11 @@ Day 39, afternoon, the town six miles behind us. The highway was flat and empty 
 
 The mountains were behind us. The trail was behind us. The roadblock was behind us: the razor wire and the three hundred people I'd killed by borrowing a wolf-hunting technique. The fortified group was behind us. Nine people in a gas station who wouldn't leave. All of it was behind us and we'd carry it for the rest of our lives.
 
-Highway 71 stretched north in a straight line, flat, featureless, the kind of road that gives the mind nothing to hold onto. No switchbacks. No creek crossings. No rocks to navigate or hills to climb. Just asphalt and sky and the rattle of shopping cart wheels and a steady rhythm of walking that required no thought. When the machinery has nothing to process, it idles. When it idles, the things it's been holding back seep through.
+Highway 71 stretched north in a straight line, flat, featureless, the kind of road that gives the mind nothing to hold onto. No switchbacks. No creek crossings. No rocks to navigate or hills to climb. Just asphalt and sky, the rattle of shopping cart wheels and a steady rhythm of walking that required no thought. When the machinery has nothing to process, it idles. When it idles, the things it's been holding back seep through.
 
 I was tired. Not the productive tiredness of trail days. This was cumulative. Built in layers like sediment: weeks of insufficient food on top of blisters that had healed and re-opened and healed again on top of a month of sleeping on the ground on top of three hundred people shredded on razor wire on top of everything else. Everything else being: a woman in blue scrubs in a hospital parking lot in Clarksville, standing with bare feet and nothing behind her eyes. My mother. I'd opened that sealed envelope standing in an insurance office parking lot with fifty pounds of camping gear on my back, and had been carrying it open ever since. Visible, unbearable, following me through sixty miles of trail and thirty miles of highway like a weight heavier than the pack.
 
-I have gone back through all of this and I do not think about my father once. Not on any page. He is alive somewhere or he is standing in a lot somewhere and in six weeks I did not spend a minute on it. I noticed that a long time afterward and waited to feel something about it and did not. He left when I was ten and my mother took her name back and stumbled over it on her own voicemail for four years, and the arithmetic on that was finished before any of this started, and I am not going to run it again here.
+I have gone back through all of this and I do not think about my father once, on any page. He is alive somewhere or he is standing in a lot somewhere and in six weeks I did not spend a minute on it. I noticed that a long time afterward and waited to feel something about it and did not. He left when I was ten and my mother took her name back and stumbled over it on her own voicemail for four years, and the arithmetic on that was finished before any of this started, and I am not going to run it again here.
 
 The analytical part of me had been carrying it, taking the unbearable thing and converting it into data, filing it, processing it into something manageable. Running nonstop since Clarksville. Since I saw her face and Marcus put his hand on my shoulder and said *keep moving*, and my legs kept moving, and the words were data and the container held.
 
@@ -5409,7 +5862,9 @@ Not dramatically. Just a quiet failure, like a generator running out of fuel. On
 
 I stopped on the highway. The group moved on for a few steps. Sienna noticed first. She always noticed first.
 
-I was standing on the asphalt and I was not moving because there was nowhere to move to. Every direction was away from her. The distance that mattered was temporal, irreversible. Between a kitchen where she poured coffee and a parking lot where she stood with bare feet. No amount of walking would close it.
+I was standing on the asphalt and not moving, because there was nowhere to move to. Every direction was away from her.
+
+Between a kitchen where she poured coffee and a parking lot where she stood with bare feet. No amount of walking was going to close it.
 
 "Nate," Sienna said.
 
@@ -5419,7 +5874,7 @@ I didn't say anything. The highway said it for me, stretching in both directions
 
 Sienna took my hand.
 
-She had never done this before. In five weeks of proximity and argument and whatever we were becoming, she had touched my elbow twice and my arm once, each time brief and functional. This was different. Her fingers between my fingers. Her grip firm and warm. She was holding me in the world by the specific physical fact of her hand.
+She had never done this before. In five weeks of proximity, of argument, of whatever we were becoming, she had touched my elbow twice and my arm once, each time brief and functional. This was different. Her fingers between my fingers. Her grip firm and warm. She was holding me in the world by the specific physical fact of her hand.
 
 We stood there. On the highway. Five minutes or five hours.
 
@@ -5427,7 +5882,7 @@ Then we walked on. Because walking was the only verb left.
 
 ---
 
-I didn't write in the journal that night. I sat by the fire at the roadside camp and said nothing and ate nothing and everyone left me alone because they understood. Caleb brought me the wooden beagle and put it in my lap without a word and went back to Marcus's side.
+I didn't write in the journal that night. I sat by the fire at the roadside camp, said nothing, ate nothing. Everyone left me alone because they understood. Caleb brought me the wooden beagle and put it in my lap without a word and went back to Marcus's side.
 
 Two days later I opened the notebook.
 
@@ -5608,7 +6063,7 @@ I stood up. My legs took a long time about it.
 
 She stood up when I stood up. She didn't ask. We walked north on the shoulder of Highway 71, and at some point my hand was on her elbow and I have no memory of putting it there, and neither of us said anything for two miles.
 
-I was doing sums the whole way. Not about her. About Ruth's atenolol, and how far the carts could go in a day, and what I was going to say to Moss when we got there. It had come back on and gone straight back to work, and all of the work was about people who were still alive. It has never stopped being about them since. That is not the same as forgiveness and I have never pretended it was.
+I was doing sums the whole way, and not about her. About Ruth's atenolol, and how far the carts could go in a day, and what I was going to say to Moss when we got there. It had come back on and gone straight back to work, and all of the work was about people who were still alive. It has never stopped being about them since. That is not the same as forgiveness and I have never pretended it was.
 
 She never asked what the hatchet was for. She saw it and she did the arithmetic on it in a second and a half and she sat down next to me anyway. I have measured that against everything anyone has done for me since October and it holds. She did it at that temperature, in those shoes, without once mentioning that she was cold.
 
@@ -5641,81 +6096,95 @@ Two days. Somebody kept me walking. I wasn't the one doing it.
 
 ---
 
-Nate woke because the silence changed.
+I woke because the silence changed.
 
-Not the ambient silence: the highway silence, the wind-through-dead-cars silence that had become the sound of sleep. This was a subtraction. Something that had been there was gone. He lay still for three seconds, cataloguing: fire (coals, low), wind (north, steady), breathing (six sources, not seven).
+Not the ambient silence: the highway silence, the wind-through-dead-cars silence that had become the sound of sleep. This was a subtraction. Something that had been there was gone. I lay still for three seconds, cataloguing: fire (coals, low), wind (north, steady), breathing (six sources, not seven).
 
 Sienna's sleeping bag was empty.
 
-He sat up. Marcus was on watch. Seated on the retaining wall, crossbow across his knees, scanning the dark. He saw Nate and tilted his head south. The direction Sienna had gone.
+I sat up. Marcus was on watch, seated on the retaining wall with the crossbow across his knees, scanning the dark. He saw me and tilted his head south.
 
-"Ten minutes," Marcus said. Quiet. "She's walking the shoulder. Didn't take anything."
+"Ten minutes," he said. "She's walking the shoulder. Didn't take anything."
 
-Nate pulled on his shoes. He didn't take the binoculars or the hatchet or the notebook. He took nothing because what Sienna needed was not a tool.
+I pulled on my shoes. I didn't take the binoculars or the hatchet or the notebook.
 
-He found her a quarter mile south, sitting on the guardrail above the drainage ditch. Not walking. Sitting. Her knees were pulled up and her arms were wrapped around them and she was staring south down the highway toward nothing, toward Oklahoma, toward the place her parents had been driving when the world changed.
+I found her a quarter mile south, sitting on the guardrail above the drainage ditch. Not walking. Sitting. Her knees were pulled up and her arms were wrapped around them and she was staring south down the highway toward nothing, toward Oklahoma, toward the place her parents had been driving when the world changed.
 
-She heard him coming. She didn't turn.
+She heard me coming. She didn't turn.
 
-He sat on the guardrail beside her. Not close enough to crowd. Close enough to matter. He'd learned this from her. From the hours in the woods after the roadblock, from every time she'd walked near him on the trail without speaking, from as she had sat down beside him on the center line of Highway 71 the night before, looked once at the hatchet across his knees, and then said nothing at all until he was ready to stand up. She had taught him what presence looked like. He was returning the lesson.
+I sat on the guardrail beside her, far enough along it that she would not feel crowded. I had learned this from her — from the hours in the woods after the roadblock, when she sat down next to me and did not say one word until I was ready to stand up.
 
-They sat. The highway stretched south in the starlight: a gray ribbon between dark mountains, the abandoned cars like sleeping animals, the guardrail cold under their hands. Somewhere far to the south and then west, across mountains and rivers and the ruined infrastructure of a civilization that had stopped functioning six weeks ago, was Oklahoma City. Was a grandmother's house. Were two parents who had kissed their daughter on the forehead and said *lock the door* and driven into a night that never ended.
+We sat. The highway stretched south in the starlight, a grey ribbon between dark mountains, the abandoned cars like sleeping animals, the guardrail cold under our hands.
 
-"I can't do it anymore," Sienna said. Her voice was flat. Not angry, not tearful. Flat. The voice of a runner who has hit the wall and knows it.
+"I can't do it anymore," she said. Her voice was flat. Not angry, not tearful. Flat. The voice of a runner who has hit the wall and knows it.
 
-Nate waited.
+I waited.
 
 "The lie. The one I told you about. That they're alive. That my parents are alive in Oklahoma and everything is fine and I just have to get to Fayetteville and then somehow get to them." She stared south. "I've been telling myself that every morning for six weeks. Every morning I wake up and I rebuild it and I carry it all day and at night I put it down and in the morning I pick it back up and it's heavier every time. And today —"
 
-She stopped. Her jaw was tight. She was holding something back with the same discipline she'd used to sprint through Turned to reach Caleb, the same controlled power that made her fast and sure and the person the group trusted to close the distance when the distance mattered.
+She stopped. Her jaw was tight. She was holding something back with the same discipline she'd used to sprint through Turned to reach Caleb.
 
 "Today I saw those hands on the wire," she said. "And I thought: those are someone's parents too. Every single one of them. Someone's mother, someone's father, someone who kissed their kid on the forehead and said *lock the door.* Three hundred of them. And I looked at the wire and I thought. What if they're in wire somewhere? What if the thing I've been telling myself is a lie and the truth is that my parents are in a ditch in Oklahoma or tangled in something or standing in a parking lot with bare feet and smiles that aren't theirs and I'm up here on a hillside watching a fifteen-year-old play Taylor Swift for a massacre?"
 
 Her voice cracked on the last word. Not loudly. Sienna didn't do loudly. The crack was small and controlled and devastating, the sound of a bridge cable snapping under load while the rest of the bridge held.
 
-Nate said: "The lie is heavier when you carry it alone."
+I had something ready. I had had it ready for about a minute, which is how long it takes me to build one.
 
-She looked at him. First time. Her eyes were wet and furious. Furious at herself for cracking, furious at the world for being a place where seventeen-year-olds sat on guardrails in the dark wondering if their parents were dead.
+"You don't have to decide tonight," I said. "Whether they're alive or dead. You don't have to decide at all. You can carry the not-knowing without turning it into a story. The story is what's heavy. The not-knowing is lighter because it's honest."
 
-"I've been carrying mine for a little over two weeks," he said. "My mother. The parking lot. The anger." He paused. "I put it down yesterday. Not the grief: the grief stays. You don't put down grief. But the lie I was telling myself — that the anger was useful, that it was fuel, that I could run on rage and never pay for it — that lie almost killed me. It killed three hundred people on a highway."
-
-Sienna wiped her face. Quick, angry, the same gesture she'd made on the hillside.
-
-"You don't have to decide tonight," Nate said. "Whether they're alive or dead. You don't have to decide at all. You can carry the not-knowing without turning it into a story. The story is what's heavy: the lie or the truth, either one. The not-knowing is lighter because it's honest."
+She turned and looked at me for the first time. Her eyes were wet and furious.
 
 "Since when are you a therapist?"
 
-"Since Dale taught me HALT and Jim taught me patience and you taught me that sitting next to someone in the dark is more useful than solving the problem."
+"I'm not. I'm—"
 
-She almost smiled. But instead turned away.
+"No. I'm asking." She wiped her face with the back of her wrist, quick and angry. "Because that was very good. That was a really good sentence. Did you have that one already, or did you build it while I was talking?"
 
-They sat on the guardrail for a long time. The stars moved. The wind came through the cut in the mountains and carried the smell of cold rock and dead leaves and the faint, distant smell of the roadblock they'd left behind, the smell that would take weeks of rain to wash from the asphalt.
+I did not answer that.
 
-"My mom's name is Denise," Sienna said. Quiet. "My dad's name is Michael. Jaylen is seven. He's afraid of dogs and he can do a backflip on the trampoline and he told me once that I was the fastest person in the world and I didn't correct him."
+"I'm not one of your rules," she said. "I'm not a thing you watched from a steeple and worked out. You can't fix this one from a window."
 
-"I think I need to let them go," Sienna said. "The way you let your mom go. I think I need to just. Accept it. Stop carrying the maybe. Stop waking up every morning and rebuilding the story where they're fine and Jaylen is doing backflips in grandma's backyard and my dad is grilling and my mom is telling him the charcoal's too hot." She wiped her face again. "I think I need to just say they're gone and stop pretending."
+"I know."
 
-"No," Nate said. The word came out harder than he intended. She looked at him.
+"You don't, though. That's the whole—" She stopped, and put both hands over her face for a second, and took them away. "Sorry. That's not fair. You lost yours four days ago and I'm sitting here yelling at you about mine."
 
-"Don't do that," he said. "What I put down was the rage: the lie that being angry was the same as being strong. That's not the same as giving up on them. We can't walk to Oklahoma. Not now, not from here. But we're not the only survivors. There are people in that gas station behind us. There are people in Fayetteville. There are people in basements and churches and fire stations all over the country doing what we're doing, organizing, planning, figuring it out. Sooner or later those groups connect. They have to. Because that's the one thing we have that the organism doesn't." He paused. "It doesn't think. It spreads, but it doesn't strategize. It doesn't send scouts or draw maps or write things in notebooks. People do. That's our advantage: the only one that matters. And people will use it. We'll find out what's left. We'll find out who's still out there. Including Oklahoma."
+"It's fair."
 
-She was quiet for a long time. Then: "You sound like Jim."
+We sat. The stars moved. The wind came through the cut in the mountains and carried the smell of cold rock and dead leaves and the faint, distant smell of the roadblock we'd left behind.
 
-"Worse things to sound like."
+"My mom's name is Denise," she said. Quiet. "My dad's name is Michael. Jaylen is seven. He's afraid of dogs and he can do a backflip on the trampoline and he told me once that I was the fastest person in the world and I didn't correct him."
 
-She leaned into him. Shoulder against shoulder, the guardrail cold beneath them, the stars turning overhead. Not a collapse: a leaning. The deliberate transfer of weight from one person to another, temporary and specific, a lean against a wall while you catch your breath before running again.
+She said all of it in the present tense. I noticed that and I did not mention it.
 
-He let her lean. He held still the way she'd held still in the woods after the roadblock. Present, patient, refusing to fix what couldn't be fixed. Being there. That was all. Being there was the whole thing.
+"I think I need to let them go," she said. "The way you let your mom go. I think I need to just. Accept it. Stop carrying the maybe. Stop waking up every morning and rebuilding the story where they're fine and Jaylen is doing backflips in grandma's backyard and my dad is grilling and my mom is telling him the charcoal's too hot." She wiped her face again. "I think I need to just say they're gone and stop pretending."
 
-Marcus found them an hour later. He stood over them — two kids on a guardrail, one leaning on the other — and his face did something that Marcus's face almost never did. It softened.
+"There are other groups," I said. "There are people in that gas station behind us. There are people in Fayetteville. Groups connect, eventually, because that's the thing we have and the organism doesn't. We could find out. About Oklahoma."
 
-"Time to come back?" he asked. Not an order. An invitation.
+It came out of me the way a tool comes out of a bag.
 
-They walked back together. Nate's hand on Sienna's elbow once, briefly, guiding her around a pothole in the dark. She didn't flinch. She didn't pull away. She only walked beside him.
+She didn't say anything for a while.
 
-Nobody discussed it in the morning. But something had shifted: the way the group moved around the two of them, the specific quality of the silence that surrounded them. Ruth watched them with the expression of a woman who had been married for fifty years and recognized the geometry. Jim put his hand on Sienna's shoulder at breakfast and she let him.
+"Yeah," she said finally, and it was the flattest word she had said all night. "Okay."
 
-Nate wrote nothing in the journal about that night. Some things belonged to the dark and the guardrail and the stars and the girl who had taught him what carrying looked like.
+And I understood, sitting on a guardrail in the dark with a girl who had just told me her brother's name in the present tense, that I had done the thing I do. She had come out here to stop carrying something and I had handed it back to her with a plan attached.
+
+I did not know how to take it back. I have thought since about what I should have said and I still do not have it.
+
+So I stopped talking, which was the first correct thing I did all night.
+
+She leaned into me. Shoulder against shoulder, the guardrail cold beneath us, the stars turning overhead. Not a collapse: a leaning. The deliberate transfer of weight from one person to another, temporary and specific.
+
+I held still. I did not say anything else. It turned out that was available the whole time.
+
+Marcus found us an hour later. He stood over us — two kids on a guardrail, one leaning on the other — and his face did something that Marcus's face almost never did. It softened.
+
+"Time to come back?" he said. Not an order. An invitation.
+
+We walked back together. My hand on her elbow once, briefly, guiding her around a pothole in the dark. She didn't flinch. She didn't pull away.
+
+Nobody discussed it in the morning. But something had shifted: the way the group moved around the two of us, the specific quality of the silence that surrounded us. Ruth watched us with the expression of a woman who had been married for fifty years and recognised the geometry. Jim put his hand on Sienna's shoulder at breakfast and she let him.
+
+I wrote nothing in the journal about that night.
 
 ---
 
@@ -5738,7 +6207,7 @@ Jim came through with Caleb. Caleb sat beside me and leaned against my arm and s
 
 What Caleb doesn't know is that he cries in his sleep. Every night. Small, hitching sounds. He never remembers in the morning. Jim holds him through it, one hand on Caleb's back, not waking him, because waking him would mean explaining and explaining would mean making it real. The mercy, for now, is that Caleb's grief lives only in his sleep where he can't see it. None of us mention it. We lie in our sleeping bags and listen to a seven-year-old cry for parents he hasn't talked about since Week Two and we say nothing.
 
-These are the moments that don't make the journal entries. The tea. The rock. The sound of Ruth turning pages. They happened between the crises the way grass grows between stones. The version of this story that only contains fear and strategy and running is not the true version. The true version has chamomile tea in it. The true version has a seven-year-old showing you a rock.
+These are the moments that don't make the journal entries. The tea. The rock. The sound of Ruth turning pages.
 
 Dale was sitting across from me at the fire, carving. The turtle was nearly finished: the hexagonal plates of the shell emerging with clean, precise strokes. His hands were steady. They'd been steady for days now, the withdrawal broken back around the tenth day on the trail, but I was only now seeing it properly because I'd been inside my own weather system and had stopped noticing anything outside it.
 
@@ -5778,7 +6247,7 @@ Jim, sitting with Caleb on the guardrail: "Dale, that's the best sermon I've eve
 
 "That's also what faith is."
 
-Dale looked at Jim. Two men who had spent their lives in folding chairs — one in church basements, one in meeting rooms — who had arrived at the same discipline from opposite directions. The practice was the same. The names were different.
+Dale looked at Jim for a while. Two men who had spent their lives in folding chairs.
 
 "Yeah," Dale said. "I guess it is."
 
@@ -5806,7 +6275,7 @@ Dale looked at Jim. Two men who had spent their lives in folding chairs — one 
 
 ---
 
-After the stop, Dale walked near the front, pushing one of the shopping carts. His pace was steady: the walk of a man who had come through the worst of it and was standing on the other side. The road descended through the last of the switchbacks toward the broad plateau where Fayetteville sat. Maria walked behind him, and I noticed that she wasn't walking behind him to support him. He was setting the pace and she was following it. The dynamic between them had shifted from "managing the addict" to "walking with the man," and neither of them acknowledged it.
+After the stop, Dale walked near the front, pushing one of the shopping carts. His pace was steady: the walk of a man who had come through the worst of it and was standing on the other side. The road descended through the last of the switchbacks toward the broad plateau where Fayetteville sat. Maria walked behind him. He was setting the pace and she was following it, and neither of them said anything about it, and it had been the other way around for six years.
 
 Marcus, walking beside me, said quietly: "He's tougher than he looks."
 
@@ -5818,7 +6287,25 @@ Marcus, walking beside me, said quietly: "He's tougher than he looks."
 
 "Don't tell me that either. I have a reputation."
 
-We walked. The highway curved through the last of the hills. Through the trees I could see the terrain flattening ahead: the outskirts of something, the edge of a city, buildings and fields and the built-up sprawl of a college town.
+We walked. The highway curved through the last of the hills. Through the trees I could see the terrain flattening ahead: the outskirts of something, the edge of a city, buildings and fields, the built-up sprawl of a college town.
+
+We had her most nights on the road north. Eight-forty, give or take, for as long as the batteries held out, and Marcus rationed those the way Maria rationed everything else.
+
+Four nights after the roadblock, she read this:
+
+*"Alton Frye.*
+
+*"Nineteen years of the bookmobile through three counties, and that vehicle was too hot in July and too cold in February and it smelled like paper and diesel and the pine cleaner he used on the shelves on Sunday nights when nobody made him.*
+
+*"He kept a box under the desk that was not county property. Paperbacks with the covers off. He would look at a child for a second and reach down without looking and come up with the right one, and he would not write it in the log, because the log went to the county and the county would have wanted it back.*
+
+*"He had a route and he kept to it. Second Tuesday at the crossroads by the Baptist church, eleven to two, and if you were late he was still there at two-fifteen with the engine off and the door open and his feet up, reading, and he would not mention that you were late.*
+
+*"He gave away books he was not allowed to give away, for nineteen years, to children whose names are not written anywhere.*
+
+*"Alton Frye."*
+
+I sat outside the firelight and listened to a woman I will never meet build a room around a man who gave away books, and I did not write down one word of it, and I could not have told you at the time why not.
 
 "Fayetteville," Marcus said, reading a road sign. "Ten miles."
 
@@ -5839,7 +6326,7 @@ Between us and the campus: thousands of standing figures. But they were not stan
 
 I adjusted the focus. The binoculars brought them close enough to see the details, and the details were wrong in a way that made the back of my skull go cold.
 
-They were nude. All of them, or nearly all. The greening I'd been tracking since Pembrook had progressed into something else entirely. Their skin was a dark greyish-green, the color of lichen on wet stone, and they faced the sun with the same uniform orientation. South-southeast, every face angled toward the light like a thousand solar panels on a thousand organic masts. But it was their feet that stopped me. Their feet were not on the ground. They were *in* it. Sunk two or three inches into the soil, the earth dark and disturbed around their ankles where it had been broken and resealed, and from their legs — from the calves, the shins, the place where skin met soil — dark structures grew. Vine-like. Root-like. Ropy tendrils the color of old blood that ran along the surface of the ground, connecting one figure to the next, branching and joining, a visible network that linked body to body across the field in an intricate web. A colony. A root system with human-shaped trunks.
+They were nude. All of them, or nearly all. The greening I'd been tracking since Pembrook had progressed into something else entirely. Their skin was a dark greyish-green, the color of lichen on wet stone, and they faced the sun with the same uniform orientation. South-southeast, every face angled toward the light. But it was their feet that stopped me. Their feet were not on the ground. They were *in* it. Sunk two or three inches into the soil, the earth dark and disturbed around their ankles where it had been broken and resealed, and from their legs — from the calves, the shins, the place where skin met soil — dark structures grew. Vine-like. Root-like. Ropy tendrils the color of old blood that ran along the surface of the ground, connecting one figure to the next, branching and joining, a visible network that linked body to body across the field in an intricate web. A colony. A root system with human-shaped trunks.
 
 I tracked the roots. They were everywhere, threading through the grass, crossing sidewalks, climbing over curbs. Where soil was exposed, the network was dense, the roots thick and intertwined, the rooted Turned packed close together in clusters of ten, twenty, fifty, their vine connections so interwoven that the ground between them was more root than earth. Where pavement interrupted — roads, parking lots, the Dollar General's asphalt — the roots thinned or stopped, unable to penetrate, and the rooted Turned were absent. The pavement was a barrier. The organism couldn't root through concrete.
 
@@ -5851,7 +6338,7 @@ I lowered the binoculars. My hands were not shaking.
 
 I handed her the binoculars. She looked for a long time. When she lowered them, her face had the expression of someone who has just been told a new rule of physics.
 
-Marcus took the binoculars next. Then Dale. Then Jim. They passed them down the line like communion, each person looking at the valley and seeing the same impossible thing: a landscape full of people who had stopped being people and started being something that didn't have a name yet.
+Marcus took the binoculars next. Then Dale. Then Jim. They passed them down the line like communion.
 
 "How many?" Sienna asked.
 
@@ -5871,7 +6358,7 @@ I watched one through the binoculars. It moved with purpose through the rows of 
 
 Silence. Below us, the forest of human trees stood in the sun. The attendants drifted. The hunters carried their offerings.
 
-Marcus said: "The university is down there. Straight through. Maybe two miles."
+Marcus said: "University's down there. Straight through. Two miles, call it an hour and a half with the carts."
 
 "Through them."
 
@@ -5883,9 +6370,13 @@ Ruth, leaning on her walking stick: "Is there another way in?"
 
 "Ruth ran out of atenolol two days ago," Maria said. No inflection. Just math.
 
-I looked at the valley again. The clothing progression I'd been tracking since Week One terminated here. The undressing hadn't been random. It had been preparation. The organism had been stripping its hosts for weeks, exposing the skin to the sun, driving the photosynthetic adaptation, and all of it had been building toward this: the rooting. The final stage. Mobile host becomes sessile host. Animal becomes plant. The clothing came off because roots don't wear shirts.
+I looked at the valley again. Six weeks of watching them take their shoes off and fold their jackets and I had written it down every time and filed it under *deliberate, not decay,* and never once asked what it was for.
 
-The superintelligence I'd sensed in the herd now had a physical explanation. The root network. The vine-like structures connecting body to body through the soil. They were *wired together.* A distributed nervous system. Humans as neurons, roots as dendrites. The coherence was structural. The organism had built itself a brain out of a thousand people and the dirt they stood in.
+The clothing came off because roots don't wear shirts.
+
+They were *wired together.* Humans as neurons, roots as dendrites.
+
+The organism had built itself a brain out of a thousand people and the dirt they were standing in.
 
 But.
 
@@ -5909,7 +6400,7 @@ The silence that followed was the loudest silence of the trip.
 
 We left everything at the top of the hill. Shopping carts, packs, anything heavy. Stripped down to what we could run with. Water bottles. Medications. The notebook in my waistband. Dale's knife on his belt. And the chickens, wrapped in the towel, silent in their manufactured night, tucked into a canvas bag that Dale slung across his chest. We weren't leaving them. Caleb didn't say this. Caleb didn't have to. Dale just picked them up and that was the end of the discussion. Three sleeping hens weighed less than a pack. And if the worst happened, if the hunters closed and we needed a distraction, three panicked chickens released into the open would give them something to chase that wasn't us. I didn't say this part out loud. Dale knew. The bag had a quick-release drawstring. We descended in the late morning. Single file. Breathing.
 
-The order of march was deliberate: Jim first, because Jim was the calmest person alive and his metoprolol and his faith made him the tip of the spear: a parting one, the way the bow of a boat parts water. Then Marcus, carrying Caleb on his back, because Marcus's depression was his dominant strategy and Caleb needed to be with the person least likely to spike. Then Dale, because Dale's recovery skills were running hot and his hands were steady and his whole body had been trained for exactly this kind of endurance. Then Maria, because six years of living with an addict had trained her body to run at a low, level dread that never spiked and never entirely stopped, which is a terrible way to spend six years and the reason she was still alive to push a cart. Then Ruth, walking stick in hand, pace slow, each step considered, and nothing at all in her bloodstream doing what the metoprolol was doing for Jim. Then Sienna. Then me.
+The order of march was deliberate. Jim first, the way the bow of a boat parts water. Then Marcus with Caleb on his back. Then Dale. Then Maria, because six years of living with an addict had trained her body to run at a low, level dread that never spiked and never entirely stopped, which is a terrible way to spend six years and the reason she was still alive to push a cart. Then Ruth, walking stick in hand, pace slow, each step considered, and nothing at all in her bloodstream doing what the metoprolol was doing for Jim. Then Sienna. Then me.
 
 I was last because I was the watcher. Because someone needed to see the whole picture, and seeing the whole picture was my function, and my function required distance.
 
@@ -5919,13 +6410,13 @@ Dickson Street opened ahead: a corridor of asphalt between walls of the rooted. 
 
 We stepped over roots carefully. Jim first, his stride measured, his eyes scanning the pavement. Each root crossing was a decision. Step over, step around, never step on. The roots were the network. Disturbing them was disturbing the organism itself.
 
-The rooted did not react to our passage. Not a twitch. Not a head-turn. They stood in the sun, grey-green and motionless, their faces blank, their mouths slightly open. Some had been standing long enough that grass had grown up around their ankles, partially hiding the point where skin met earth. Others were newer: the soil around their feet still freshly broken, the roots thinner, the connection to the network incomplete. All of them faced south-southeast. All of them were silent.
+The rooted did not react to our passage. Not a twitch, not a head-turn. They stood in the sun, grey-green and motionless, their faces blank, their mouths slightly open. Some had been standing long enough that grass had grown up around their ankles, partially hiding the point where skin met earth. Others were newer: the soil around their feet still freshly broken, the roots thinner, the connection to the network incomplete. All of them faced south-southeast. All of them were silent.
 
 Not all silent. The voices came from them: not the targeted mimicry but something ambient. Fragments. Half-words and broken syllables drifting from the rooted like radio static: a woman's voice saying something that might have been a name, a man's voice with the cadence of a question, a child's voice that was just tone and rhythm without any of the words. The organism's memory banks, playing on loop. Just noise: a networked consciousness running idle, its human components still producing fragments of the lives they'd contained.
 
-The fragments didn't resolve. They hovered at the edge of meaning. Close enough to activate recognition, too far to complete. This was worse than the targeted mimicry, which was specific, defeatable. The ambient version was fog. Every voice you'd ever known, broken into pieces and reassembled wrong, and your brain kept trying to make them cohere and they kept almost cohering, the effort was its own kind of assault.
+The fragments didn't resolve. They hovered at the edge of meaning. Close enough to activate recognition, too far to complete. This was worse than the targeted mimicry, which was specific and defeatable. The ambient version was fog. Every voice you had ever known, broken up and reassembled wrong, and the effort of trying to make them cohere was itself the assault.
 
-The drifters were on the street. The eight percent: the passive Turned, the familiar behavior from the trail. They wandered among the rooted like attendants at a ward, aimless, swaying, navigating the root network on the pavement with an unconscious ease that suggested they knew the layout as a nurse knows a hospital floor. Jim parted them as he walked: his humming, the tuneless melody that was just the sound Jim made when he was being Jim, cleared a narrow path. The drifters shifted. An inch here, a step there. Not the Red Sea. Just a small gap that moved with Jim and closed behind him.
+The drifters were on the street. The eight percent: the passive Turned, the familiar behavior from the trail. They wandered among the rooted like attendants at a ward, aimless, swaying, navigating the root network on the pavement with an unconscious ease that suggested they knew the layout as a nurse knows a hospital floor. Jim parted them as he walked: his humming, the tuneless melody that was just the sound Jim made when he was being Jim, cleared a narrow path. The drifters shifted. An inch here, a step there. Nothing like the Red Sea. Just a small gap that moved with Jim and closed behind him.
 
 The hunters were different.
 
@@ -5957,7 +6448,9 @@ The drifters near me tilted their heads. A human voice producing words without p
 
 "The real trick is the Zigzag of Ur. Wait, no, the *Ziggurat* of Ur. The Zigzag isn't even —" I was annoyed at myself for getting this wrong, which was insane, because I was walking through a field of rooted aliens and the thing that bothered me was an incorrect proper noun from a video game. "Anyway. You get it from being suzerain of a city-state, and it gives you plus three science in the ancient era, which doesn't sound like much but in the early game it's the difference between getting Bronze Working on turn fifteen versus turn twenty, and Bronze Working lets you build Spearmen, which are the anti-cavalry unit, which is ironic because you're playing as the civ with the best anti-anti-cavalry unit, so you're building the counter to your own counter, which is —"
 
-I was babbling. I knew I was babbling. The babbling was the point. The sound of a human voice talking about nothing — about video game strategy, about unit counters and tech trees and the optimal build order for a fictional Sumerian civilization — was the most boring, least threatening, most aggressively ordinary sound I could produce. It was the opposite of a scream. It was the opposite of fear. It was a fifteen-year-old boy talking about his favorite game while walking through a forest of rooted aliens and past their drifting attendants, and the absurdity of it was the thing that kept my heart rate at 78 because the part of my brain that produced anxiety and the part that produced embarrassment couldn't operate simultaneously, and the embarrassment of narrating *Civilization VI* strategy to a valley of Turned was winning.
+I was babbling and I knew I was babbling and the babbling was the point. It was the most boring sound a person can make.
+
+And it kept my heart at seventy-eight, and not because it was calming. Because the part of a brain that does anxiety and the part that does embarrassment cannot run at the same time, and I was explaining tech trees to a valley of corpses, and the embarrassment was winning.
 
 Dale, ahead of me, made a sound that might have been a laugh and might have been a sob. It was probably both.
 
@@ -5965,7 +6458,21 @@ The droning subsided. The drifters' heads tilted at my voice and then tilted awa
 
 We walked. I talked. I talked about Gilgamesh and about Alexander and about the wonder system and about why the Pyramids were a trap in multiplayer and about how the optimal science victory required you to ignore military entirely until the modern era, which was a strategy that worked in the game and absolutely did not work in real life, as demonstrated by our current situation.
 
-Sienna, ahead of me, glanced back once. Her expression contained horror and love and the look of a person watching someone do something so bizarre and so necessary that the only response is to witness it.
+Sienna, ahead of me, glanced back once and did not say anything about it, then or ever.
+
+I got two things wrong out there and I did not hear myself do it.
+
+The War-Cart does not get a bonus against anti-cavalry. Anti-cavalry gets the bonus against *it.* That is the whole reason it matters that the AI does not build spearmen, and I said it backwards inside the same sentence where I explained why it matters. And the Ziggurat is not a city-state thing. It is Sumeria's improvement. You build it on a river because you are Sumeria. Suzerainty is a different system entirely and it is not close.
+
+Plus two science. Not three.
+
+I worked all of that out that night, lying in a dormitory bed behind the emitter, and what I felt was not embarrassment.
+
+Because I had spent three hours walking through that valley on the strength of one instrument, and the instrument is not the notebook and it is not the cuff. It is the thing in my head that does not make errors like that. It has been wrong about the organism a dozen times and I have written every one of them down and none of them frightened me, because being wrong about a new thing is what the notebook is *for.*
+
+This was different. This was four hundred hours of something I know the way I know my own address, produced out loud, fluently, at conversational volume, in the wrong order — while I was upright and walking and sounding, by every external measure, completely fine.
+
+I have not put that anywhere until now.
 
 ---
 
@@ -6009,7 +6516,7 @@ We crashed through the line. Marcus first, Caleb on his back, the boy's face bur
 
 Behind us, the hunters pulled up short. Three of them, bare feet on the pavement, ten yards back, their bodies leaning forward, their eyes tracking us with focused, hungry intelligence. One took a step. Then another. Then it stopped: the frequency hitting it like a headwind, its face contorting, its hands going to its temples. It made the hunting call once more — sharp, frustrated, the sound of a predator at a fence — and then it turned. The others turned with it. They walked back toward Dickson Street, back toward the rooted, back into the colony that had summoned them.
 
-The rooted's calls faded. The wave of activation that had spread through the root network dissipated as the frequency disrupted the coordination: the signal that had cascaded through a thousand connected bodies dampened, dissolved, the colony's alarm system jammed by the same technology that kept the perimeter clear. Within a minute, the rooted were still again. Arms down. Mouths closed. Facing the sun.
+The rooted's calls faded. Within a minute they were still again. Arms down. Mouths closed. Facing the sun.
 
 The frequency hummed in my teeth and my sinuses and the headache was immediate and persistent and it was the most beautiful headache I'd ever had because it meant we were inside and they were outside and the line between held.
 
@@ -6023,7 +6530,9 @@ Nobody had the energy to answer. She walked to us. Helped Ruth up. Led us inside
 
 That night, in a dormitory common room on campus with the frequency humming in the walls, Marcus pointed at the sky through the window. Orion was up. The Pleiades. Caleb was asleep. Finally asleep, after three hours of stillness on Marcus's back that had been its own kind of heroism for a seven-year-old.
 
-Nobody slept for a while. We sat in the common room and we shook: all of us, the collective shaking of eight people whose bodies had held steady for three hours and were now releasing the accumulated charge. It was almost funny, the whole group vibrating like an engine cooling down, and at some point Maria said "We look like a support group for people who've seen a ghost" and Ruth said "We look like a support group for people who've walked through a ghost" and Maria laughed and the laugh was too loud and too long and had tears in it and Ruth put her hand on Maria's shoulder and Maria put her hand on Ruth's hand and neither of them said anything else.
+Nobody slept for a while. We sat in the common room and we shook: all of us, the collective shaking of eight people whose bodies had held steady for three hours and were now releasing the accumulated charge. It was almost funny, the whole group vibrating like an engine cooling down, and at some point Maria said "We look like a support group for people who've seen a ghost" and Ruth said "We look like a support group for people who've walked through a ghost."
+
+Maria laughed. The laugh was too loud, too long, and had tears in it. Ruth put her hand on Maria's shoulder and Maria put her hand on Ruth's hand and neither of them said anything else.
 
 Dale said it first. Quietly, staring at his coffee. "Did you see the roots?"
 
@@ -6110,7 +6619,21 @@ Moss gave us the science that night.
 
 We sat in a seminar room: the kind with tiered seating and a whiteboard and a projector that no longer worked. Moss stood at the whiteboard with a dry-erase marker and drew diagrams that I photographed with my eyes because my notebook was almost full and I was rationing pages.
 
-"The organism is triggered by sustained elevation of catecholamines, epinephrine, norepinephrine, above a threshold of approximately three hundred picograms per milliliter for a sustained period of roughly two minutes," she said. "You've already figured out most of this. Your journal," She looked at me. Marcus had radioed ahead. She'd been expecting us. ", your journal describes the mechanism with remarkable accuracy for someone working from a nursing textbook and direct observation."
+"First," she said, "the part you got wrong, because it is the part everybody gets wrong and I said it on the radio myself for three weeks."
+
+She wrote **CATECHOLAMINES** on the board and drew a line through it.
+
+"You have been telling people the organism detects adrenaline. It does not. It cannot. I have run the numbers on your own group and they do not work." She capped the marker. "Metoprolol does not stop your body making adrenaline. It sits on the receptor so the adrenaline cannot dock. The hormone is still in the blood — under stress, sometimes more of it than in a man taking nothing. If this thing were reading the hormone, your pastor would have been taken in the first week along with everybody else."
+
+Nobody said anything. I had a notebook open on my knee and I did not write in it.
+
+"So it is not reading the signal," Moss said. "It is reading what the signal *does.* Heart rate. Skin perfusion. The volatiles that come off you when your sympathetic system is running hot — and I would give a great deal for a mass spectrometer and about a week. Downstream, all of it. Which is why beta blockade works: it does not hide the hormone, it stops the hormone from producing the state." She looked at me. "You found a real correlation with a notebook and a blood pressure cuff and no training whatsoever. You found the wrong variable. Those are not the same failure and only one of them matters."
+
+"Three hundred picograms per millilitre," I said. "Two minutes. I put that in the journal. I put it in a broadcast."
+
+"You put a sketch in a journal. It is a serviceable sketch. It is not a law, and the two people in this building who most obviously break it are sitting in this room." She uncapped the marker again. "Say it is a signature rather than a number and you will be wrong less often."
+
+"You've already figured out most of this. Your journal," She looked at me. Marcus had radioed ahead. She'd been expecting us. ", your journal describes the mechanism with remarkable accuracy for someone working from a nursing textbook and direct observation."
 
 "I was wrong about some things."
 
@@ -6152,7 +6675,7 @@ She put the marker down, and for the first time since she'd started she looked a
 
 "Did that strike you as strange?"
 
-I opened my mouth to say yes and found out, in the half second before the word, that it never had. Not once. Six weeks of counting everything and I had never run the numbers on the one person in the group they most obviously applied to.
+I opened my mouth to say yes and found out, in the half second before the word, that it never had, not once. Six weeks of counting everything and I had never run the numbers on the one person in the group they most obviously applied to.
 
 "He was crying," I said. "For days. That's sustained. That's a long way past two minutes."
 
@@ -6196,7 +6719,7 @@ She drew another diagram: a cross-section of skin.
 
 "The oldest ones were nude," I said. "But they weren't just photosynthesizing. They were rooted. Feet in the ground. Connected by vine-like structures through the soil. We walked through a thousand of them on Dickson Street. Most rooted. Connected. A network."
 
-She turned back to the board and tapped the fourth column. "Rooting. The terminal behavioral state. At least, the terminal state we've observed so far. The photosynthetic adaptation is stage one. Stage two is sessile conversion. The organism anchors the host in soil, establishes root-like structures that connect to adjacent hosts, and transitions from mobile to stationary. The host becomes a node in a networked colonial organism." She drew lines between stick figures on the board. Connections, a web. "The root structures aren't just anchors. They're dendrites. The human hosts are the neurons: the processing nodes. The roots are the connections between them, carrying signals, propagating patterns. The organism's distributed nervous system, which normally coordinates through airborne biochemical signals, now has a physical substrate. Hardwired connections. Faster. More reliable. The rooted clusters are functionally a single organism with multiple bodies."
+She turned back to the board and tapped the fourth column. "Rooting. The terminal state, or the last one we've seen. Photosynthesis is stage one. Stage two is sessile conversion — the host is anchored and wired in." She drew lines between stick figures on the board. Connections, a web. "You got there on a hilltop with a pair of binoculars, so I won't do it again. What you did not have is that it changes what the emitter is for. The airborne frequency jams a wireless system. That —" she tapped the web "— is a cable."
 
 "The hunters bring them food," I said. "Like offerings."
 
@@ -6279,9 +6802,9 @@ On Day 44, I gave Dr. Moss my journal.
 
 I hadn't planned to. The notebook was mine. Private, wrinkled, stained with septic residue that no amount of airing could fully remove. It contained my mistakes in chronological order, and the thought of a scientist reading my fifteen-year-old's approximations of biochemistry felt like handing a crayon drawing to a museum curator.
 
-But Moss asked. She'd heard Marcus describe the journal on the CB. She wanted primary source data. Eyewitness observations from the first six weeks, documented in real time, uncorrected by hindsight. "Everyone who comes in tells me what they remember," she said. "Memory is reconstruction. Memory edits. What I need is what someone wrote down while it was happening, including the parts they got wrong."
+But Moss asked. She'd heard Marcus describe the journal on the radio. She wanted primary source data. Eyewitness observations from the first six weeks, documented in real time, uncorrected by hindsight. "Everyone who comes in tells me what they remember," she said. "Memory is reconstruction. Memory edits. What I need is what someone wrote down while it was happening, including the parts they got wrong."
 
-I handed it over. She sat in her office: a small room off the main lab, cluttered with printouts and specimen jars and a poster of the periodic table that someone had annotated with hand-drawn sad faces over the elements whose lab stocks were exhausted. The comet printout was on the wall behind her. I did not ask about it. *Incubation window* is a phrase with a start and an end, and I had worked out on the stairs that a woman who writes it down with a question mark already has a guess, and I did not want her guess in my head while I was still learning how to sleep. She read.
+I handed it over. She sat in her office: a small room off the main lab, cluttered with printouts, specimen jars, a poster of the periodic table that someone had annotated with hand-drawn sad faces over the elements whose lab stocks were exhausted. The comet printout was on the wall behind her. I did not ask about it. *Incubation window* is a phrase with a start and an end, and I had worked out on the stairs that a woman who writes it down with a question mark already has a guess, and I did not want her guess in my head while I was still learning how to sleep. She read.
 
 She read for two hours. I sat in a chair across from her and watched her read and tried not to spiral, because the journal was the most honest thing I'd ever produced and I had no control over what she'd make of it.
 
@@ -6299,11 +6822,27 @@ She leaned back.
 
 "I've had eleven survivor groups reach this campus. Most of them have stories. Some have observations. A few have strategies. None of them documented the process the way you did. None of them wrote down what they got wrong."
 
-Eleven groups. Every one of them with a theory about why they were still breathing, and every theory built out of the same broken material: the people who could contradict it aren't available.
+"Do they all have a theory? About why they're the ones still breathing."
 
-I have been doing it for six weeks. I watched Jim walk across a parking lot and concluded that calm works. I never once got to interview a calm man who died anyway, and there is no reason on this earth to think there weren't hundreds of them, in Tulsa and Little Rock and Lagos, doing everything I did and getting nothing for it.
+She looked up. "Every one."
 
-That doesn't make the notebook wrong. It makes it a record of what survived long enough to get written down, which is a smaller and more embarrassing thing than what I thought I was making.
+"Do any two of them agree?"
+
+"No." A beat. "Go on and say the rest of it."
+
+"They're all built out of the same broken material." It came out flatter than I meant it to. "The people who could contradict them aren't available. I watched Jim walk across a parking lot on Day Five and I concluded that calm works. I never once got to interview a calm man who died anyway." I could hear my voice doing the thing it does. "And there is no reason on this earth to think there weren't hundreds of them. Tulsa. Little Rock. Lagos. Doing everything I did and getting nothing for it."
+
+Moss did not tell me I was wrong, and I found out in that second how much I had been counting on her to.
+
+"That doesn't make it worthless," she said.
+
+"It makes it a record of what survived long enough to get written down."
+
+"Yes."
+
+"That's a smaller thing than what I thought I was making."
+
+"Yes," she said. "It is also the only kind there has ever been."
 
 "Most people don't enjoy writing down their failures."
 
@@ -6317,7 +6856,9 @@ She picked up the journal and held it out.
 
 "I want to compile a guide. A manual. How to stay human in a world that punishes humanity's best instincts. Your journal is the model: not because it's correct, but because it shows the process of becoming correct. The failures are the curriculum."
 
-I took the journal back. It felt different in my hands. Heavier, or maybe I was lighter. Same pages, same entries, same wrinkled record of six weeks of being wrong and revising and surviving. But it wasn't just mine anymore. It was data. A survival guide written by accident.
+I took the journal back. It felt different in my hands. Heavier, or maybe I was lighter.
+
+It wasn't only mine any more. It was a survival guide written by accident.
 
 What you are holding is the thing she asked me for. I am writing it a good while after all of this, from somewhere I am not going to describe, and I have had time I did not expect to get. Where I was not in the room I have used what the people who were in it told me, checked against each other wherever two of them saw the same thing, and I have not marked the seams, because marking them would have made this a book about me instead of a book about six weeks.
 
@@ -6365,7 +6906,7 @@ That evening, in the seminar room, I opened the journal to the entry about the f
 
 *Maybe that's enough. Maybe a survival guide for the end of the world is just a record of someone being wrong, over and over, and not dying of it.*
 
-*Tomorrow I'm going to try something. Moss has a broadcast transmitter: more powerful than the CB, campus radio equipment, range of fifty miles or more. She's been using it for scientific bulletins. She's going to let me use it for something else.*
+*Tomorrow I'm going to try something. Moss has a broadcast transmitter: more powerful than anything Marcus carried, campus radio equipment, range of fifty miles or more. She's been using it for scientific bulletins. She's going to let me use it for something else.*
 
 *I'm going to talk. Into a microphone. To whoever is out there. I'm going to tell them what I know and what I've learned, and I'm going to start with the thing nobody wants to hear: the thing that's killing you isn't the monsters. It's the fear. And the fear is manageable. Not easy. But manageable.*
 
@@ -6396,7 +6937,7 @@ That is the whole of the inventory I actually took. What I have from the rest of
 
 Marcus was under the hood of a truck. A campus maintenance vehicle: a Ford F-250 with a diesel engine designed for hauling lawn equipment. Marcus didn't care about the original specs. It had an engine and wheels and a fuel tank. He'd been fixing things that moved for twenty years, and the end of the world was just another breakdown on the side of a long road.
 
-He wasn't drinking. We all knew it the way we knew about Jim's health. Noticed, not discussed. The anxiolytics from the pharmacy had bridged the withdrawal, and the bridge held. Now the bottle was gone and in its place was a wrench and a truck and the focused silence of a man who'd replaced one obsession with another and didn't care because the new one had a purpose.
+He wasn't drinking. We all knew it the way we knew about Jim's health. Noticed, not discussed. The anxiolytics from the pharmacy had bridged the withdrawal, and the bridge held. Now the bottle was gone and in its place was a wrench, a truck, the focused silence of a man who'd replaced one obsession with another and didn't care because the new one had a purpose.
 
 He'd charged the phone the first night. Plugged it into a wall outlet in the dormitory hallway like it was the most ordinary act in the world, and when the screen lit up he'd stood there looking at it for a long time without saying anything. Ava's birthday photo. Purple frosting on her face, nine years old, laughing at whoever was holding the camera. He'd carried a dead phone for six weeks because putting it down would have meant putting her down, and now the screen was bright and her face was there and he could see her again and he stood in a hallway in Fayetteville, Arkansas, and looked at his daughter and didn't make a sound.
 
@@ -6450,9 +6991,9 @@ I was not a hero. I was a fifteen-year-old with a responsibility I didn't want a
 
 What I was not doing was sleeping.
 
-This was the thing I hadn't expected. In the trailer, on the trail, in the churches and campsites and exposed ridgelines. I'd slept badly, but I'd slept. The body's emergency systems kept sleep shallow, cycling through the lightest stages, ready to wake at any sound. Adrenaline and cortisol made a poor sedative but an effective alarm system. I'd spent six weeks in a state of perpetual half-rest, never dropping deep enough to dream fully, the animal brain keeping one ear open for the thing that might kill us.
+This was the thing I hadn't expected. In the trailer, on the trail, in the churches and campsites and exposed ridgelines. I'd slept badly, but I'd slept. Adrenaline and cortisol make a poor sedative and an excellent alarm system. Six weeks of never dropping deep enough to dream all the way through, one ear open the whole time.
 
-Behind the emitter, in a real bed with a real mattress and a locked door and the frequency humming in the walls like a mechanical lullaby, my body finally let go. And everything I'd suppressed came flooding in.
+Behind the emitter, in a real bed with a real mattress, a locked door, the frequency humming in the walls like a mechanical lullaby, my body finally let go. And everything I'd suppressed came flooding in.
 
 The first night at the university, I had the worst nightmare of my life. Not the defining one, that had already broken me on the road, but worse because it was *comprehensive.* Complete, vivid, architectural. The trailer and the hospital and the roadblock and the septic tank and the herd: all of it, stitched together, the emitter's hum woven through every scene like a soundtrack, and in every scene I was too slow, too late, too small, and the people I loved were standing behind glass I couldn't break.
 
@@ -6462,7 +7003,7 @@ The second night was worse. The third was worse than that. By the fourth night I
 
 I started sleeping with the blood pressure cuff on. Sienna's idea: the cuff was the watch rotation reduced to a single wrist, the whole protocol of checking and worrying and sitting in the dark watching people breathe, compressed into a pink inflatable band and a digital threshold. It beeped at 120, a failsafe, a mechanical ceiling. Three nights out of five, the beep woke me. I'd lie in the dark with the cuff inflating on my arm and the emitter humming in the walls and I'd count, four in, hold, six out, until the numbers came down, and then I'd stare at the ceiling and not sleep, because not sleeping was safer than sleeping, which was the same conclusion I'd reached in the trailer on Day One and which turned out to be true in every setting, in every bed, in every version of safety the world could offer.
 
-I was not the only one. Marcus's dormitory door was open every morning. He slept with it open now, the enclosed space too much, the need for an exit route stronger than the need for privacy. Dale carved at 2 AM some nights, the knife and the wood and the muscle memory the only things that worked when the recovery dreams came back. Ruth's light was on at all hours. Even Sienna — who slept better than any of us, the runner's body efficient at recovery — told me once, quietly, that she dreamed about the dissolving. The edge. The warmth. And that in the dream, she didn't turn back.
+I was not the only one. Marcus's dormitory door was open every morning. He slept with it open now, the enclosed space too much, the need for an exit route stronger than the need for privacy. Dale carved at 2 AM some nights, the knife, the wood, the muscle memory the only things that worked when the recovery dreams came back. Ruth's light was on at all hours. Even Sienna — who slept better than any of us, the runner's body efficient at recovery — told me once, quietly, that she dreamed about the dissolving. The edge. The warmth. And that in the dream, she didn't turn back.
 
 There is one I have never written down, and I am putting a line here only so the record shows there was one.
 
@@ -6480,7 +7021,9 @@ I was in the dormitory bathroom brushing my teeth and I looked up and saw my mot
 
 I came back. The machinery restarted, rough, as it had restarted on Day 41. I spat. I rinsed. I went to bed and lay in the dark with the blood pressure cuff on my wrist and counted the ceiling tiles and didn't sleep.
 
-In the morning I was functional. Not recovered. I don't think that word applies anymore. Functional the way a cracked engine block is functional: it runs, it moves the vehicle, and somewhere inside it a fracture is propagating slowly and you drive anyway because the alternative is standing still. I was learning that recovery isn't a line trending upward. It's a line that drops without warning, recovers most of what it lost, drops again, recovers slightly less. The trajectory is upward if you stand far enough back. From inside, it feels like falling with pauses.
+In the morning I was functional. Not recovered. I don't think that word applies anymore. Functional the way a cracked engine block is functional: it runs, it moves the vehicle, and somewhere inside it a fracture is propagating slowly and you drive anyway because the alternative is standing still.
+
+From inside, it feels like falling with pauses.
 
 ---
 
@@ -6502,7 +7045,7 @@ Over breakfast that morning — real eggs, scrambled, from the flock behind the 
 
 The eggs deserve a sentence. The first real eggs in six weeks. Priya had been collecting them since before we arrived, but the combined flock, her seven hens plus our three highway refugees, was now producing enough for the whole group. Caleb collected them every morning. He carried them in a bowl lined with a dish towel, walking with the exaggerated care of a person transporting nitroglycerin, and presented them to Priya in the greenhouse kitchen with a formality that suggested he believed egg delivery was a military rank.
 
-The rooster was the problem. It crowed at dawn — at the same dawn the Turned faced, the same sun they photosynthesized toward — with a volume I estimated at seventy decibels. Seventy decibels at the coop, roughly fifty at the perimeter, which was audible, which was a problem, because the rooted didn't care but the hunters did. Marcus had built a soundproofed coop from dorm mattress foam and plywood, and the rooster crowed inside it every morning in muffled outrage, and every morning Caleb went out to feed the flock and the rooster followed him around the greenhouse yard like an angry, feathered bodyguard, and the tactical implications of keeping a noisy animal inside a frequency perimeter were in constant tension with the fact that a seven-year-old boy had named the rooster Giganotosaurus and would not discuss alternatives.
+The rooster was the problem. It crowed at dawn — at the same dawn the Turned faced, the same sun they photosynthesized toward — with a volume I estimated at seventy decibels. Seventy decibels at the coop, roughly fifty at the perimeter, which the rooted did not care about and the hunters did. Marcus had built a soundproofed coop from dorm mattress foam and plywood, and the rooster crowed inside it every morning in muffled outrage, and every morning Caleb went out to feed the flock and the rooster followed him around the greenhouse yard like an angry, feathered bodyguard, and the tactical implications of keeping a noisy animal inside a frequency perimeter were in constant tension with the fact that a seven-year-old boy had named the rooster Giganotosaurus and would not discuss alternatives.
 
 Jim told me something. Casual. Smiling. The way Jim told everything, as if the telling were a gift he was handing you and the content were incidental to the giving.
 
@@ -6529,8 +7072,101 @@ Each one true. Each one impossible.
 I underlined it a third time and turned the page.
 
 ---
+Maria said it on the Monday, at the table, with everyone there except Caleb.
 
-Sienna found me in the hallway outside the radio room. I was sitting on the floor with the notebook open, reading my own handwriting, trying to figure out how to say the things I needed to say to people I couldn't see.
+"The rooster has to go."
+
+Nobody answered her. Marcus set down his fork.
+
+"I'm not going to pretend I haven't been doing this arithmetic," she said, "and I'm not going to make one of you do it for me. Fifty decibels at the perimeter every morning at first light. Moss says the rooted don't respond. Moss also says she has never had a solitary hunter inside four hundred yards, and the reason she has never had one is that until nine days ago there was nothing on this campus making a noise at dawn." She had her hands flat on the table. "He does not lay. He is the only animal here that costs and does not produce. That is the whole of it."
+
+"Marcus built the coop," Sienna said.
+
+"Marcus built a very good coop and it takes fifty decibels down to fifty decibels, and Marcus will tell you that himself."
+
+Marcus did not disagree. That was the worst part of it. Marcus, who had spent two days on that coop with foam and plywood and a staple gun, sat there and did not defend it, because it did not work and he knew it did not work and he was not going to say a false thing to protect a bird.
+
+"He's seven," Ruth said.
+
+"I know how old he is." Maria's voice did not change. It never does. "I have known how old he is since the day Sienna carried him through that door, and I am the one who worked out how many calories a seven-year-old needs on a mountain trail, and I did that on the same page where I worked out how many the rest of you needed, and I did not enjoy any part of it. I am not asking anybody to enjoy this."
+
+**She was right.**
+
+I did not say one word in her defence, and I was the only person at that table who had already done exactly what she was doing, on a hillside, with a hundred and thirty people I had counted myself.
+
+Jim put his hand flat on the table.
+
+"Not this week," he said.
+
+That was all. He did not argue with her arithmetic. He did not offer a third thing. He said *not this week*, and Maria looked at him for a moment and then picked her fork back up, and that was the end of it, and everybody at that table understood that what he had bought was a week.
+
+He had five days.
+---
+Moss wanted baselines.
+
+She had been asking for four days and I had been finding reasons, and on the fifth day she stopped asking and stood in the doorway of the seminar room with a clipboard until I got up.
+
+"It isn't a favor," she said, walking. "Eleven survivor groups have reached this campus and I have physiological data on none of them. I have anecdotes about medication and I have body counts. If somebody hands me a cohort of eight I am going to measure the cohort of eight."
+
+The campus health center was two buildings over, dark, and colder than outside for reasons I didn't investigate. She had a flashlight in her teeth for the first minute and then found a lamp that ran off the same solar that ran the burner.
+
+She did the others first. I heard most of it through the door. Ruth submitted to it with the air of a woman being asked to prove she existed. Marcus said four words the entire time. Caleb asked what everything was for and got answers, all of them accurate, none of them simplified, which I think is the most I ever liked her.
+
+Then it was me.
+
+Height first, against the wall, shoes off. Then blood pressure, both arms. Then she pointed at the scale.
+
+It was a doctor's balance scale, the kind with the sliding weights on a beam, standing in the corner where it had stood since before either of us was born. She moved the big weight to 150 and the beam slammed down. She moved it to 100 and slid the small one out along the bar, past 50, past 60, and stopped.
+
+"One sixty-five," she said, and wrote it down.
+
+I stood on the scale.
+
+"You can get off now."
+
+I got off. I put my shoes back on, which took a while, because the laces required more attention than laces have ever required.
+
+Here is what I could not do with that number.
+
+**One ninety-five.** That is the number I have been carrying since I was thirteen years old. It was on a form the school sent home in a sealed envelope, because Arkansas measures its children and mails the results to their parents, and my mother opened it at the kitchen counter and read the percentile out loud and then said *well, that's a lot of math to say my kid's growing* and put it under a magnet on the fridge, where it stayed for eleven months until the magnet gave out.
+
+Ninety-sixth percentile. I remember it the way other people remember addresses.
+
+And every single time in the last forty-five days that I have needed a reason not to do something, I have used it. *I'm a hundred and ninety-five pounds. I can't run.* I said it to Sienna in a trailer on Day 4 with my hand in a sock. I said it to myself under Henderson's trailer, and in a steeple, and standing in a septic tank, and it was true every time, and being true is what made it so useful.
+
+Thirty pounds.
+
+I did the arithmetic standing in a dark health center with my shoelace in my hand, because arithmetic is what I do instead of feeling things, and thirty pounds is what happens to a body that walks sixty miles on food that was never enough while being frightened for six weeks. It is not an achievement. Nobody did it on purpose. It is a subtraction the world performed on me while I was busy.
+
+And the sentence is gone anyway.
+
+*I'm a hundred and ninety-five pounds, I can't run* is not a fact about me any more. It is a fact about a boy who lived in a trailer on Highway 21. I am still slow. I will always be slow. But *slow* is a smaller word than the one I have been using, and it does not do nearly as much work, and I have been leaning the whole weight of myself against a door that is not there.
+
+I looked up. Moss was watching me with the clipboard against her chest.
+
+"You want me to say something about it," she said.
+
+"No."
+
+"You do. Everybody does at that number." She capped her pen. "I'm not going to. I don't know whether it's good. You lost thirty pounds in six weeks at fifteen, in a caloric deficit, under sustained cortisol load, and I cannot tell you from a scale whether that was fat or muscle or something you were going to need in March. I would need a panel and I don't have a lab that runs one." She wrote something. "What I can tell you is your blood pressure is one eighteen over seventy-four, which is better than mine, and your resting pulse is sixty-six."
+
+Sixty-six.
+
+On Day 5 I had walked two hundred yards across a trailer park at a stroll and come out the other side at a hundred and eighteen.
+
+"That's the trend I'd have wanted," she said. "It's the only line on this page that means anything, and I want to be clear that it doesn't mean it *about you.* It means the body you're standing in has spent six weeks learning that the alarm can stop." She clicked the pen. "Which is a thing bodies can learn. Write that down. That one's for the manual."
+
+She went to check on Jim.
+
+I sat in the hallway outside the radio room for a while after that with the notebook open, and I did not write any of it down, and eventually I found the page where I had listed everybody in the group and what was keeping each of them alive.
+
+There were seven names on it.
+
+I had never once put myself on the list.
+
+---
+
+Sienna found me there an hour later, still on the floor outside the radio room, still reading my own handwriting and trying to work out how to say any of it to people I could not see.
 
 She sat down next to me. She'd been running: not the survival kind, the real kind. Moss had cleared a section of the track inside the emitter's perimeter and Sienna had been running it every morning, and the act of running without dying had done something for her that nothing else could. She was breathing hard and her skin was warm and she smelled like sweat and December air and the cheap soap from the university's emergency supplies.
 
@@ -6627,7 +7263,7 @@ And then he asked whether I remembered what he'd said in the basement.
 
 I did.
 
-*I will not ask anyone in this room to end a life. Not mine. Not anyone's. If I turn. Restrain me. Pray over me. Wait. And if there is no change, then put me in God's hands outside this building and let Him decide what mercy looks like.*
+*I will not ask anyone in this room to end a life — not mine, not anyone's. If I turn. Restrain me. Pray over me. Wait. And if there is no change, then put me in God's hands outside this building and let Him decide what mercy looks like.*
 
 "That still stands," he said. "All of it. And son. You're going to have to be the one who says it out loud, because they won't. Ruth won't. Marcus will think it and swallow it. You're the only one in this building who says the thing nobody wants to hear."
 
@@ -6655,7 +7291,7 @@ Nobody said anything about that. Everybody in the room knew what it meant and no
 
 Nobody answered.
 
-"A cardiac event is a catecholamine event. Adrenaline, noradrenaline, cortisol, all of it, dumped at once, and it will keep dumping until his heart stops. He is going to cross the threshold before he dies. He knew that. He told me on Thursday, and he told all of us in a church basement on Day Twelve, and what he asked for was restraint."
+"A cardiac event is a sympathetic event. Adrenaline and noradrenaline, dumped at once, heart rate climbing, everything downstream of it climbing with it, and it will keep climbing until his heart stops. He is going to cross the threshold before he dies. He knew that. He told me on Thursday, and he told all of us in a church basement on Day Twelve, and what he asked for was restraint."
 
 Ruth said, "No."
 
@@ -6691,7 +7327,7 @@ It took two hours and ten minutes.
 
 The heart rate went to one hundred and forty and stayed there. I watched the number on that stupid pink display and I did the only thing I know how to do, which was count, and Jim went past every threshold I had ever written in the notebook and he did not turn.
 
-I don't know how to write down what that was like. I had a model. My model said three hundred picograms per milliliter sustained for two minutes, and Jim was four hours past any reasonable version of that, and the model did not describe what was in front of me.
+I don't know how to write down what that was like. I had a model. Moss had told me nine days earlier that it was a sketch and not a law and that the two people who most obviously broke it were in the room with us. My sketch said three hundred picograms per millilitre sustained for two minutes, and Jim was four hours past any reasonable version of that, and the model did not describe what was in front of me.
 
 Moss said afterward that it was the beta-blockade. She said it flatly, the way she says everything, and then she was quiet for a second and said, "Probably," which from her is an enormous concession.
 
@@ -6721,7 +7357,7 @@ I did not pray. Jim knew I didn't. He never once asked me to and he never once m
 
 Almost none of it was about himself.
 
-He prayed for Ruth, that the next part would be lighter than she was expecting. He prayed for Dale's hands and for Maria's arithmetic and for Marcus, by name, and for a nine-year-old girl in Tulsa he had never met — *and if she is there, Lord, let her be there* — and Marcus put his hand flat on the door frame and left it there.
+He prayed for Marcus, by name, and then for a nine-year-old girl in Tulsa he had never met — *and if she is there, Lord, let her be there* — and Marcus put his hand flat on the door frame and left it there.
 
 He prayed for Caleb, who was holding two of his fingers. He asked that the boy be allowed to be a child for some part of what was coming, and that whatever he had already seen be set down somewhere he could not reach it, and that somebody teach him what a father would have taught him. He did not say who. Everyone in that room heard the assignment.
 
@@ -6733,7 +7369,11 @@ And then he prayed for me, out loud, in front of all of them, and he did not sof
 
 "Lord, this boy has done a thing that is going to be on him the rest of his life. He did it with his eyes open. He worked it out on a hillside and he carried it out and he has not once tried to tell me it was clean." He had to stop for breath in the middle of it and he came back and kept going in the same voice. "I'm not going to ask You to tell him he was right, because he won't hear it from You any more than he'd hear it from me. I'm asking You to carry the part of it he can't. He is fifteen years old and he is going to have to do it again. Be with him when he does. And Lord. Don't let him get good at it."
 
-There was a long silence in that room and it was not a comfortable one and nobody moved to end it.
+There was a long silence in that room. It was not a comfortable one. Nobody moved to end it.
+
+Then he started another one. He got as far as *and for* and stopped, and his mouth kept working for a second without anything coming out of it, and then he was breathing and not speaking.
+
+I do not know who that one was going to be for. I have a list of who was in the room and who was not and I have gone through it more times than is reasonable. Ruth thinks it was for his wife. Ruth may be right. It is the only part of that afternoon I would change, and what I would change is not the outcome — he was going to die in that room either way — it is that I would like to know the name.
 
 Then he said, "And forgive me. I sat on a hillside two hundred yards off and I prayed for the dead while other men did the thing that saved my life, and I have let myself believe those were two different acts." A pause. "They were not two different acts. They were never two different acts. I walked up that road on the ground they cleared for me."
 
@@ -6767,7 +7407,7 @@ He said "Eleanor" once, twice, and then a third time in a completely different v
 
 Then, to the room, or to whatever was past the room:
 
-"It's going to come back. Not for us. Somebody's going to plant something and somebody's going to eat it and there'll be a fool arguing about a fence line inside of ten years." His eyes were closed by then. "Put that in the notebook. Not as a comfort. As a *forecast*."
+"It's going to come back, and not for us. Somebody's going to plant something and somebody's going to eat it and there'll be a fool arguing about a fence line inside of ten years." His eyes were closed by then. "Put that in the notebook. Not as a comfort. As a *forecast*."
 
 Near the end he said my name.
 
@@ -6848,13 +7488,13 @@ I don't know whether I am entitled to write that last word. I wrote it anyway. I
 
 # Chapter 33: The Broadcast
 
-The radio room was on the third floor of the science building: a converted communications lab with a transmitter that Moss's engineering grad student had boosted to broadcast over fifty miles. Far enough to reach the river valley. Far enough to reach anyone still listening in the towns and homesteads and hiding places scattered across the Ozarks.
+The radio room was on the third floor of the science building: a converted communications lab with a transmitter that Moss's engineering grad student had boosted to broadcast over fifty miles. Far enough to reach the river valley. Far enough to reach anyone still listening in the towns, the homesteads, the hiding places scattered across the Ozarks.
 
 The microphone was a desktop model, silver, old. The kind they used for campus radio before the campus radio stopped. It sat on the desk in front of me like a small, attentive animal, waiting.
 
 I had meant to do this a week earlier. Then Thursday happened, and Saturday, and Sunday morning between the science building and the education building with Howard and Marcus taking turns on a shovel neither would give up. Moss asked me twice whether I wanted to wait longer. I said no both times, and the second time I told her why: there were people out there who had somebody in the room with them who was going grey and quiet, and every day I sat on this was a day one of them didn't know what I knew.
 
-Moss was in the doorway. "The transmitter is live. You'll be on the frequency I've been using for the scientific bulletins. Anyone with a CB or shortwave will hear you."
+Moss was in the doorway. "The transmitter is live. You'll be on the frequency I've been using for the scientific bulletins. Anyone with a shortwave receiver will hear you."
 
 "How many people is that?"
 
@@ -6863,6 +7503,14 @@ Moss was in the doorway. "The transmitter is live. You'll be on the frequency I'
 She left. The door closed. I was alone with the microphone and the notebook and the low hum of the emitter vibrating through the floor.
 
 I opened the notebook. The pages were wrinkled and stained and the handwriting was mine: the handwriting of a person who'd started in a trailer and was finishing in a laboratory. Not the same person at both ends. I turned to the fresh page where I'd written what I wanted to say. I'd revised it four times. The fourth version was still wrong. That was the point.
+
+There is a thing I have not put in the notebook and I am going to put it here instead, because in about four seconds I am going to start talking to people I cannot see, and she is the only person I have ever heard do that.
+
+I do not know when she stopped.
+
+Somewhere between the roadblock and this room the batteries went, or the band went, or she did, and there was a night nobody thought to tune in and then a week of nights, and by the time I noticed the absence I could not tell you which night had been the last one. I have the day Ruth ran out of atenolol. I have the hour the Lyle house fell. I have the number of primes I got to in a septic tank. I do not have this.
+
+She never once told anybody how to stay alive. She read out the names of people from a town she never named and said what each of them had been good at, and then she said *that's all I have tonight,* and she was going to run out of people eventually, and I hope she didn't.
 
 I pressed the transmit button.
 
@@ -6918,7 +7566,7 @@ I told them the hardest thing last.
 
 "Stay calm. Stay small. Stay quiet. Write it down. Say the thing nobody in the room wants to hear, and then don't start enjoying it.
 
-"This is Nate Carver. I'm fifteen. I survived. Not because I was brave. Because I was slow, and scared, and I paid attention.
+"This is Nate Carver. I'm fifteen years old. I'm alive because I am slow and I scare easily and I write things down, and that is the entire qualification, and it is going to have to do.
 
 "I'll be here tomorrow. Same frequency. Same time.
 
@@ -6932,7 +7580,7 @@ I sat there for a while. My hands were shaking: not fear this time. The kind tha
 
 Through the window, the campus was quiet in the early evening light. The track, empty. Sienna had finished her laps. Caleb's drawings taped to a bulletin board on the quad. Marcus's wrench audible even from the third floor.
 
-The CB on the desk crackled. Static. Then a voice. Distant, broken, a man's voice from somewhere south, maybe thirty miles out, maybe more:
+The set on the desk crackled. Static. Then a voice. Distant, broken, a man's voice from somewhere south, maybe thirty miles out, maybe more:
 
 "— heard you. We heard you. There are twelve of us. We have a pharmacy. We didn't know about the beta-blockers. We're —"
 
@@ -6958,6 +7606,16 @@ Caleb was on the steps of the education building, alone, counting breaths. Four 
 
 There is a raw place in the grass between that building and the science building. It will be grass again by spring. That is a fact I find I can hold on to and I am not going to apologize for how small it is.
 
+The rooster went on the Tuesday. Nobody announced it and nobody discussed it and I did not ask who did it, and I have a good idea, and I am not going to write it down.
+
+Caleb knows. He was told, properly, by Maria, who walked out to the greenhouse yard on her own and did it herself rather than let it happen to him sideways, and who I am fairly sure had already decided that if anybody in this group was going to be the person he remembered saying it, it was going to be her and not one of the people he has left to love.
+
+He fed the hens that afternoon the way he does every afternoon. He has not named any of the hens. He named the rooster the first day and he has not named anything since, and I do not know whether that is grief or whether he is seven and has moved on to something else, and I am not going to ask him, and Maria is not going to ask him either.
+
+Jim asked for a week and got five days of it. Then he was gone, and it took three more days before anybody would do the thing he had stopped, and nobody used those three days to find another answer, because there wasn't one and there had never been one and Maria had said so at the table with her hands flat in front of her while the rest of us looked at the wall.
+
+Five days is not nothing. Five days is what he had himself.
+
 Marcus was under the hood of the truck. The wrench was steady, rhythmic. For the first time in years, he was building something instead of enduring something. The truck might run someday. It might not. 
 
 Ruth was in the library. I couldn't see her from the roof but I knew she was there because the library lights were on and Ruth's schedule was as predictable as her grammar: mornings for reading, afternoons for the project she wouldn't describe, evenings for telling everyone their syntax was deteriorating. The standards persisted. Civilization was negotiable. Subject-verb agreement was not.
@@ -6966,7 +7624,7 @@ Dale was on the bench outside the science building, carving. The zoo had grown. 
 
 There is an address on the inside cover of the roll he keeps his knives in. He has never once said it out loud and I have never once asked him to. It is a mile past the line. Marcus is fixing the truck.
 
-Maria was at the whiteboard in the cafeteria, updating the supply calendar. She will be at that whiteboard for as long as there is anything left to count. The counting was her prayer, the way Jim's prayer had been his practice, the way Dale's carving is his meeting. Same discipline, different doors. She started again on the third day. Nobody said anything about the two days she didn't.
+Maria was at the whiteboard in the cafeteria, updating the supply calendar. She will be at that whiteboard for as long as there is anything left to count. The counting was her prayer, the way Jim's prayer had been his practice, the way Dale's carving is his meeting. She started again on the third day. Nobody said anything about the two days she didn't.
 
 Beyond the perimeter, four hundred yards out, the rooted held their line. A dark forest of grey-green figures at the edge of the frequency's reach, motionless, connected, the root network threading between them like the wiring of a vast and patient brain. Not swaying anymore. Growing. The colony watched the campus with the patience of something that was already everywhere and had nothing but time.
 
@@ -6993,6 +7651,8 @@ I picked up the pen.
 *He left me a job and it isn't the notebook. It's saying the thing nobody in the room wants to hear, out loud, on time, to their faces, and not getting to like it. I have been doing the first half of that since Day Two. The rest of it he had to die to teach me and I would give back every page I have written to have learned it some other way.*
 
 *Dale is teaching recovery workshops to people who never thought they'd need recovery skills. Ruth is building something in the library that she won't describe. Maria is counting, always counting, because counting is how she loves us. Caleb has a wooden geodesic dome for his animal zoo and he says the animals live there because it's the safest shape. He's seven and he's right.*
+
+*Ruth asked me last night what I think is still in them. I gave her the real answer, which is nothing — a body running a loop is not a person. I have six weeks of watching behind that. It is the only thing in this notebook I have never once had to revise.*
 
 *I miss my mom. I'm going to miss her for the rest of my life. However long that is.*
 
@@ -7078,6 +7738,8 @@ The looking had managed it. The looking was in the room now.
 The new mind stopped.
 
 For eleven hours nothing moved on that floor. The line at the loading doors backed up out into the lot and stood there in the cold, patient, holding open skulls, waiting.
+
+Eleven hours is a January number. In August it would have been under one. Nothing in that building was deliberating. A very large and very cold system had met an input it had no operation for, and it had stalled, and everything downstream of it stopped and waited to be told what to do next.
 
 What it had run into was not defeat. It had no word for defeat and no use for one — loss of nodes is not a category, nodes are not separate, there is nothing there to be lost. What it had run into was a **signal constructed to be false.**
 

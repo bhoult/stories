@@ -16,9 +16,9 @@ The creek crossings became ritual, and the ritual was Jim's. He'd established it
 
 We became obsessive about socks. Dry socks were gold. We carried extras in ziplock bags and inspected our feet at every stop with the meticulous seriousness of people on a medication timeline that tightened with every lost mile. Jim checked Dale's feet every evening because Dale's circulation was compromised by the withdrawal and the numbness in his toes meant he couldn't feel the hot spots forming. He checked Caleb's because Caleb was seven and would walk on a nail and not mention it. He checked everyone's because Jim Whittaker had spent thirty years as a pastor visiting hospital rooms and fifty years since basic training remembering what happens to feet you don't inspect.
 
-The bathing was worse than the walking. Every two days, Jim made us do it. Strip down at a creek crossing and wash. Not a suggestion. An order, delivered in the same voice he used for foot inspections, the voice that didn't leave room for negotiation. November creek water in the Ozarks is not cold the way a swimming pool is cold. It is cold the way a medical event is cold: the kind that locks your lungs and turns your skin into something that doesn't feel like yours. You grit your teeth and you get in and you scrub with a bandana and a sliver of soap and the cold is so total, so absolute, that your body stops registering it as temperature and starts registering it as pain.
+The bathing was worse than the walking. Every two days, Jim made us do it. Strip down at a creek crossing and wash. It was never put as a suggestion. An order, delivered in the same voice he used for foot inspections, the voice that didn't leave room for negotiation. November creek water in the Ozarks is not cold the way a swimming pool is cold. It is cold the way a medical event is cold: the kind that locks your lungs and turns your skin into something that doesn't feel like yours. You grit your teeth and you get in and you scrub with a bandana and a sliver of soap and the cold is so total, so absolute, that your body stops registering it as temperature and starts registering it as pain.
 
-But you do it. Because Jim had seen what happened to soldiers who didn't wash in the field: the rashes that spread, the chafing that split open, the blisters that went septic, the fungal infections that turned feet into something you didn't want to look at. "Three days without washing and your skin starts working against you," he said. "A week and you've got sores. Two weeks and you've got infections we can't treat with what we're carrying." So we washed. We did it at the last creek crossing of the day, close to where we'd camp, and we hung everything wet on lines strung between trees near the fire. Shirts, socks, pants dripping onto the leaf litter, the camp looking like a refugee laundromat. We wore our sleeping bags like puffy togas while the clothes dried, huddled around the flames smelling like woodsmoke and creek water, and in the morning everything smelled like smoke. But it was cleaner smoke. Smoke over skin that had been scrubbed, smoke in fabric that had been wrung out and dried. Caleb screamed every time — a short, outraged scream, the scream of a seven-year-old who had accepted the end of civilization but drew the line at cold water — and Ruth laughed at him, which made him furious, which made Ruth laugh harder, and the laughter carried downstream past the rocks and into the hollow where nothing heard it.
+But you do it. We washed at the last crossing of the day and hung everything on lines strung between trees near the fire, and we wore our sleeping bags like puffy togas while the clothes dried. In the morning everything smelled like smoke. Caleb screamed every time — a short, outraged scream, the scream of a seven-year-old who had accepted the end of civilization but drew the line at cold water — and Ruth laughed at him, which made him furious, which made Ruth laugh harder, and the laughter carried downstream past the rocks and into the hollow where nothing heard it.
 
 At a crossing on the fifth day out, Marcus stopped mid-creek. Knee-deep, water moving around him, perfectly still. He was looking at something none of us could see.
 
@@ -36,7 +36,7 @@ Eight people. Two small fillets. Maria divided it — of course Maria divided it
 
 "That's the best thing I've ever eaten," Caleb said, and he was not wrong.
 
-Marcus didn't spear another fish. He tried — every creek crossing for the next three days, the cane stabbing down, the water churning — but the first one had been luck and Marcus knew it and the fish knew it and the creeks kept their protein after that. But the memory of the bass carried. It became the story we told when the freeze-dried packets tasted like nothing, which was always: *remember the fish?*
+Marcus never speared another one. He tried every crossing for three days and the creeks kept their protein after that. But the memory of it carried, and it became the thing we said when the freeze-dried packets tasted like nothing, which was always. *Remember the fish?*
 
 Sienna did not get blisters. She crossed the creeks with the sure-footed grace of a person whose body and the terrain were on speaking terms. The rest of us plodded. Sienna sauntered.
 
@@ -52,7 +52,7 @@ At a creek crossing on the sixth day out, she brought me water. I was sitting on
 
 I didn't answer because she was right and I didn't want her to be right and the anger said: *the pain IS the point. The pain is what you owe. Getting there is what you owe them.* She waited for an answer that didn't come, then touched my shoulder — briefly, lightly, as you'd touch someone who might flinch — and went back to her position in the line.
 
-She'd been doing this. Small things. The water. A hand on my arm at a steep descent. Walking beside me on the downhills even when the trail narrowed, talking about nothing: her track coach's obsession with split times, the specific physics of a 400-meter race, how the third turn was where you either committed or died. She was trying to pull me out of wherever I'd gone. She could see I was somewhere she couldn't reach, and her instinct — the same instinct that made her sprint through a herd of Turned to save Caleb — was to close the distance.
+She'd been doing this for days. The water. A hand on my arm at a steep descent. It was the same instinct that put her in a street with a screaming child on her hip. Close the distance.
 
 I let her talk. I gave her the half-smile she was looking for. The anger stayed where it was.
 
@@ -68,9 +68,7 @@ He walked. He carved. The cedar piece had become a fox. Ears back, body low, run
 
 On the worst night — the fifth day out, the peak, the place where the withdrawal stopped being a condition and became a siege — he couldn't hold the knife steady enough to cut. The tremor had graduated from his hands to his arms, the muscles firing in spasms that turned every stroke into a gouge. He tried three times. Three ugly gashes across the fox's flank, ruining the grain he'd been following for days. He stared at it. Then he threw it. Hard, sidearm, into the dark beyond the firelight. It hit a tree and disappeared into the leaves and Dale crawled into his sleeping bag shaking and didn't say anything and nobody said anything to him because there was nothing to say to a man fighting a war inside his own chemistry.
 
-In the morning he went and found it. I watched him from my sleeping bag: the early light, the frost on the ground, Dale on his hands and knees in the leaves turning over sticks and bark until his fingers closed on the half-finished fox. He brushed it off. Studied the gouges. Put it in his coat pocket without trying to fix them. He carried it like that for the rest of the trail: the finished fox in one pocket, the ruined one in the other. A matched set. What the hands could do, and what the shaking had done, and both of them his.
-
-The trail and the withdrawal were the same thing. Both were survived by putting one foot in front of the other. Both punished you for stopping. Both lied. Told you the pain was permanent, that the suffering was the destination rather than the road. Dale had been doing this for twelve years. The trail was just a new surface for the same walk.
+In the morning he went and found it. I watched him from my sleeping bag: the early light, the frost on the ground, Dale on his hands and knees in the leaves turning over sticks and bark until his fingers closed on the half-finished fox. He brushed it off. Studied the gouges. Put it in his coat pocket without trying to fix them. He carried it like that the rest of the trail. The finished fox in one pocket and the ruined one in the other, and both of them his.
 
 "Rock bottom was just training," he said, on the sixth night, sitting by the fire with the fox in his hands. "Turns out every meeting I went to, every check-in, every time I sat with a craving and didn't use. I was practicing for this. The craving is the same thing. The fear, the chemical demand, the body screaming at you to do the thing that will kill you because it feels like relief. Same mechanism. Different substance."
 
@@ -139,6 +137,76 @@ Dale carved by firelight. He'd started a turtle: the shell emerging in careful h
 Maria put her hand on his knee. Deliberate, firm, the hand of a woman who had spent six years watching this man fight something invisible and had learned that the fight sometimes needed a physical anchor.
 
 ---
+Marcus found her on the eighth night.
+
+He'd been running the set every evening since we left the church, sitting apart from the fire with the wire thrown over whatever branch was highest, working up and back across both bands and getting the sound a dead band makes, which is not silence but a kind of grey weather. Moss had been nothing for seven nights. He kept at it anyway because Marcus does not stop doing a thing on the grounds that it isn't working yet.
+
+Then he sat up.
+
+"Got somebody."
+
+He turned the volume as far as it went and set the unit on a flat rock and we all stopped what we were doing, and what came out of it was a woman's voice, unhurried, reading.
+
+*"Gerald Pruitt.*
+
+*"Thirty-one years on Bethel Road. A metal building with one window in it and a box fan wedged in the doorway from May to September, and the smell in that shop was two-cycle oil and cut grass and the cigarettes he was not supposed to be smoking, and you could find it from the end of the drive with your eyes shut.*
+
+*"He would not take money from a widow. He would take a pie. He would take a jar of something. He would stand in that doorway with his hands gone black to the wrist and argue you down from cash to a pie, and he would win, because he had all day and you did not.*
+
+*"He sharpened my father's blade every spring. Every spring. He would hold it up to that one window and turn it in the light and hand it back and say, there. Now go on.*
+
+*"Gerald Pruitt."*
+
+A pause. Long enough that Marcus reached for the dial and then didn't.
+
+She turned a page. We could hear the room she was in — a small close sound, a kitchen sound, a chair.
+
+*"Vera Lindenmuth.*
+
+*"Forty-one years of piano in the front room on Sycamore, and she never raised the price, not once, so that by the end there were mothers walking their children up that porch who had never had to ask what a lesson cost, because it was the same three dollars their own mothers had counted out onto the same table. A metronome she did not use. A dish of the orange candy that nobody likes. That upright with the sun coming across it at four in the afternoon so the dust stood up in the air over the keys, and you would play through it, and it would move.*
+
+*"Again, she would say. And you would play it again. And she would say it again, and the light would come off that upright and go out of the room and up the wall, and you would still be playing it.*
+
+*"Vera Lindenmuth."*
+
+She read for a long time. Nine people.
+
+A man who drove the school bus on the Ozone route for eleven years and knew, without a list, which three houses to wait the extra minute at, and waited it, in the dark, in January, with the heater going and the door open.
+
+A woman who had, for forty years, made the phone calls that nobody else in a family will make.
+
+A man who kept bees and gave the honey away in jars that he wanted back, and got them back, and washed them, and filled them again.
+
+She was not fast. She left gaps. Between the names you could hear the room she was in — a chair, a page, once a dog resettling itself on a floor — and once, in the middle of a sentence about a woman who had cooked for a church for thirty years, she stopped, and there was nothing for about six seconds, and then she started the sentence again from the beginning and got through it that time.
+
+Then she said a name and did not go straight on.
+
+*"Kaylee Bratcher.*
+
+*"She was nineteen and she worked the window at the Sonic on Rogers and she had built herself a system for remembering what the regulars ordered. Which car. Which stall. Which drink, and how much ice, and she had a — she had a whole thing about the ice.*
+
+*"She explained it to me one time. At length. I did not ask her to. I was in a hurry and she explained the entire system to me through a car window in the middle of July and I said uh huh, uh huh, and took my drink and left, and I could recite it to you right now, tonight, every part of it.*
+
+*"She was nineteen."*
+
+And then a long one. Long enough that Marcus looked over at Sienna. We could hear her breathing, not badly, just — there, near the microphone, the way you breathe when you are waiting to find out whether you are going to be able to do the next part.
+
+*"Kaylee Bratcher."*
+
+She did not say how any of them died. She did not say when. She never used the word *lost* and she never used the word *gone.* She gave the name, and then she built the room the person had stood in, and then she gave the name again.
+
+She never identified herself. She never asked whether anyone was receiving. She did not, at any point, address a listener.
+
+At the end she said, *"That's all I have tonight,"* and the channel went to grey weather.
+
+Nobody around the fire said anything for a while.
+
+"Same time tomorrow?" Sienna said, eventually.
+
+Marcus checked his watch, which had stopped in the first week and which he had continued to wear. "Eight-forty," he said. "Give or take."
+
+She was there at eight-forty.
+---
 
 On the ninth day out we encountered our first Turned on the trail.
 
@@ -172,7 +240,7 @@ The sentence came out flat and certain and the anger inside me said *yes.* The t
 
 Marcus looked at me. Something in my voice — the eagerness, the way I'd said "have to" when I meant "want to" — registered in his expression. He was calibrating whether the fifteen-year-old beside him was making a tactical decision or an emotional one.
 
-"He's right," Sienna said, from behind us. Her voice was quiet. "He'll pick someone off. It's what they do when they're alone. They hunt. The collective ones herd. The solitary ones stalk." She'd been watching the Turned longer than anyone except me. She knew the behavioral modes. "If we don't deal with him now, we deal with him tonight. In the dark. When he has every advantage."
+"He's right," Sienna said, from behind us. Her voice was quiet. "He'll pick someone off. The ones in a bunch push you somewhere. That one's going to wait until it's dark and take whoever's at the back." She'd been watching the Turned longer than anyone except me. She knew the behavioral modes. "If we don't deal with him now, we deal with him tonight. In the dark. When he has every advantage."
 
 Marcus unslung the crossbow. None of us were experienced with it. Marcus had practiced in the church yard, hitting a target at twenty yards maybe six times out of ten, and a target that stood still in good light was not a man in camo moving through hickories at forty yards.
 
@@ -188,7 +256,7 @@ Marcus was already reloading, fumbling the bolt into the rail, hands not quite s
 
 Marcus fired. The second bolt hit the hunter's thigh. He stumbled, went down, got back up. The call was still going. That sustained, inhuman broadcast, and I was counting seconds in my head, calculating range, wondering how far the sound carried in these hollows and whether anything was close enough to hear and respond.
 
-"There's nothing within range," Sienna said, reading my face. "We haven't seen Turned in two days. The nearest population center is twenty miles east."
+"There's nothing out here," Sienna said, reading my face. "I've been up and down this trail all day and I haven't seen one in two days. There's nothing to walk to for twenty miles."
 
 She was probably right. The forest had been empty. But "probably" was not a word that kept people alive.
 
@@ -210,7 +278,7 @@ Sienna was beside me. She didn't touch me. Close enough that I could feel her pr
 
 I looked down at the hunter. The camo. The harness. The compound bow, still lying where it had fallen from the tree stand. A man who had sat in a tree and waited for deer and who had been good at waiting and whose patience had survived the conversion and whose patience had almost been turned on a seven-year-old boy.
 
-The hatchet in my hand. The blood. The body in the leaves. The physical reality of killing — the sound, the resistance, the way a human body does not want to stop being a body — was nothing like the clean calculations in the notebook. This was meat and bone and the horror of doing violence with your hands rather than your mind.
+The hatchet in my hand. The blood. The body in the leaves. The physical reality of killing — the sound, the resistance, the way a human body does not want to stop being a body — was nothing like the clean calculations in the notebook. This was meat and bone, the horror of doing violence with your hands rather than your mind.
 
 And underneath the horror. Satisfaction. Small, cold, precise. The organism had lost one body. One set of hunting skills it couldn't repurpose. One threat that would never circle back to Caleb in the dark. The satisfaction and the horror occupied the same space and neither displaced the other.
 
@@ -226,7 +294,7 @@ Five minutes. The forest was quiet. Wind in the canopy. A creek somewhere below 
 
 Marcus cleaned the crossbow bolts. He didn't look at me while he did it. Dale held Caleb and murmured the nothing-words that hold children together. Maria checked Ruth's pulse. Routine, automatic, the nurse's instinct that kept running even when the world had stopped. I cleaned the hatchet on the leaves and put it back on my belt, my hand didn't want to let go of it and I made it let go.
 
-I picked up the compound bow. It was where it had fallen from the tree stand. Scuffed, the cam wheels caked with dirt, the string still taut. The quiver was on the platform above, and I climbed up to get it. Six broadhead arrows. The tree stand smelled like weeks of occupation: the specific, animal smell of a body that had sat in one place through rain and sun and the slow erasure of everything that had made it human. I slung the bow across my pack and clipped the quiver to the frame. Another weapon. Another weight. The pack dug harder into my shoulders and the extra pounds were a different kind of carrying: not gear, not food, not the logistical weight Maria had calculated and distributed. This was the weight of what I'd taken from the body on the ground, and I carried it silently, without asking whether I should.
+I picked up the compound bow. It was where it had fallen from the tree stand. Scuffed, the cam wheels caked with dirt, the string still taut. The quiver was on the platform above, and I climbed up to get it. Six broadhead arrows. The tree stand smelled like weeks of occupation: the specific, animal smell of a body that had sat in one place through rain, through sun, through the slow erasure of everything that had made it human. I slung the bow across my pack and clipped the quiver to the frame. Another weapon. Another weight. The pack dug harder into my shoulders and the extra pounds were a different kind of carrying: not gear, not food, not the logistical weight Maria had calculated and distributed. This was the weight of what I'd taken from the body on the ground, and I carried it silently, without asking whether I should.
 
 We walked on. Behind us, the hunter lay in a wash of late-afternoon light: the golden hour, the sun low enough to turn the oak canopy into stained glass, bronze and amber, the light falling in shafts through the thinning leaves and landing on the forest floor in warm pools. A breeze came through the hollow, cool and gentle, carrying the smell of dead leaves and cedar and the faint mineral sweetness of the creek below. A cardinal landed on a branch ten feet from the body. It sang, two notes, a pause, two notes, the territorial call, bright and clean and utterly indifferent. The forest was doing the thing it had always done: being beautiful. The golden light on the hillside. The birdsong. The cool November air that tasted like nothing had ever gone wrong. And on the ground beneath it, in the same light, the body. Camo dark and wet, the hatchet marks visible, the tree stand empty above him like a pulpit nobody would use again. The beauty did not pause for what we'd done. The violence did not diminish the beauty. The two things existed in the same frame and the frame held them without comment, the way these mountains had held a century of logging and hunting and living and dying without ever changing their expression. I turned away. The image stayed: the cardinal singing over the body in the golden light, the blood spattered on the fall leaves... and it would stay for a long time.
 
@@ -246,15 +314,15 @@ On the afternoon after the hunter, I caught Sienna looking at me. She was walkin
 
 She'd watched me call for the hunter's death. She'd watched me walk toward him with the hatchet. She'd watched me swing it: not once, not cleanly, but the ugly repeated work of someone who didn't know how to kill efficiently and did it anyway. And she'd watched me afterward. Standing over the body without looking away. Climbing the tree stand and taking his bow. Cleaning the hatchet and putting it back on my belt with hands that were steady when they shouldn't have been.
 
-She was trying to reconcile two people. The boy from the trailer park who sat at a window and wrote in a notebook and made self-deprecating jokes and let her lean against his shoulder under the stars. And the boy on the trail who'd said "we have to kill him" with an eagerness that didn't belong in a fifteen-year-old's voice, who was carrying a dead man's bow on his pack and walking faster because of it.
+She was trying to make two people be one person, and one of them was carrying a dead man's bow and walking faster because of it.
 
 She turned forward without saying anything. The distance between us on the trail was thirty yards and the distance between us in every other way was something I couldn't measure and didn't know how to close.
 
-Conversations happened on the downhill, when breathing was easier. Marcus told stories about hauling loads through these mountains: the grades that killed transmissions, the ice storms that turned the passes into skating rinks, the time he jackknifed a trailer on a switchback and had to wait six hours for a tow truck that never came. Ruth corrected everyone's grammar. Caleb asked questions about everything — why trees lost their leaves, why the creek water was brown, why rocks had stripes — and Jim answered each one with the patient, slightly inaccurate explanations of a man who cared more about engaging curiosity than being correct.
+Conversations happened on the downhill, when breathing was easier. Marcus told the one about jackknifing a trailer on a switchback and waiting six hours for a tow truck that never came. Ruth corrected everyone's grammar. Caleb asked why the creek water was brown, and Jim answered with the patient, slightly inaccurate explanation of a man who cared more about engaging curiosity than being correct.
 
 The pace built. Three miles the first day. Four on the second. By the ninth day we were making five, sometimes six, the bodies adapting the way Marcus had promised, the legs finding their strength, the lungs expanding, the rhythm settling into something sustainable. Even Ruth moved faster: not by much, but measurably, her walking stick planted with more confidence, her steps surer on the rocks.
 
-I lost weight. Not dramatically, maybe five pounds, maybe eight, but enough that my pants were looser and the pack felt lighter and the uphills were incrementally less catastrophic. The chafing faded as the jeans broke in and my thighs toughened. The shoulder bruises hardened into something that hurt less. The body was adapting. The body I'd been apologizing for was doing the thing I needed it to do, and the doing was changing it, and the changing was its own kind of answer to the question Sienna had asked in the church parking lot.
+I lost weight. I had no scale and no way to know, and I guessed at it the way you guess at anything you cannot measure, which is conservatively and wrong. Ten pounds, I thought. Maybe twelve. Enough that the belt needed another notch and the pack felt lighter and the uphills were incrementally less catastrophic. The chafing faded as the jeans broke in and my thighs toughened. The shoulder bruises hardened into something that hurt less. The body was adapting. The body I'd been apologizing for was doing the thing I needed it to do, and the doing was changing it, and the changing was its own kind of answer to the question Sienna had asked in the church parking lot.
 
 By the tenth day out, Dale's hands were steady. Not still, not completely, but the tremor had faded to something you'd only notice if you were looking for it, and I was always looking. The worst had passed. The sweating had stopped. The cramping had eased. His heart rate was down to 82. Still elevated, but manageable, safe. He carved the turtle with clean, controlled strokes, the hexagonal plates of the shell emerging with the precision his hands hadn't been capable of three days earlier.
 
@@ -272,13 +340,16 @@ In the morning the world was slightly less wrong than it had been the night befo
 
 *The worst thing that happened to Dale gave him the exact skills this world requires. Wrong reasons. Right answers. The pattern holds.*
 
-*The forest is beautiful. The journal has been a catalog of horrors and the forest deserves better. The oaks are bronze. The ridgelines are blue. The air tastes like nothing and nothing is the best thing I've tasted in a month.*
+*The forest is beautiful. The journal has been a catalog of horrors and the forest deserves better. The oaks are bronze. The ridgelines are blue. The air tastes like nothing.*
 
-*I told Marcus we had to kill the hunter. The decision was correct. But I wanted it. When I said "we have to kill him," the emphasis in my head was on "kill," not "have to." I hated it and it felt satisfying and both of those are true at the same time. Somewhere between the necessity and the satisfaction there is a line and I don't know which side I'm facing. The person on the wrong side of it is not someone my mother would recognize.*
+*I told Marcus we had to kill the hunter. When I said "we have to kill him," the emphasis in my head was on "kill," not on "have to."*
 
-*Jim prayed for him. Jim always prays for them. Jim is the line: the person who does the necessary thing and carries the cost without letting the cost change what he carries it with. I am not Jim. But I need to learn what Jim knows, or the thing with edges will become the only thing I am.*
+*It felt good.*
 
-*The envelope is open. I expected grief. I got grief and something else, something that paces where the grief sits still. The trail is where I use it. Every uphill. Every switchback. The thing with edges makes the pack lighter and I am not going to examine that too closely because I need it to work.*
+*I was going to put down that it also felt terrible, and then I noticed that I put that part in every single time, and I have started wondering who exactly I am putting it in for.*
+
+*Jim prayed for him. Jim always prays for them.*
+
 
 *Sienna is trying to reach me the way you try to reach someone on the other side of a window. She doesn't know the window is there.*
 

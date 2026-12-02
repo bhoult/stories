@@ -8,7 +8,7 @@ Between us and the campus: thousands of standing figures. But they were not stan
 
 I adjusted the focus. The binoculars brought them close enough to see the details, and the details were wrong in a way that made the back of my skull go cold.
 
-They were nude. All of them, or nearly all. The greening I'd been tracking since Pembrook had progressed into something else entirely. Their skin was a dark greyish-green, the color of lichen on wet stone, and they faced the sun with the same uniform orientation. South-southeast, every face angled toward the light like a thousand solar panels on a thousand organic masts. But it was their feet that stopped me. Their feet were not on the ground. They were *in* it. Sunk two or three inches into the soil, the earth dark and disturbed around their ankles where it had been broken and resealed, and from their legs — from the calves, the shins, the place where skin met soil — dark structures grew. Vine-like. Root-like. Ropy tendrils the color of old blood that ran along the surface of the ground, connecting one figure to the next, branching and joining, a visible network that linked body to body across the field in an intricate web. A colony. A root system with human-shaped trunks.
+They were nude. All of them, or nearly all. The greening I'd been tracking since Pembrook had progressed into something else entirely. Their skin was a dark greyish-green, the color of lichen on wet stone, and they faced the sun with the same uniform orientation. South-southeast, every face angled toward the light. But it was their feet that stopped me. Their feet were not on the ground. They were *in* it. Sunk two or three inches into the soil, the earth dark and disturbed around their ankles where it had been broken and resealed, and from their legs — from the calves, the shins, the place where skin met soil — dark structures grew. Vine-like. Root-like. Ropy tendrils the color of old blood that ran along the surface of the ground, connecting one figure to the next, branching and joining, a visible network that linked body to body across the field in an intricate web. A colony. A root system with human-shaped trunks.
 
 I tracked the roots. They were everywhere, threading through the grass, crossing sidewalks, climbing over curbs. Where soil was exposed, the network was dense, the roots thick and intertwined, the rooted Turned packed close together in clusters of ten, twenty, fifty, their vine connections so interwoven that the ground between them was more root than earth. Where pavement interrupted — roads, parking lots, the Dollar General's asphalt — the roots thinned or stopped, unable to penetrate, and the rooted Turned were absent. The pavement was a barrier. The organism couldn't root through concrete.
 
@@ -20,7 +20,7 @@ I lowered the binoculars. My hands were not shaking.
 
 I handed her the binoculars. She looked for a long time. When she lowered them, her face had the expression of someone who has just been told a new rule of physics.
 
-Marcus took the binoculars next. Then Dale. Then Jim. They passed them down the line like communion, each person looking at the valley and seeing the same impossible thing: a landscape full of people who had stopped being people and started being something that didn't have a name yet.
+Marcus took the binoculars next. Then Dale. Then Jim. They passed them down the line like communion.
 
 "How many?" Sienna asked.
 
@@ -40,7 +40,7 @@ I watched one through the binoculars. It moved with purpose through the rows of 
 
 Silence. Below us, the forest of human trees stood in the sun. The attendants drifted. The hunters carried their offerings.
 
-Marcus said: "The university is down there. Straight through. Maybe two miles."
+Marcus said: "University's down there. Straight through. Two miles, call it an hour and a half with the carts."
 
 "Through them."
 
@@ -52,9 +52,13 @@ Ruth, leaning on her walking stick: "Is there another way in?"
 
 "Ruth ran out of atenolol two days ago," Maria said. No inflection. Just math.
 
-I looked at the valley again. The clothing progression I'd been tracking since Week One terminated here. The undressing hadn't been random. It had been preparation. The organism had been stripping its hosts for weeks, exposing the skin to the sun, driving the photosynthetic adaptation, and all of it had been building toward this: the rooting. The final stage. Mobile host becomes sessile host. Animal becomes plant. The clothing came off because roots don't wear shirts.
+I looked at the valley again. Six weeks of watching them take their shoes off and fold their jackets and I had written it down every time and filed it under *deliberate, not decay,* and never once asked what it was for.
 
-The superintelligence I'd sensed in the herd now had a physical explanation. The root network. The vine-like structures connecting body to body through the soil. They were *wired together.* A distributed nervous system. Humans as neurons, roots as dendrites. The coherence was structural. The organism had built itself a brain out of a thousand people and the dirt they stood in.
+The clothing came off because roots don't wear shirts.
+
+They were *wired together.* Humans as neurons, roots as dendrites.
+
+The organism had built itself a brain out of a thousand people and the dirt they were standing in.
 
 But.
 
@@ -78,7 +82,7 @@ The silence that followed was the loudest silence of the trip.
 
 We left everything at the top of the hill. Shopping carts, packs, anything heavy. Stripped down to what we could run with. Water bottles. Medications. The notebook in my waistband. Dale's knife on his belt. And the chickens, wrapped in the towel, silent in their manufactured night, tucked into a canvas bag that Dale slung across his chest. We weren't leaving them. Caleb didn't say this. Caleb didn't have to. Dale just picked them up and that was the end of the discussion. Three sleeping hens weighed less than a pack. And if the worst happened, if the hunters closed and we needed a distraction, three panicked chickens released into the open would give them something to chase that wasn't us. I didn't say this part out loud. Dale knew. The bag had a quick-release drawstring. We descended in the late morning. Single file. Breathing.
 
-The order of march was deliberate: Jim first, because Jim was the calmest person alive and his metoprolol and his faith made him the tip of the spear: a parting one, the way the bow of a boat parts water. Then Marcus, carrying Caleb on his back, because Marcus's depression was his dominant strategy and Caleb needed to be with the person least likely to spike. Then Dale, because Dale's recovery skills were running hot and his hands were steady and his whole body had been trained for exactly this kind of endurance. Then Maria, because six years of living with an addict had trained her body to run at a low, level dread that never spiked and never entirely stopped, which is a terrible way to spend six years and the reason she was still alive to push a cart. Then Ruth, walking stick in hand, pace slow, each step considered, and nothing at all in her bloodstream doing what the metoprolol was doing for Jim. Then Sienna. Then me.
+The order of march was deliberate. Jim first, the way the bow of a boat parts water. Then Marcus with Caleb on his back. Then Dale. Then Maria, because six years of living with an addict had trained her body to run at a low, level dread that never spiked and never entirely stopped, which is a terrible way to spend six years and the reason she was still alive to push a cart. Then Ruth, walking stick in hand, pace slow, each step considered, and nothing at all in her bloodstream doing what the metoprolol was doing for Jim. Then Sienna. Then me.
 
 I was last because I was the watcher. Because someone needed to see the whole picture, and seeing the whole picture was my function, and my function required distance.
 
@@ -88,13 +92,13 @@ Dickson Street opened ahead: a corridor of asphalt between walls of the rooted. 
 
 We stepped over roots carefully. Jim first, his stride measured, his eyes scanning the pavement. Each root crossing was a decision. Step over, step around, never step on. The roots were the network. Disturbing them was disturbing the organism itself.
 
-The rooted did not react to our passage. Not a twitch. Not a head-turn. They stood in the sun, grey-green and motionless, their faces blank, their mouths slightly open. Some had been standing long enough that grass had grown up around their ankles, partially hiding the point where skin met earth. Others were newer: the soil around their feet still freshly broken, the roots thinner, the connection to the network incomplete. All of them faced south-southeast. All of them were silent.
+The rooted did not react to our passage. Not a twitch, not a head-turn. They stood in the sun, grey-green and motionless, their faces blank, their mouths slightly open. Some had been standing long enough that grass had grown up around their ankles, partially hiding the point where skin met earth. Others were newer: the soil around their feet still freshly broken, the roots thinner, the connection to the network incomplete. All of them faced south-southeast. All of them were silent.
 
 Not all silent. The voices came from them: not the targeted mimicry but something ambient. Fragments. Half-words and broken syllables drifting from the rooted like radio static: a woman's voice saying something that might have been a name, a man's voice with the cadence of a question, a child's voice that was just tone and rhythm without any of the words. The organism's memory banks, playing on loop. Just noise: a networked consciousness running idle, its human components still producing fragments of the lives they'd contained.
 
-The fragments didn't resolve. They hovered at the edge of meaning. Close enough to activate recognition, too far to complete. This was worse than the targeted mimicry, which was specific, defeatable. The ambient version was fog. Every voice you'd ever known, broken into pieces and reassembled wrong, and your brain kept trying to make them cohere and they kept almost cohering, the effort was its own kind of assault.
+The fragments didn't resolve. They hovered at the edge of meaning. Close enough to activate recognition, too far to complete. This was worse than the targeted mimicry, which was specific and defeatable. The ambient version was fog. Every voice you had ever known, broken up and reassembled wrong, and the effort of trying to make them cohere was itself the assault.
 
-The drifters were on the street. The eight percent: the passive Turned, the familiar behavior from the trail. They wandered among the rooted like attendants at a ward, aimless, swaying, navigating the root network on the pavement with an unconscious ease that suggested they knew the layout as a nurse knows a hospital floor. Jim parted them as he walked: his humming, the tuneless melody that was just the sound Jim made when he was being Jim, cleared a narrow path. The drifters shifted. An inch here, a step there. Not the Red Sea. Just a small gap that moved with Jim and closed behind him.
+The drifters were on the street. The eight percent: the passive Turned, the familiar behavior from the trail. They wandered among the rooted like attendants at a ward, aimless, swaying, navigating the root network on the pavement with an unconscious ease that suggested they knew the layout as a nurse knows a hospital floor. Jim parted them as he walked: his humming, the tuneless melody that was just the sound Jim made when he was being Jim, cleared a narrow path. The drifters shifted. An inch here, a step there. Nothing like the Red Sea. Just a small gap that moved with Jim and closed behind him.
 
 The hunters were different.
 
@@ -126,7 +130,9 @@ The drifters near me tilted their heads. A human voice producing words without p
 
 "The real trick is the Zigzag of Ur. Wait, no, the *Ziggurat* of Ur. The Zigzag isn't even —" I was annoyed at myself for getting this wrong, which was insane, because I was walking through a field of rooted aliens and the thing that bothered me was an incorrect proper noun from a video game. "Anyway. You get it from being suzerain of a city-state, and it gives you plus three science in the ancient era, which doesn't sound like much but in the early game it's the difference between getting Bronze Working on turn fifteen versus turn twenty, and Bronze Working lets you build Spearmen, which are the anti-cavalry unit, which is ironic because you're playing as the civ with the best anti-anti-cavalry unit, so you're building the counter to your own counter, which is —"
 
-I was babbling. I knew I was babbling. The babbling was the point. The sound of a human voice talking about nothing — about video game strategy, about unit counters and tech trees and the optimal build order for a fictional Sumerian civilization — was the most boring, least threatening, most aggressively ordinary sound I could produce. It was the opposite of a scream. It was the opposite of fear. It was a fifteen-year-old boy talking about his favorite game while walking through a forest of rooted aliens and past their drifting attendants, and the absurdity of it was the thing that kept my heart rate at 78 because the part of my brain that produced anxiety and the part that produced embarrassment couldn't operate simultaneously, and the embarrassment of narrating *Civilization VI* strategy to a valley of Turned was winning.
+I was babbling and I knew I was babbling and the babbling was the point. It was the most boring sound a person can make.
+
+And it kept my heart at seventy-eight, and not because it was calming. Because the part of a brain that does anxiety and the part that does embarrassment cannot run at the same time, and I was explaining tech trees to a valley of corpses, and the embarrassment was winning.
 
 Dale, ahead of me, made a sound that might have been a laugh and might have been a sob. It was probably both.
 
@@ -134,7 +140,21 @@ The droning subsided. The drifters' heads tilted at my voice and then tilted awa
 
 We walked. I talked. I talked about Gilgamesh and about Alexander and about the wonder system and about why the Pyramids were a trap in multiplayer and about how the optimal science victory required you to ignore military entirely until the modern era, which was a strategy that worked in the game and absolutely did not work in real life, as demonstrated by our current situation.
 
-Sienna, ahead of me, glanced back once. Her expression contained horror and love and the look of a person watching someone do something so bizarre and so necessary that the only response is to witness it.
+Sienna, ahead of me, glanced back once and did not say anything about it, then or ever.
+
+I got two things wrong out there and I did not hear myself do it.
+
+The War-Cart does not get a bonus against anti-cavalry. Anti-cavalry gets the bonus against *it.* That is the whole reason it matters that the AI does not build spearmen, and I said it backwards inside the same sentence where I explained why it matters. And the Ziggurat is not a city-state thing. It is Sumeria's improvement. You build it on a river because you are Sumeria. Suzerainty is a different system entirely and it is not close.
+
+Plus two science. Not three.
+
+I worked all of that out that night, lying in a dormitory bed behind the emitter, and what I felt was not embarrassment.
+
+Because I had spent three hours walking through that valley on the strength of one instrument, and the instrument is not the notebook and it is not the cuff. It is the thing in my head that does not make errors like that. It has been wrong about the organism a dozen times and I have written every one of them down and none of them frightened me, because being wrong about a new thing is what the notebook is *for.*
+
+This was different. This was four hundred hours of something I know the way I know my own address, produced out loud, fluently, at conversational volume, in the wrong order — while I was upright and walking and sounding, by every external measure, completely fine.
+
+I have not put that anywhere until now.
 
 ---
 
@@ -178,7 +198,7 @@ We crashed through the line. Marcus first, Caleb on his back, the boy's face bur
 
 Behind us, the hunters pulled up short. Three of them, bare feet on the pavement, ten yards back, their bodies leaning forward, their eyes tracking us with focused, hungry intelligence. One took a step. Then another. Then it stopped: the frequency hitting it like a headwind, its face contorting, its hands going to its temples. It made the hunting call once more — sharp, frustrated, the sound of a predator at a fence — and then it turned. The others turned with it. They walked back toward Dickson Street, back toward the rooted, back into the colony that had summoned them.
 
-The rooted's calls faded. The wave of activation that had spread through the root network dissipated as the frequency disrupted the coordination: the signal that had cascaded through a thousand connected bodies dampened, dissolved, the colony's alarm system jammed by the same technology that kept the perimeter clear. Within a minute, the rooted were still again. Arms down. Mouths closed. Facing the sun.
+The rooted's calls faded. Within a minute they were still again. Arms down. Mouths closed. Facing the sun.
 
 The frequency hummed in my teeth and my sinuses and the headache was immediate and persistent and it was the most beautiful headache I'd ever had because it meant we were inside and they were outside and the line between held.
 
@@ -192,7 +212,9 @@ Nobody had the energy to answer. She walked to us. Helped Ruth up. Led us inside
 
 That night, in a dormitory common room on campus with the frequency humming in the walls, Marcus pointed at the sky through the window. Orion was up. The Pleiades. Caleb was asleep. Finally asleep, after three hours of stillness on Marcus's back that had been its own kind of heroism for a seven-year-old.
 
-Nobody slept for a while. We sat in the common room and we shook: all of us, the collective shaking of eight people whose bodies had held steady for three hours and were now releasing the accumulated charge. It was almost funny, the whole group vibrating like an engine cooling down, and at some point Maria said "We look like a support group for people who've seen a ghost" and Ruth said "We look like a support group for people who've walked through a ghost" and Maria laughed and the laugh was too loud and too long and had tears in it and Ruth put her hand on Maria's shoulder and Maria put her hand on Ruth's hand and neither of them said anything else.
+Nobody slept for a while. We sat in the common room and we shook: all of us, the collective shaking of eight people whose bodies had held steady for three hours and were now releasing the accumulated charge. It was almost funny, the whole group vibrating like an engine cooling down, and at some point Maria said "We look like a support group for people who've seen a ghost" and Ruth said "We look like a support group for people who've walked through a ghost."
+
+Maria laughed. The laugh was too loud, too long, and had tears in it. Ruth put her hand on Maria's shoulder and Maria put her hand on Ruth's hand and neither of them said anything else.
 
 Dale said it first. Quietly, staring at his coffee. "Did you see the roots?"
 

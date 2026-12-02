@@ -22,7 +22,21 @@ Moss gave us the science that night.
 
 We sat in a seminar room: the kind with tiered seating and a whiteboard and a projector that no longer worked. Moss stood at the whiteboard with a dry-erase marker and drew diagrams that I photographed with my eyes because my notebook was almost full and I was rationing pages.
 
-"The organism is triggered by sustained elevation of catecholamines, epinephrine, norepinephrine, above a threshold of approximately three hundred picograms per milliliter for a sustained period of roughly two minutes," she said. "You've already figured out most of this. Your journal," She looked at me. Marcus had radioed ahead. She'd been expecting us. ", your journal describes the mechanism with remarkable accuracy for someone working from a nursing textbook and direct observation."
+"First," she said, "the part you got wrong, because it is the part everybody gets wrong and I said it on the radio myself for three weeks."
+
+She wrote **CATECHOLAMINES** on the board and drew a line through it.
+
+"You have been telling people the organism detects adrenaline. It does not. It cannot. I have run the numbers on your own group and they do not work." She capped the marker. "Metoprolol does not stop your body making adrenaline. It sits on the receptor so the adrenaline cannot dock. The hormone is still in the blood — under stress, sometimes more of it than in a man taking nothing. If this thing were reading the hormone, your pastor would have been taken in the first week along with everybody else."
+
+Nobody said anything. I had a notebook open on my knee and I did not write in it.
+
+"So it is not reading the signal," Moss said. "It is reading what the signal *does.* Heart rate. Skin perfusion. The volatiles that come off you when your sympathetic system is running hot — and I would give a great deal for a mass spectrometer and about a week. Downstream, all of it. Which is why beta blockade works: it does not hide the hormone, it stops the hormone from producing the state." She looked at me. "You found a real correlation with a notebook and a blood pressure cuff and no training whatsoever. You found the wrong variable. Those are not the same failure and only one of them matters."
+
+"Three hundred picograms per millilitre," I said. "Two minutes. I put that in the journal. I put it in a broadcast."
+
+"You put a sketch in a journal. It is a serviceable sketch. It is not a law, and the two people in this building who most obviously break it are sitting in this room." She uncapped the marker again. "Say it is a signature rather than a number and you will be wrong less often."
+
+"You've already figured out most of this. Your journal," She looked at me. Marcus had radioed ahead. She'd been expecting us. ", your journal describes the mechanism with remarkable accuracy for someone working from a nursing textbook and direct observation."
 
 "I was wrong about some things."
 
@@ -64,7 +78,7 @@ She put the marker down, and for the first time since she'd started she looked a
 
 "Did that strike you as strange?"
 
-I opened my mouth to say yes and found out, in the half second before the word, that it never had. Not once. Six weeks of counting everything and I had never run the numbers on the one person in the group they most obviously applied to.
+I opened my mouth to say yes and found out, in the half second before the word, that it never had, not once. Six weeks of counting everything and I had never run the numbers on the one person in the group they most obviously applied to.
 
 "He was crying," I said. "For days. That's sustained. That's a long way past two minutes."
 
@@ -108,7 +122,7 @@ She drew another diagram: a cross-section of skin.
 
 "The oldest ones were nude," I said. "But they weren't just photosynthesizing. They were rooted. Feet in the ground. Connected by vine-like structures through the soil. We walked through a thousand of them on Dickson Street. Most rooted. Connected. A network."
 
-She turned back to the board and tapped the fourth column. "Rooting. The terminal behavioral state. At least, the terminal state we've observed so far. The photosynthetic adaptation is stage one. Stage two is sessile conversion. The organism anchors the host in soil, establishes root-like structures that connect to adjacent hosts, and transitions from mobile to stationary. The host becomes a node in a networked colonial organism." She drew lines between stick figures on the board. Connections, a web. "The root structures aren't just anchors. They're dendrites. The human hosts are the neurons: the processing nodes. The roots are the connections between them, carrying signals, propagating patterns. The organism's distributed nervous system, which normally coordinates through airborne biochemical signals, now has a physical substrate. Hardwired connections. Faster. More reliable. The rooted clusters are functionally a single organism with multiple bodies."
+She turned back to the board and tapped the fourth column. "Rooting. The terminal state, or the last one we've seen. Photosynthesis is stage one. Stage two is sessile conversion — the host is anchored and wired in." She drew lines between stick figures on the board. Connections, a web. "You got there on a hilltop with a pair of binoculars, so I won't do it again. What you did not have is that it changes what the emitter is for. The airborne frequency jams a wireless system. That —" she tapped the web "— is a cable."
 
 "The hunters bring them food," I said. "Like offerings."
 

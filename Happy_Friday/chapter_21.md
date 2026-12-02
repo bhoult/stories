@@ -12,7 +12,7 @@ We pushed the carts through the gaps. The wheels rattled over broken glass and a
 
 The Turned were more numerous here. Closer to population centers, closer to the small towns strung along the highway like beads on a wire. We saw them among the cars. Singles and pairs drifting through the lanes like shoppers in an abandoned lot. One sat in a driver's seat with both hands on the steering wheel, staring through the windshield, going nowhere. Another stood at a gas pump outside a Shell station, a credit card in her right hand, the ritual of fueling preserved without function. She swiped the card against the dead reader while we passed. Swiped it again. The motion was smooth, practiced, the muscle memory of a thousand fill-ups persisting after everything else had been taken.
 
-None of them hunted us. The bones in the ditches told the story: the highway had provided. Six weeks of abandoned vehicles meant six weeks of people who hadn't made it out of their cars, and the organism had fed. The caloric pressure that turned solitary Turned into stalkers wasn't there. They were sated, drifting, the lazy patience of predators after a kill. We were not interesting enough to chase. Not yet.
+None of them hunted us. The bones in the ditches told the story: the highway had provided. Six weeks of abandoned vehicles meant six weeks of people who hadn't made it out of their cars, and the organism had fed. The caloric pressure that turned solitary Turned into stalkers wasn't there. They were sated, drifting, the lazy patience of predators after a kill. We were not interesting enough to chase, yet.
 
 We gave them wide berth, pushing the carts onto the shoulder, into the gravel, waiting for them to pass. The highway was exposed — no tree cover, no ridgelines to hide behind — but it was fast. Seven miles the first day. Eight the second. The flat ground and the cart wheels were doing what the trail couldn't.
 
@@ -20,7 +20,7 @@ On the second day we came around a curve and found the food truck.
 
 It had jackknifed across both lanes: a converted box truck, faded red, the side panel reading UNCLE DEL'S SMOKEHOUSE in hand-painted letters that were peeling at the edges. The back doors had burst open on impact and the contents had scattered across the highway. Paper plates, napkins, plastic forks, an industrial-sized jug of barbecue sauce that had shattered and left a dark stain on the asphalt like old blood. The food was gone. Whatever had been edible — the meat, the bread, the coleslaw in plastic tubs — had been consumed. By Turned, by animals, by time. What remained was packaging and bones.
 
-The bones were in the ditch. Not scattered. Concentrated, the way debris collects in an eddy. Skulls and femurs and ribcages, some still connected, most not. Picked clean. The Turned feed. I knew this from observation, from the journal, from six weeks of data. But seeing the evidence was different from knowing it, and the evidence was thorough. The bones were pale in the November light. Some had tooth marks.
+The bones were in the ditch, and they had not been scattered. Concentrated, the way debris collects in an eddy. Skulls and femurs and ribcages, some still connected, most not. Picked clean. The Turned feed. I knew this from observation, from the journal, from six weeks of data. But seeing the evidence was different from knowing it, and the evidence was thorough. The bones were pale in the November light. Some had tooth marks.
 
 Caleb asked what they were and Marcus said "deer" without hesitating and the lie was so smooth and so necessary that nobody corrected it.
 
@@ -28,7 +28,7 @@ We passed the food truck by climbing the embankment on the right side, hauling t
 
 That evening, at camp, Marcus got a response.
 
-He'd been trying every night since the trail, sitting apart from the fire with the headphone against one ear, walking the dial across both bands, listening to static. Nine nights of it. Then, seven miles north of Lake Fort Smith, with the wire strung between two pines and the sun long down, the static broke.
+He'd been calling every night since we left the church — not listening, calling, his own voice going out on a wire strung over a branch and nothing at all coming back. Then, seven miles north of Lake Fort Smith, with the wire strung between two pines and the sun long down, the static broke.
 
 "— repeat, this is University of Arkansas research station, Dr. Moss speaking. If you are receiving this broadcast —"
 
@@ -68,9 +68,9 @@ The roadblock appeared on the afternoon of the second day on the highway. We cam
 
 The National Guard had been here.
 
-I recognized the setup from the kind of reading I used to do. Wikipedia deep dives, military logistics, the organizational patterns of emergency response. Jersey barriers across both lanes, the heavy concrete dividers that separate highway traffic, arranged in a staggered pattern that forced approaching vehicles to slow and weave. Concertina wire spiraling around the perimeter in thick coils, the razor-sharp kind, military grade, designed to entangle and cut. Two Humvees inside the compound: one upright with its doors open, the other on its side, the undercarriage facing the hillside like a dead animal exposing its belly. A command tent, collapsed, the olive-drab canvas pooled on the ground. A generator, silent, fuel cans scattered around it. Sandbag positions at the corners, the bags split and leaking sand that mixed with the gravel.
+I knew what I was looking at from two in the morning on Wikipedia, which is where I learned everything I know. Jersey barriers across both lanes, the heavy concrete dividers that separate highway traffic, arranged in a staggered pattern that forced approaching vehicles to slow and weave. Concertina wire spiraling around the perimeter in thick coils, the razor-sharp kind, military grade, designed to entangle and cut. Two Humvees inside the compound: one upright with its doors open, the other on its side, the undercarriage facing the hillside like a dead animal exposing its belly. A command tent, collapsed, the olive-drab canvas pooled on the ground. A generator, silent, fuel cans scattered around it. Sandbag positions at the corners, the bags split and leaking sand that mixed with the gravel.
 
-They'd set up a checkpoint to control refugee flow. The highway was the secondary route between Alma and Fayetteville: not the interstate, not the main evacuation corridor, but the road people would take when the interstate was gridlocked. The Guard had positioned here to screen, direct, manage the flow. Then the flow had overwhelmed them, or the organism had, and the checkpoint had become a monument.
+A checkpoint on the road people take when the interstate is already gridlocked. Then the flow overwhelmed them, or the organism did, and the checkpoint became a monument.
 
 Cars were backed up on both sides. The south approach, our side, had a line of vehicles stretching back maybe a quarter mile, stopped in both lanes, some with doors open, some with the windows smashed. People who had stopped in time. Behind them, the evidence of people who hadn't: a sedan rear-ended into the back of a pickup, the hood crumpled, airbags deployed and hanging like deflated lungs. A semi that had jackknifed trying to stop, its trailer slewed across the shoulder, the cab hanging over the edge of the drop on the left. The guardrail was twisted where the semi had gone partially through it. Bent metal, bolts sheared, a fifty-foot drop beyond to the rocks and scrub below. The semi's trailer dangled, half on the road, half over nothing.
 
@@ -96,11 +96,11 @@ I'd read about it years ago, The Eskimo wolf knife. You take a knife blade, coat
 
 The razor wire was the knife. The frenzy was the wolf.
 
-I should say I didn't want it. That's what the journal should record: the reluctance, the moral weight, the boy who didn't want to become the kind of person who engineers a slaughter. And that boy existed. He was in there somewhere, behind the anger, behind the weeks of trail and the parking lot and the smile.
+I should say I didn't want it. That's what the journal should record: the reluctance, the moral weight, the boy who didn't want to become the kind of person who engineers a slaughter. And that boy existed. He was in there somewhere, behind the anger, behind the weeks of trail, the parking lot, the smile.
 
 But the truth is more complicated than the boy.
 
-Part of me had been waiting for this. The anger — the thing with edges that I'd carried since Clarksville, that had fueled every uphill, that had turned physical pain into something I used instead of something I endured — the anger had been looking for a target it could actually reach. Not the organism, which was everywhere and nowhere. Not myself, whose self-inflicted suffering on the trail was satisfying but pointless. The anger wanted something it could *do.* A way to punish the thing that had taken my mother, even if the punishment landed on the bodies the thing was wearing. I would not yet know the cost.
+Part of me had been waiting for this. The anger — the thing with edges that I'd carried since Clarksville, that had fueled every uphill, that had turned physical pain into something I used instead of something I endured — the anger had been looking for a target it could actually reach. Not the organism, which was everywhere and nowhere. Not myself, whose self-inflicted suffering on the trail was satisfying but pointless. The anger wanted something it could *do.* A way to punish the thing that had taken my mother, even if the punishment landed on the bodies the thing was wearing.
 
 The roadblock was the first opportunity I'd had to hurt it.
 
@@ -158,6 +158,40 @@ Jim looked at Dale. Something passed between them: the pastor and the addict, tw
 Sienna would not or could not look at me.
 
 ---
+That night she did not read a name.
+
+Marcus had the set on the ground between his boots with the volume low, because we were two hundred yards above a highway with a hundred and thirty of them on it. Nobody had said much since the hillside. Maria had gone through the food twice. Dale had his hands around a cup with nothing in it.
+
+Eight-forty. The channel opened and she started, and there was no name at the front of it, and after about four words you could feel everybody around that fire notice.
+
+*"The corner of Vine and Sixth. Ten past seven in the morning, and this was October, so the light was still coming in low and long and orange down that street and everything it touched looked better than it was.*
+
+*"There was a woman on that corner with two children waiting on the bus. I was stopped at the light. I was stopped at that light for maybe ninety seconds and I have thought about it for eleven years.*
+
+*"They had a game. I never understood it. One of them would say a word and the other one would fall down. That was the whole game as far as I could tell. Say a word, fall down. And the mother — she was not watching her phone, and she was not standing off to the side of it the way you do when you are tired and it is early and you have already been up for two hours.*
+
+*"She played. She said the word. She fell down.*
+
+*"She fell down on a sidewalk on a Tuesday in her work clothes at ten past seven in the morning, and those children screamed the way children scream when an adult does the thing properly, and she got up and brushed off the back of her skirt and did it again.*
+
+*"Then the bus came, and the doors did that noise, and they got on, and she stood there and waved at a window until it turned.*
+
+*"I did not know her. I never learned one of their names and I never will and I am putting it in anyway.*
+
+*"It happened. It was a Tuesday in October and it happened and I saw it."*
+
+She stopped. The room she was in was quiet. Somewhere in it, a clock.
+
+*"That's all I have tonight."*
+
+Grey weather.
+
+Ruth got up and went to her tent without saying anything to anyone, which Ruth did not do. Dale looked into his empty cup for a while. Marcus turned the set off and sat with it in his hands.
+
+Sienna was across the fire from me. She did not look at me, and she did not stop looking at the fire, and when she spoke it was not to anybody in particular.
+
+"Eight hours," she said.
+---
 
 We went in before dawn.
 
@@ -179,7 +213,7 @@ The car took three tries. The first, a Camry in the backed-up traffic, was dead.
 
 Static. Marcus hit the CD button. A disc was still in the player.
 
-Taylor Swift. "Shake It Off." The opening beat — bright, bouncy, absurdly cheerful, a song about haters and dancing and the specific problems of being famous and beautiful — filled the Malibu and spilled out through the open door and echoed off the limestone walls of the highway cut and carried, carried, carried into the November morning like a signal flare made of sound. A pop song for a slaughter. The contrast was so obscene it almost made me laugh.
+Taylor Swift. "Shake It Off." The opening beat — bright, bouncy, absurdly cheerful, a song about haters, about dancing, about the specific problems of being famous and beautiful — filled the Malibu and spilled out through the open door and echoed off the limestone walls of the highway cut and carried, carried, carried into the November morning like a signal flare made of sound. A pop song for a slaughter. The contrast was so obscene it almost made me laugh.
 
 We ran.
 
@@ -219,7 +253,7 @@ I watched through the binoculars. The analytical brain was recording. The rage w
 
 Then the others came.
 
-I hadn't counted them because I hadn't seen them. They came from the woods on both sides. From the hillsides, from the hollows, from the county roads and forest service roads and the small towns scattered through the mountains between Alma and Fayetteville. People who had been fleeing on this secondary route when the organism caught them. People who had turned on the highway and wandered into the trees. People who had been drifting for weeks through the Ozark woods, alone or in pairs, drawn by nothing, going nowhere, until the sound of a hundred frenzied voices gave them somewhere to go.
+I hadn't counted them because I hadn't seen them. They came from the woods on both sides. From the hillsides, from the hollows, from the county roads, the forest service roads, the small towns scattered through the mountains between Alma and Fayetteville. People who had been fleeing on this secondary route when the organism caught them. People who had turned on the highway and wandered into the trees. People who had been drifting for weeks through the Ozark woods, alone or in pairs, drawn by nothing, going nowhere, until the sound of a hundred frenzied voices gave them somewhere to go.
 
 They came in tens, then twenties. Through the tree line on the right. Up the embankment from the drop on the left, climbing, somehow, the ones who could still climb. From the backed-up cars on both approaches, emerging from vehicles I'd counted as empty. The count I'd done from the hillside, a hundred and thirty, had been the visible population. The actual population was the visible plus the invisible, the ones in the woods, the ones in the hollows, the ones I hadn't seen because I hadn't looked hard enough or far enough or with enough respect for the possibility that I was wrong.
 

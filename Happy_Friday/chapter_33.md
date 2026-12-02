@@ -1,6 +1,6 @@
 # Chapter 33: The Broadcast
 
-The radio room was on the third floor of the science building: a converted communications lab with a transmitter that Moss's engineering grad student had boosted to broadcast over fifty miles. Far enough to reach the river valley. Far enough to reach anyone still listening in the towns and homesteads and hiding places scattered across the Ozarks.
+The radio room was on the third floor of the science building: a converted communications lab with a transmitter that Moss's engineering grad student had boosted to broadcast over fifty miles. Far enough to reach the river valley. Far enough to reach anyone still listening in the towns, the homesteads, the hiding places scattered across the Ozarks.
 
 The microphone was a desktop model, silver, old. The kind they used for campus radio before the campus radio stopped. It sat on the desk in front of me like a small, attentive animal, waiting.
 
@@ -15,6 +15,14 @@ Moss was in the doorway. "The transmitter is live. You'll be on the frequency I'
 She left. The door closed. I was alone with the microphone and the notebook and the low hum of the emitter vibrating through the floor.
 
 I opened the notebook. The pages were wrinkled and stained and the handwriting was mine: the handwriting of a person who'd started in a trailer and was finishing in a laboratory. Not the same person at both ends. I turned to the fresh page where I'd written what I wanted to say. I'd revised it four times. The fourth version was still wrong. That was the point.
+
+There is a thing I have not put in the notebook and I am going to put it here instead, because in about four seconds I am going to start talking to people I cannot see, and she is the only person I have ever heard do that.
+
+I do not know when she stopped.
+
+Somewhere between the roadblock and this room the batteries went, or the band went, or she did, and there was a night nobody thought to tune in and then a week of nights, and by the time I noticed the absence I could not tell you which night had been the last one. I have the day Ruth ran out of atenolol. I have the hour the Lyle house fell. I have the number of primes I got to in a septic tank. I do not have this.
+
+She never once told anybody how to stay alive. She read out the names of people from a town she never named and said what each of them had been good at, and then she said *that's all I have tonight,* and she was going to run out of people eventually, and I hope she didn't.
 
 I pressed the transmit button.
 
@@ -70,7 +78,7 @@ I told them the hardest thing last.
 
 "Stay calm. Stay small. Stay quiet. Write it down. Say the thing nobody in the room wants to hear, and then don't start enjoying it.
 
-"This is Nate Carver. I'm fifteen. I survived. Not because I was brave. Because I was slow, and scared, and I paid attention.
+"This is Nate Carver. I'm fifteen years old. I'm alive because I am slow and I scare easily and I write things down, and that is the entire qualification, and it is going to have to do.
 
 "I'll be here tomorrow. Same frequency. Same time.
 

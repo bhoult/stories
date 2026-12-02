@@ -76,7 +76,7 @@ And underneath all of that, in the place where I actually live, the machinery ra
 
 We made the trade.
 
-I could dress that up. Maria did the counting, and Maria is the one who says *know the cost*, and the cost was Ruth's blood pressure and Caleb's calories and twenty-five miles of highway with nothing in the carts. She kept the propranolol and the atenolol. She handed over the diazepam and most of the clonazepam. Twelve cans of beans, a bag of rice, a sleeve of jerky, a gallon of water.
+I could dress that up. Maria did the counting, and Maria is the one who says *know the cost*, and the cost was Ruth's blood pressure, Caleb's calories, twenty-five miles of highway with nothing in the carts. She kept the propranolol and the atenolol. She handed over the diazepam and most of the clonazepam. Twelve cans of beans, a bag of rice, a sleeve of jerky, a gallon of water.
 
 I stood there and let it happen and did not say a word, and I knew exactly what I was doing, and I did it anyway. Add it to the pile.
 
@@ -104,13 +104,13 @@ The distance between what I'd done and what Phil was doing was a matter of dosag
 
 I found the error later. Not there, standing in front of him, where it would have been worth something. Later.
 
-He lost eleven people in nine days and nobody in the four weeks since, and he had set those two numbers beside each other and drawn a line between them. But the world between those two numbers is not the same world. The Turned near him rooted. The density moved. The easy food ran out and the herding fell off with it. Phil had one group, no control, and half a dozen variables he could not hold still, and he had built a permanent regime on top of the difference.
+He lost eleven people in nine days and nobody in the four weeks since, and he had set those two numbers beside each other and drawn a line between them. But the world between those two numbers is not the same world. The density moved. The easy food ran out and the herding fell off with it. Phil had one group, no control, and half a dozen variables he could not hold still, and he had built a permanent regime on top of the difference.
 
 It would not have changed his mind. I have gone over that too, and it wouldn't; he had a chart and four weeks and a nephew who was breathing. But I could have said it. I didn't, and the reason I didn't is that he asked me in a way that assumed I would have nothing, and I obliged him.
 
 A quarter mile past the gas station, a farmhouse sat back from the highway behind a collapsing fence. The house was empty. Door open, curtains moving in the wind. But behind it, in a tilted coop with chicken wire peeling off the frame, something was alive and making sounds about it.
 
-Three hens. Brown, fat, furious. Surviving on gravel and weeds and whatever insects had the misfortune of crossing their path. They'd outlasted the apocalypse through the only strategy chickens know: being too dumb and too angry to die.
+Three hens. Brown, fat, furious. Surviving on gravel, on weeds, on whatever insects had the misfortune of crossing their path. They'd outlasted the apocalypse through the only strategy chickens know: being too dumb and too angry to die.
 
 Caleb heard them before anyone else. His head came up over the rim of the cart — he'd been riding in it since the gas station, legs dangling — and his face did something I hadn't seen since before the roadblock. Hope. The specific, dangerous hope of a seven-year-old who has lost something and is seeing it returned in a different shape.
 
@@ -140,7 +140,7 @@ Ruth took the towel out of the cart, the one Maria had lined it with, and draped
 
 Silence. Immediate, total. The chickens stopped moving, stopped squawking, stopped existing as a tactical problem. Three birds, convinced it was nighttime, tucked their heads and went to sleep in a shopping cart on Highway 71.
 
-"Chickens sleep when it's dark," Ruth said. Not unkindly. The voice of a woman who had grown up in rural Arkansas and had waited precisely long enough for the boy with the notebook to embarrass himself before intervening. "You don't need to sedate them. You need a towel."
+"Chickens sleep when it's dark," Ruth said, and not unkindly. The voice of a woman who had grown up in rural Arkansas and had waited precisely long enough for the boy with the notebook to embarrass himself before intervening. "You don't need to sedate them. You need a towel."
 
 Marcus made a sound. It might have been a cough.
 

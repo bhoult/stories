@@ -32,7 +32,7 @@ And then he asked whether I remembered what he'd said in the basement.
 
 I did.
 
-*I will not ask anyone in this room to end a life. Not mine. Not anyone's. If I turn. Restrain me. Pray over me. Wait. And if there is no change, then put me in God's hands outside this building and let Him decide what mercy looks like.*
+*I will not ask anyone in this room to end a life — not mine, not anyone's. If I turn. Restrain me. Pray over me. Wait. And if there is no change, then put me in God's hands outside this building and let Him decide what mercy looks like.*
 
 "That still stands," he said. "All of it. And son. You're going to have to be the one who says it out loud, because they won't. Ruth won't. Marcus will think it and swallow it. You're the only one in this building who says the thing nobody wants to hear."
 
@@ -60,7 +60,7 @@ Nobody said anything about that. Everybody in the room knew what it meant and no
 
 Nobody answered.
 
-"A cardiac event is a catecholamine event. Adrenaline, noradrenaline, cortisol, all of it, dumped at once, and it will keep dumping until his heart stops. He is going to cross the threshold before he dies. He knew that. He told me on Thursday, and he told all of us in a church basement on Day Twelve, and what he asked for was restraint."
+"A cardiac event is a sympathetic event. Adrenaline and noradrenaline, dumped at once, heart rate climbing, everything downstream of it climbing with it, and it will keep climbing until his heart stops. He is going to cross the threshold before he dies. He knew that. He told me on Thursday, and he told all of us in a church basement on Day Twelve, and what he asked for was restraint."
 
 Ruth said, "No."
 
@@ -96,7 +96,7 @@ It took two hours and ten minutes.
 
 The heart rate went to one hundred and forty and stayed there. I watched the number on that stupid pink display and I did the only thing I know how to do, which was count, and Jim went past every threshold I had ever written in the notebook and he did not turn.
 
-I don't know how to write down what that was like. I had a model. My model said three hundred picograms per milliliter sustained for two minutes, and Jim was four hours past any reasonable version of that, and the model did not describe what was in front of me.
+I don't know how to write down what that was like. I had a model. Moss had told me nine days earlier that it was a sketch and not a law and that the two people who most obviously broke it were in the room with us. My sketch said three hundred picograms per millilitre sustained for two minutes, and Jim was four hours past any reasonable version of that, and the model did not describe what was in front of me.
 
 Moss said afterward that it was the beta-blockade. She said it flatly, the way she says everything, and then she was quiet for a second and said, "Probably," which from her is an enormous concession.
 
@@ -126,7 +126,7 @@ I did not pray. Jim knew I didn't. He never once asked me to and he never once m
 
 Almost none of it was about himself.
 
-He prayed for Ruth, that the next part would be lighter than she was expecting. He prayed for Dale's hands and for Maria's arithmetic and for Marcus, by name, and for a nine-year-old girl in Tulsa he had never met — *and if she is there, Lord, let her be there* — and Marcus put his hand flat on the door frame and left it there.
+He prayed for Marcus, by name, and then for a nine-year-old girl in Tulsa he had never met — *and if she is there, Lord, let her be there* — and Marcus put his hand flat on the door frame and left it there.
 
 He prayed for Caleb, who was holding two of his fingers. He asked that the boy be allowed to be a child for some part of what was coming, and that whatever he had already seen be set down somewhere he could not reach it, and that somebody teach him what a father would have taught him. He did not say who. Everyone in that room heard the assignment.
 
@@ -138,7 +138,11 @@ And then he prayed for me, out loud, in front of all of them, and he did not sof
 
 "Lord, this boy has done a thing that is going to be on him the rest of his life. He did it with his eyes open. He worked it out on a hillside and he carried it out and he has not once tried to tell me it was clean." He had to stop for breath in the middle of it and he came back and kept going in the same voice. "I'm not going to ask You to tell him he was right, because he won't hear it from You any more than he'd hear it from me. I'm asking You to carry the part of it he can't. He is fifteen years old and he is going to have to do it again. Be with him when he does. And Lord. Don't let him get good at it."
 
-There was a long silence in that room and it was not a comfortable one and nobody moved to end it.
+There was a long silence in that room. It was not a comfortable one. Nobody moved to end it.
+
+Then he started another one. He got as far as *and for* and stopped, and his mouth kept working for a second without anything coming out of it, and then he was breathing and not speaking.
+
+I do not know who that one was going to be for. I have a list of who was in the room and who was not and I have gone through it more times than is reasonable. Ruth thinks it was for his wife. Ruth may be right. It is the only part of that afternoon I would change, and what I would change is not the outcome — he was going to die in that room either way — it is that I would like to know the name.
 
 Then he said, "And forgive me. I sat on a hillside two hundred yards off and I prayed for the dead while other men did the thing that saved my life, and I have let myself believe those were two different acts." A pause. "They were not two different acts. They were never two different acts. I walked up that road on the ground they cleared for me."
 
@@ -172,7 +176,7 @@ He said "Eleanor" once, twice, and then a third time in a completely different v
 
 Then, to the room, or to whatever was past the room:
 
-"It's going to come back. Not for us. Somebody's going to plant something and somebody's going to eat it and there'll be a fool arguing about a fence line inside of ten years." His eyes were closed by then. "Put that in the notebook. Not as a comfort. As a *forecast*."
+"It's going to come back, and not for us. Somebody's going to plant something and somebody's going to eat it and there'll be a fool arguing about a fence line inside of ten years." His eyes were closed by then. "Put that in the notebook. Not as a comfort. As a *forecast*."
 
 Near the end he said my name.
 

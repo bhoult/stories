@@ -27,7 +27,7 @@ Marcus knelt over it with a carpenter's pencil, tracing routes. I knelt across f
 
 "No vehicles," Sienna said. She'd heard Marcus's argument before, in the basement, but she repeated it for the room. "A car engine is the loudest thing in a silent world. Start a truck and every Turned in a half-mile knows where you are."
 
-"Could we push a vehicle?" Dale asked. He was standing by the stairs, empty-handed. He'd left the knife and wood with Caleb. His hands kept flexing.
+"Could we push a vehicle? Roll it, I mean. No engine." Dale was standing by the stairs, empty-handed. He'd left the knife and the wood with Caleb, and his hands kept flexing on nothing. "A person can push a car a long way if he's got a reason."
 
 "Downhill, maybe, for short stretches. But the terrain between here and Fayetteville doesn't do 'short downhill stretches.' It does ravines and ridgelines and creek crossings that would stop a tank." Marcus traced a line on the map, north from our position, into the contour cluster. "The Ozark Highlands Trail."
 
@@ -45,7 +45,7 @@ I looked at the map. The contour lines in the Boston Mountains were dense. Tight
 
 "It solves three problems," I said. "Population density. Zero in the forest. Terrain advantage: the Turned's coordination is optimized for open ground and built environments. Dense forest with ravines disrupts the signal. And navigation: the trail is blazed. White aluminum markers on trees. We don't need a GPS. We need eyes."
 
-"And it creates three problems," Marcus said. He wasn't arguing against it, only completing the analysis. "Physical difficulty: the OHT gains and loses thousands of feet of elevation. Ruth can barely do a flat mile. Caleb is seven. You —"
+"Creates three problems, though," Marcus said. He wasn't arguing against it. He was finishing the load-out in his head the way he'd done it for twenty years. "It goes up and down. The OHT gains and loses thousands of feet. Ruth can barely do a flat mile. Caleb is seven. You —"
 
 "Get winded on stairs. You've mentioned."
 
@@ -97,11 +97,11 @@ Not his. His rig was a tractor-trailer parked on a service road with a load of i
 
 "Atwoods is south of town," he said, tracing the route on the map we'd taped to the sanctuary wall. "Three miles down the highway. We drive there, we pull every Turned between here and the store toward the south end of town. By the time we leave tomorrow morning, the north side, our exit route, should be cleaner."
 
-It was the first time anyone had proposed using the engine noise as a weapon instead of a liability. The truck drew Turned. We'd known this since Day 1. But drawing them *away*, pulling them south toward the highway while the church sat north, that was Marcus thinking like a driver. You don't just haul a load. You read the road ahead.
+Fifty-eight days of treating the engine as the thing that would kill us and it took a truck driver about four seconds to turn it into a tool. You don't just haul a load. You read the road ahead.
 
-"We need everyone who can carry," Maria said, already working the logistics. "We can't haul everything in one truck run if we're parking at a distance. Everyone goes except Ruth, Jim, and Caleb."
+"Five," Maria said, before anyone had asked. "One truck run at that distance, parked that far out, is five people carrying. Everyone except Ruth, Jim and Caleb."
 
-Six of us went. Marcus drove. Maria rode shotgun with her list. Sienna, Dale, and I sat in the truck bed with the tailgate down. As the truck pulled onto Highway 21, I watched the Turned in the church parking lot, the half-dozen that had been orbiting our sanctuary for three weeks, pivot toward the sound. Head-turns. The slow gravitational drift. Then, as the truck moved south, they followed. Not fast. But south, toward the highway, away from the church. That was the point.
+Six of us went. Marcus drove. Maria rode shotgun with her list. Sienna, Dale, and I sat in the truck bed with the tailgate down. As the truck pulled onto Highway 21, I watched the Turned in the church parking lot, the half-dozen that had been orbiting our sanctuary for three weeks, pivot toward the sound. Head-turns. The slow gravitational drift. Then, as the truck moved south, they followed. South, toward the highway, away from the church.
 
 Marcus parked a quarter mile from Atwoods. Close enough to walk, far enough that the sound would draw Turned to the truck rather than the store. He left the engine running. He opened the glove box and found what a man like Leonard Fenn keeps in a glove box: a tire gauge, a church bulletin, and a Merle Haggard album. He put the CD in. Merle Haggard singing "Mama Tried" to an empty highway, the speakers buzzing, the engine idling underneath. A beacon of noise. Everything within a quarter mile would drift toward it.
 
@@ -111,15 +111,17 @@ Atwoods was a farm and ranch supply: the kind of place that sold feed corn and f
 
 "Walmart's picked clean," he'd said the night before. "Two weeks of panic buying and then the Turned moved in. Atwoods is different. People raided the food and the guns. Nobody thought to grab sleeping bags."
 
-He was right. The front windows were broken but the store was largely intact. The gun cases were empty, glass shattered, every rifle and shotgun gone in the first week. The ammunition shelves were bare. But the camping aisle was almost untouched. In the logic of panic, people had grabbed weapons and food and left behind the things that would actually keep them alive in the woods.
+He was right. Gun cases empty, glass shattered, ammunition shelves bare. The camping aisle was almost untouched.
 
-We moved fast. Maria had her list, written on the back of a church bulletin. Backpacks. Real hiking packs with internal frames and hip belts, not the canvas military surplus we'd been planning on. Eight of them, sized as close as we could manage. Sleeping bags rated to twenty degrees. Tarps. Lightweight, waterproof, the kind hunters used for ground blinds. Sleeping pads, the thin foam rolls that wouldn't do much but would keep you off the cold ground. Three two-person tents, which Maria argued about for a full minute — a tent is four pounds you carry up every ridge for the rest of your life — and then took anyway, because Ruth was seventy-two and Caleb was seven and Jim's color had been wrong for a week. A water filter and purification tablets. Two camp stoves and fuel canisters. A cooking pot and a skillet. Headlamps with extra batteries. Fire starters. First aid kits. Paracord. Duct tape.
+We moved fast. Maria had her list, written on the back of a church bulletin. Backpacks. Real hiking packs with internal frames and hip belts, not the canvas military surplus we'd been planning on. Eight of them, sized as close as we could manage. Sleeping bags rated to twenty degrees. Tarps. Lightweight, waterproof, the kind hunters used for ground blinds. Work boots, because Atwoods is a farm store and the boot wall was untouched — people had taken the food and the guns and left the thing that would actually carry them out of the county. Leather, steel shank, sized by trying them on in the aisle in the dark. We got five of the eight of us into something that fit. Sienna's feet are a women's eleven and there was nothing on that wall for her, and she said it did not matter and wore the canvas donation sneakers sixty miles, and I have thought about that more than she knows. Wool socks by the bag, for everyone, no sizing required. Carhartt jeans off a table, stiff as cardboard, in whatever waist we could find. Sleeping pads, the thin foam rolls that wouldn't do much but would keep you off the cold ground. Three two-person tents, which Maria argued about for a full minute — a tent is four pounds you carry up every ridge for the rest of your life — and then took anyway, because Ruth was seventy-two and Caleb was seven and Jim's color had been wrong for a week. A water filter and purification tablets. Two camp stoves and fuel canisters. A cooking pot and a skillet. Headlamps with extra batteries. Fire starters. First aid kits. Paracord. Duct tape.
 
-Marcus lingered in the hunting section. The gun cases were empty but the archery wall still had stock. Compound bows too complex for panicked looters to figure out, and three crossbows in their boxes. He took a crossbow, a case of bolts, and a sharpening kit. "Quieter than a gun," he said. "And bolts are reusable." He also grabbed hatchets — small ones, the kind you'd use to split kindling — and a hunting knife for everyone. Eight blades. We weren't going into the mountains unarmed.
+Marcus lingered in the hunting section. The gun cases were empty but the archery wall still had stock. Compound bows too complex for panicked looters to figure out, and three crossbows in their boxes. He took a crossbow, a case of bolts, and a sharpening kit. "Quieter than a gun," he said. "And bolts are reusable."
 
-In the camping food aisle, we loaded freeze-dried meals. Mountain House, Backpacker's Pantry: the kind of food that weighed nothing and lasted forever and tasted like salted cardboard and would keep you walking. We took everything on the shelf. We also took energy bars, trail mix, instant oatmeal, powdered drink mixes. Calories that were light enough to carry and dense enough to matter.
+Jim's shotgun stayed in the office closet. Nobody argued about it and nobody brought it up, and I have wondered since whether that was a decision the group made or one it avoided making. He left the shells on the desk beside it, which I think was his way of saying it was still a gun and it was still there and he was still not going to be the one who took it. He also grabbed hatchets — small ones, the kind you'd use to split kindling — and a hunting knife for everyone. Eight blades. We weren't going into the mountains unarmed.
 
-We loaded up. Six people carrying what we'd normally throw in a truck bed. Packs on our backs, sleeping bags under arms, the freeze-dried meals distributed between us in plastic bags. The crossbow across Marcus's shoulders. The hatchets clinking in Dale's pack. Three miles back to the church, on foot, loaded like mules.
+Freeze-dried meals off the shelf, every one of them, food that weighed nothing and lasted forever and tasted like salted cardboard and would keep you walking. Energy bars, oatmeal, powdered drink mixes.
+
+Then three miles back to the church on foot, loaded like mules.
 
 We could hear the truck before we saw it. Merle Haggard was still playing — "Silver Wings," now — but the sound was different, muffled, coming through bodies. The Turned had found it. A dozen of them, maybe fifteen, clustered around the truck in the slow gravitational drift, drawn to the engine and the music, standing in the road with their heads tilted toward the speakers. Some were touching the truck. Hands on the hood, on the fenders, the patient, purposeless contact of organisms drawn to vibration. The truck had done its job. It had pulled them south, away from the church, and now they stood around it like congregants at a service none of them understood.
 
@@ -145,23 +147,31 @@ The envelope was open now. The contents were a woman in blue scrubs who had said
 
 We walked. The hospital fell behind us. My hands were shaking on the pack straps: not the adrenaline shake, not the threshold shake, the grief shake, the one that comes from holding something sealed for twenty-three days and watching it crack open on a sidewalk at walking pace with fifty pounds of camping gear on your back.
 
-Nobody else had seen her. Marcus had. He walked beside me and said nothing, which was the right thing.
+Nobody else had seen her. Marcus had. He walked beside me for about a mile and then said, without turning his head:
+
+"You want to know the worst part of mine?"
+
+I didn't say anything.
+
+"It isn't that she's gone. I don't know that she's gone. It's that I've got a version in my head where she's fine and a version where she isn't, and I have to feed both of them every single morning or one of them wins." He shifted the pack. "Yours just got decided. I'm not going to stand here and tell you that's better. I've thought about it a lot and I don't know."
+
+That was the entire conversation. He never once looked at me during it, which is the only reason I could stand it.
 
 The shaking stopped. Something harder replaced the grief. Something dense, with edges. The grief was an open wound. This was the wound closing around a piece of metal.
 
 I was angry.
 
-Cold. Structural. The anger of a machine recalibrating. The organism had taken my mother. The organism operated through fear. Human fear, human biology, the panic response that turned hospitals into conversion factories and neighborhoods into herds. The organism hadn't chosen my mother specifically. It had built a system where a night-shift nurse in a hospital full of terrified patients had zero chance of survival. The system had worked exactly as designed, and my mother was standing in a parking lot with bare feet because she had been inside it when it activated.
+Cold. Structural. It hadn't chosen her. It had built a thing where a night-shift nurse in a room full of frightened people had no chance at all, and she left the house for it at a quarter to six on a Friday because she was always early.
 
 I wanted to burn the parking lot. I wanted to burn the hospital. I wanted to walk back there and. What? What would I do? Hit them? They were Turned. They didn't feel it. Scream at them? They'd smile. The anger had no target it could reach and no action it could take and it sat in my chest like a hot coal with nowhere to go.
 
-And underneath, something less rational, something I recognized as unfair even as I felt it. Anger at the Turned themselves. At the fifteen people standing in that parking lot who had been nurses and orderlies and patients and who had *let the fear take them.* I knew — I knew with the analytical part of my brain, the part that had read the textbook — that they hadn't chosen it. That the conversion mechanism was biological, involuntary, a cascade of neurochemical responses that no amount of willpower could override once the threshold was crossed. I knew this. The anger didn't care. The anger said: they panicked. They let the fear win. Their fear fed the cascade that took her. Their weakness killed my mother.
+And underneath, something less rational, something I recognized as unfair even as I felt it. Anger at the Turned themselves. At the fifteen people standing in that parking lot who had been nurses and orderlies and patients and who had *let the fear take them.* They hadn't chosen it. I knew that better than anybody alive and the anger did not care. The anger said: they panicked. They let the fear win. Their fear fed the cascade that took her. Their weakness killed my mother.
 
 It was not rational. It was not fair. I did not care.
 
 And deeper. Anger at myself. I'd known since Day 1. I'd done the math. Night shift, first night, a hospital. I'd known and I'd sealed it in an envelope and I'd sat in a church basement writing in a notebook while she stood in a parking lot with bare feet. I was too slow. Too comfortable. Too willing to sit at a window and calculate instead of act. If I'd been faster, if I'd been someone else entirely, would it have mattered? Probably not. The math said no. But the anger said *you didn't even try.*
 
-We walked the three miles back to the church. I carried two packs, mine and one of the extras, and the sleeping bags and the hatchets and the weight of what I'd seen. None of it was as heavy as it should have been. The anger was doing something unexpected. It was making the weight lighter. Every step, the anger lifted with me. Not grief. Grief makes you heavy. Anger makes you fast. I noticed this, the way the anger functioned as fuel.
+We walked the three miles back to the church. I carried two packs, mine and one of the extras, and the sleeping bags, the hatchets, the weight of what I'd seen. None of it was as heavy as it should have been. The anger was doing something unexpected. It was making the weight lighter. Every step, the anger lifted with me. Not grief. Grief makes you heavy. Anger makes you fast.
 
 I didn't tell anyone what I'd seen or felt. Grief I could have shared. Grief has a script, people know what to say. But this anger had no script. I carried it the way I carried everything: sealed, sorted, filed.
 
@@ -169,7 +179,7 @@ I didn't tell anyone what I'd seen or felt. Grief I could have shared. Grief has
 
 Maria took command of the packing.
 
-In twenty-two days she'd turned the church's pantry from a disorganized food bank closet into a precision logistics operation. Now she applied the same ruthless accounting to the Atwoods haul. She laid everything out on the sanctuary floor — eight packs, eight sleeping bags, the tarps, the pads, the stoves, the food, the blades — and counted and weighed and organized. Every ounce miscalculated had a human cost.
+She laid everything out on the sanctuary floor — eight packs, eight sleeping bags, the tarps, the pads, the stoves, the food, the blades — and counted and weighed and organized. Every ounce miscalculated had a human cost.
 
 Calories per person per day: 1,800 minimum, 2,400 for the walking pace we'd need. Weight per person: fifteen pounds maximum for Jim and Ruth, twenty for Marcus and Sienna, ten for Caleb, who would carry nothing because he was seven and would need to be carried himself when the trail got steep.
 
@@ -181,15 +191,15 @@ I would carry twenty-five. Maria decided this without consulting me.
 
 "Then improve your cardio. You have two days." She handed me a pack: one of the Atwoods hiking packs, green, with a frame that dug into my lower back before I'd even loaded it. "Start walking laps around the church yard. Now."
 
-I walked laps. Sienna walked with me. We walked in loops around the church, the gravel crunching under our shoes — the truck had drawn most of the Turned south, but a few had drifted back, two or three in the parking lot tracking us with their slow head-turns — and we walked and walked and Sienna set the pace and I matched it and my lungs burned and my legs ached and she didn't slow down and I didn't ask her to because asking would have meant admitting I couldn't keep up and admitting I couldn't keep up would have meant — well. I didn't want to admit it. Not to her.
+I walked laps. Sienna walked with me. We walked in loops around the church, the gravel crunching under our shoes — the truck had drawn most of the Turned south, but a few had drifted back, two or three in the parking lot tracking us with their slow head-turns — and we walked and walked and Sienna set the pace and I matched it and my lungs burned and my legs ached and she didn't slow down and I didn't ask her to because asking would have meant admitting I couldn't keep up and admitting I couldn't keep up would have meant — well. I didn't want to admit it to her.
 
 Sienna thought I was sulking. I could feel it in the way she kept glancing at me: the sidelong assessment, the small frown, the expression of a girl who'd seen me retreat into my own head before and was calibrating whether to push or wait. She'd seen the version of me that withdrew. The quiet, passive version that sat at a window and watched. She was looking at me and seeing that version, the one she'd spent three weeks learning to identify.
 
 She was wrong. I wasn't withdrawing. I was burning. The anger from the hospital parking lot was still in my chest, hot and dense, and the walking wasn't making it smaller: the walking was feeding it, because the walking hurt, and the pain felt earned. My lungs burning and my legs aching and the Turned in the parking lot tracking us with their slow head-turns, the smiles, always the smiles, and every smile was the smile in the hospital parking lot, the one on my mother's face, and the anger flared at each one like a match touched to gasoline.
 
-On the sixth lap, the impulse to stop hit me like a wall. Not pain. Laziness. The specific, philosophical laziness that says *this is enough, you've proven the point, sit down.* The belief that the world owed me the right to quit when I was tired. I recognized it like my own handwriting. Familiar, personal, mine. I'd been carrying this particular lie my whole life, the one that said effort had a reasonable limit and I'd reached it and anything beyond was someone else's job. In the old world, that lie had cost me grades and friendships and the respect of people who'd tried to push me. In this world, it would cost me my legs on day three of the trail and everyone else's survival along with them.
+On the sixth lap, the impulse to stop hit me like a wall. Not pain. Laziness. The specific, philosophical laziness that says *this is enough, you've proven the point, sit down.* The belief that the world owed me the right to quit when I was tired. I recognized it like my own handwriting. Familiar, personal, mine. I'd been carrying this particular lie my whole life, the one that said effort had a reasonable limit and I'd reached it and anything beyond was someone else's job. In the old world, that lie had cost me grades, friendships, the respect of people who'd tried to push me. In this world, it would cost me my legs on day three of the trail and everyone else's survival along with them.
 
-I didn't stop. Not because I overcame the laziness, not because Sienna was watching, because the anger wouldn't let me. The anger said: *you don't get to stop. You sat at a window. You sat in a church basement. You sat while she stood in a parking lot with bare feet. You don't get to sit anymore.* The pain in my legs was something I owed. The burning in my lungs was a debt. Mercy for myself was the same weakness that had kept me at the window on Day 1, and mercy for myself was over.
+I didn't stop. Not because I overcame anything. Because the anger wouldn't let me. The anger said: *you don't get to stop. You sat at a window. You sat in a church basement. You sat while she stood in a parking lot with bare feet. You don't get to sit anymore.* The pain in my legs was something I owed. The burning in my lungs was a debt. Mercy for myself was the same weakness that had kept me at the window on Day 1, and mercy for myself was over.
 
 "You're doing fine," she said, on the fourth lap.
 
@@ -215,7 +225,7 @@ I didn't say anything.
 
 "I did do what I could."
 
-"No. You did everything you were *comfortable* doing. You walked over there once, said your piece, and walked back. When he didn't listen, you filed it under 'not my problem' because you'd already decided you weren't the kind of person who could make someone listen. You decided that before you walked over there. You decided it before you decided to go. You decided it on Day One, when you sat at your window and watched Lisa Anderson get taken and said 'I'm fifteen and I weigh a hundred and eighty pounds' like those numbers were a verdict instead of a starting point."
+"No. You did everything you were *comfortable* doing. You walked over there once, said your piece, and walked back. When he didn't listen, you filed it under 'not my problem' because you'd already decided you weren't the kind of person who could make someone listen. You decided that before you walked over there. You decided it before you decided to go. You decided it on Day One, when you sat at your window and watched Lisa Anderson get taken and said 'I'm fifteen and I weigh a hundred and ninety-five pounds' like those numbers were a verdict instead of a starting point."
 
 I stopped walking. She stopped with me.
 
@@ -229,17 +239,13 @@ I stopped walking. She stopped with me.
 
 The Turned in the parking lot swayed. A bird — an actual bird, a real one, alive — crossed the parking lot and landed on the church sign. We stood in the gravel and my lungs burned and my legs ached and the thing Sienna had just said was sitting in my chest like a stone, heavy and cold and true.
 
-But true in a way she didn't intend. She meant: *be brave. Try harder. Take responsibility.* She was talking to the passive boy who watched from windows and decided the odds weren't worth it. She was right about that boy. But the boy standing next to her was holding an anger she couldn't see, and her words were landing in it like stones in a furnace.
-
-*You did everything you were comfortable doing.* Yes. Stop being weak. Stop flinching. The Turned want to eat you, and what was human in them is gone, and mercy is the comfortable lie, and the comfortable lie will get you killed.
-
-*You sat at your window and watched Lisa Anderson get taken.* Yes. I sat. I calculated. I was too slow, too soft, too willing to be comfortable while the world burned. I deserved the pain in my legs and the burning in my lungs and the chafing and the exhaustion because the pain was what I'd earned by being the version of myself that sat and watched.
+But true in a way she didn't intend.
 
 She didn't know what she was feeding. She thought she was lighting a fire under a passive kid. She was pouring accelerant on a blaze she couldn't see.
 
 "The old world could afford what you're doing," she said, quieter now. "The comfortable lies. The *I'm not that kind of person* excuse. The old world had margins. Room for people to hide inside their own limitations and still survive. This world consumes people who don't adapt. You know this. You wrote it in the notebook. You just haven't applied it to yourself."
 
-*This world consumes people who don't adapt.* The Turned in the parking lot, smiling. The fifteen people in the hospital parking lot, smiling. My mother. They hadn't adapted. They'd panicked, let the fear take them, and the world had consumed them. Sienna meant something humane by "adapt." She meant: grow, push yourself, become who you need to be. But the anger heard something else. The anger heard: *what was human is gone. The ones who couldn't adapt are gone. Mercy is what the old world could afford. This world can't.*
+Sienna meant something humane by *adapt.* She meant grow, push yourself, become who you need to be. The anger heard: *mercy is what the old world could afford.*
 
 I started walking again. She walked with me. The next lap was faster. The pace was punishment and the punishment was fuel and the fuel made me faster and the faster I walked the more my legs burned and the more my legs burned the less I thought about the parking lot and the less I thought about the parking lot the angrier I got that the only way to stop thinking about it was pain.
 
@@ -259,7 +265,7 @@ Ruth said, "The trail doesn't need flattening. I need better knees."
 
 Jim said, "I'll pray for those too."
 
-Marcus and Dale made a second run: the bike shop on Main Street. They came back with seven bicycles, two of them electric with charges that Marcus estimated at fifteen to twenty miles. Ruth and Jim got the e-bikes. The plan was simple: ride twenty miles to the OHT trailhead on Forest Service Road 1003, leave the bikes, start walking. Twenty miles of road we wouldn't have to hike. Twenty miles of pavement before the real suffering began.
+Marcus and Dale made a second run to the bike shop on Main Street and came back with seven bicycles, two of them electric. Ruth and Jim got the e-bikes. Twenty miles of pavement to the trailhead that we would not have to walk.
 
 During the packing, Marcus brought up the chickens. Not the leaving-them-behind part. The other part.
 
@@ -273,9 +279,9 @@ Nobody mentioned it again.
 
 Later, Caleb tugged on Marcus's sleeve. "What about Triceratops and Steggy and Rex?"
 
-Marcus looked at me. I looked at the floor. The chickens couldn't come. We were biking to the trailhead, then hiking sixty miles of mountain trail with packs that already weighed more than Caleb did. There was no version of the plan that included three hens.
+Marcus looked at me. I looked at the floor. The chickens couldn't come. We were biking to the trailhead, then hiking sixty miles of mountain trail with packs that Maria had already cut twice. There was no version of the plan that included three hens.
 
-"They'll be okay here," Marcus said. "Plenty of bugs in that yard. They got along fine before us."
+"They'll do all right here," Marcus said. "Plenty of bugs in that yard. Reckon they got along fine before us."
 
 Caleb was quiet. Not the loud, protesting quiet of a child who might argue: the still quiet of a child who had learned in the past two weeks that "we can't" was the answer to most questions now, and that the things you loved were the things you left behind, and that arguing didn't change this.
 
@@ -295,19 +301,19 @@ I looked at him. "You've never met Dr. Moss."
 
 He was probably right. The brain does that. Takes scattered data and assembles it into narratives during sleep. It didn't mean anything. Except that Jim had described a woman at a desk correcting printouts, and when we reached the university two and a half weeks later, Dr. Moss's desk was covered in exactly the printouts he'd described, and she did have kind eyes, and she did say something about the math being close, and Jim looked at me when she said it and said nothing, and I said nothing, and neither of us needed to.
 
-Marcus packed both radios and the gel battery for the big one, and left his spare boots behind to make the weight. He'd been listening every evening, catching fragments of Moss's broadcasts, confirming she was still there, still transmitting, still offering what she had. The last fragment, caught the night before: "— the frequency emitter has a range of approximately eighty meters. Within that radius, the Turned's collective coordination is disrupted. They become individuals again. Disoriented. Passive. The emitter buys time. It is not a solution. But time is what —" Static.
+Marcus packed both radios and the gel battery for the big one, and left his spare boots behind to make the weight. He'd caught a fragment the night before: *"— the emitter has a range of approximately eighty metres. Within that radius the collective coordination is disrupted. It buys time. It is not a solution. But time is what —"* Static.
 
-Eighty meters. A circle of safety in a world that had none. It was waiting for us on the other side of the mountains, and all we had to do was walk sixty miles of trail and another thirty-five of highway through the most rugged terrain in the state at the pace of a seventy-two-year-old woman without anyone's heart rate crossing a line that none of us could see.
+Eighty metres. A circle of safety on the far side of ninety-five miles, at the pace of a seventy-two-year-old woman, with nobody's heart rate crossing a line none of us could see.
 
-That last night Jim held a real service: not the brief candle-and-psalm services he'd been doing on Wednesdays. Hymns. A reading from Ecclesiastes. A silence at the end that lasted so long I thought he'd forgotten what came next, and then I realized the silence *was* what came next, and that the silence was the sermon.
+The silence at the end of it lasted so long I thought he had forgotten what came next, and then I understood that the silence was what came next, and that the silence was the sermon.
 
 Afterward, nobody went to bed. We sat in the basement and talked about things that had nothing to do with tomorrow. Ruth described her first year of teaching: the room she was given, the chalk that was always the wrong color, the principal who called her "dear" until she told him to stop. Marcus talked about Ava's birthday party and the purple frosting and how she'd insisted on a theme of "dogs in space" and he'd built her a cardboard rocket ship with a stuffed beagle inside. Maria said the filing system at the law firm was the only beautiful thing she'd ever created, and the way she said "beautiful" — serious, without irony — made everyone go quiet for a moment because she meant it.
 
-Dale gave Sienna the cardinal he'd carved. She turned it in her hands, feeling the feathers he'd cut into the wood, and said, "My mom has a cardinal that comes to our feeder every morning," and Dale said, "I know. You told me," and I didn't know when she'd told him that, which meant there were conversations happening in this basement that I wasn't part of, which meant the group had grown its own connective tissue without me organizing it, and that was the best thing I'd learned in three weeks.
+Dale gave Sienna the cardinal he'd carved. She turned it in her hands, feeling the feathers he'd cut into the wood, and said, "My mom has a cardinal that comes to our feeder every morning," and Dale said, "I know. You told me," and I didn't know when she'd told him that, which meant there were conversations happening in this basement that I wasn't part of, which meant the group had grown its own connective tissue without me organizing it.
 
 Sienna and I ended up on the stairs, which was our spot when we needed to talk without an audience. She had her knees pulled up, her chin resting on them. I sat one step below because the stairs were narrow and proximity required negotiation.
 
-She knew. I could feel it: the silence between us had changed. Before, her silences were tactical, the pauses of a girl choosing her next challenge. This one was careful. She was sitting next to a thing she'd been told not to touch.
+She knew. She was sitting next to a thing she had been told not to touch.
 
 She didn't mention my mother. She didn't ask if I was okay. She said:
 
@@ -323,7 +329,7 @@ She didn't mention my mother. She didn't ask if I was okay. She said:
 
 "Deal."
 
-She went to the basement. I sat on the stairs for a while longer, listening to the sounds of people settling. Blankets rustling, whispered goodnights, the small coughs and sighs that mean a room full of humans is transitioning from awake to asleep. These were the sounds of my congregation, and I use that word deliberately because Jim would understand it and because it's the right one.
+She went to the basement. I sat on the stairs a while longer, listening to blankets rustling, whispered goodnights, the small coughs of a room full of people going to sleep. My congregation. I use the word on purpose.
 
 I sat in the steeple one last time. The parking lot, the road, the trailer park across Highway 21. My trailer was still there. Lot 7, the one with the dented mailbox and the propane tank I'd knocked with my hip on the night of my first mistake. Somewhere inside it, on a shelf above the washer-dryer, *Brunner & Suddarth's Medical-Surgical Nursing* sat where I'd left it, open to the chapter on the autonomic nervous system, the passage about cognitive dissonance circled in pencil.
 
@@ -339,6 +345,6 @@ Tomorrow we walked.
 
 *I saw my mother today. She was standing in the hospital parking lot in her blue scrubs. She was smiling. The organism's smile, not hers. I am not going to write about this yet. I am going to carry it the way I carry everything. In the part of my brain that processes data without feeling it. The data is: she is gone. The feeling is: I can't.*
 
-*There is something else. Not grief. Something with edges. I expected sadness and I got that, but underneath the sadness is something harder, something that does not sit still the way grief sits still. I am not going to write about that either. Not yet. It is useful in a way that frightens me.*
+*There is something else. Not grief. Something with edges. I expected sadness and I got that, but underneath the sadness is something harder, something that does not sit still the way grief sits still. I am not going to write about that either, yet. It is useful in a way that frightens me.*
 
 *I am terrified. My resting heart rate is 78. The gap between those two facts is the only thing keeping me alive.*

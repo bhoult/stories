@@ -12,7 +12,7 @@ That is all I will ever say about this. What happened is not for a journal or a 
 
 We walked back at dusk. I don't remember the walk. I remember her hand on my elbow — once, brief, guiding me around a root — and I remember the group's faces when we emerged from the tree line. Marcus's face. Dale's face. Jim's face. I did not look at any of them. I could not look at anyone. Nothing was running. The analytical brain was offline. Whatever remained was something older and simpler: a body that could walk and a pair of eyes that could see and a mouth that would not open.
 
-I did not speak. Not that evening, not that night. They built a fire and I sat apart from it. Someone brought me water and I didn't drink it. Someone brought me food and I didn't eat it. Caleb brought me the wooden beagle and put it in my lap and went back to Marcus without a word and the beagle sat there on my thigh, small and wooden and carved by steady hands, and I did not pick it up and I did not put it down.
+I did not speak. Not that evening, not that night. They built a fire and I sat apart from it. Someone brought me water and I didn't drink it. Someone brought me food and I didn't eat it. Caleb brought me the wooden beagle and put it in my lap and went back to Marcus without a word and the beagle sat there on my thigh, small and wooden, carved by steady hands, and I did not pick it up and I did not put it down.
 
 They let me be. There was nothing else to do.
 
@@ -20,7 +20,7 @@ They let me be. There was nothing else to do.
 
 The next morning I was functional. Not repaired. Functional. Something had restarted in the night, the way a generator restarts when the fuel line clears. I ate. I drank. I packed. I walked.
 
-Nobody mentioned it. Nobody asked. The silence around what had happened on the hillside was complete and permanent: a thing witnessed that did not need words because the words would have been smaller than the thing. Sienna walked near me but not beside me. She did not bring it up. She would never bring it up. We would never talk about it.
+Nobody mentioned it. Nobody asked. Sienna walked near me but not beside me. She did not bring it up. She never brought it up.
 
 Some things survive by being buried. This was one of them.
 
@@ -40,17 +40,29 @@ I passed her. I didn't look away. I looked at her directly, completely, recordin
 
 Caleb was on Marcus's back, face buried in Marcus's shoulder. Marcus was talking to him: a low, steady murmur about nothing, about truck stops, about what kind of ice cream was best, keeping the boy's world small and warm while he picked the path through the wire and the blood, keeping Caleb's face turned away from the worst of it, which was all of it.
 
-Jim walked last. He walked through the blood with his head bowed and his lips moving and he was praying. For the dead, for the Turned, for the people who had been people before they were meat on wire. I watched him and I understood that Jim's prayer and my math had arrived at the same event from different directions, and that the event was the same regardless of which road you took to get there, and that the difference between us was not in the outcome but in what we carried afterward.
-
-Jim would carry the prayer. I would carry the woman in the wire.
+Jim walked last. He walked through the blood with his head bowed and his lips moving and he was praying. For the dead, for the Turned, for the people who had been people before they were meat on wire. Jim would carry the prayer. I would carry the woman in the wire.
 
 That night, camped in a pulloff a mile north of the roadblock, I wrote by flashlight. The fire was too far from where I was sitting, and I was sitting apart because I didn't want to be near people and I didn't want to be alone. I'd washed the blood off my shoes in a creek but the smell was still there. In my clothes, in my hair, in the skin of my hands where the wire had cut me. The cuts on my palms were shallow but they stung and I didn't bandage them because the stinging felt correct.
 
-This was the first thing I'd written since the hillside. Something had been offline for most of a day: the breakdown, the woods, the silence, the walk through the blood. Now it was back, and the first thing the machinery did with its restored capacity was try to process what had happened by writing it down, because that's what the machinery does, because I am the machinery and the machinery is me and the writing is the only tool I have that works on the things that break me.
+This was the first thing I'd tried to write since the hillside. Something had been offline for most of a day — the breakdown, the woods, the silence, the walk through the blood — and that night it came back far enough to hold a pen and not one inch further.
 
 **JOURNAL ENTRY #15:**
 
-*We killed approximately three hundred people yesterday. I say "approximately" because I lost count when the second wave came out of the woods. I say "people" because I don't know what else to call them. I say "we" because it was my idea.*
+*We killed approximately three hundred people yesterday.*
+
+*Approximately because I lost count when the second wave came out of the woods. People because I don't know what else to*
+
+*It was my idea.*
+
+*I can't do this tonight. I'm going to*
+
+---
+
+That is the whole of what I wrote that night. Four lines by flashlight in a pulloff and I could not get to the end of two of them.
+
+The rest of the entry I wrote three weeks later in a dormitory room with the lights on, and I am leaving both halves in, and I am marking where one stops and the other starts. Everywhere else in this book I have not marked the seams. Here I am going to, because these pages are going into a manual for people I will never meet, and somebody reading it at two in the morning in a stockroom somewhere needs to be able to tell the difference between what a person can put down on the night and what a person can put down after.
+
+**JOURNAL ENTRY #15, continued. Written Day 44.**
 
 *I planned for a hundred and thirty. I planned it with math and with a hunting technique I'd read about on Wikipedia at two in the morning three years ago when I should have been sleeping. The Eskimo wolf knife. I taught myself how Eskimo hunters kill wolves and I applied it to human beings and the application worked and then kept working after I wanted it to stop.*
 

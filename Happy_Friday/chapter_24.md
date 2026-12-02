@@ -4,11 +4,11 @@ Day 39, afternoon, the town six miles behind us. The highway was flat and empty 
 
 The mountains were behind us. The trail was behind us. The roadblock was behind us: the razor wire and the three hundred people I'd killed by borrowing a wolf-hunting technique. The fortified group was behind us. Nine people in a gas station who wouldn't leave. All of it was behind us and we'd carry it for the rest of our lives.
 
-Highway 71 stretched north in a straight line, flat, featureless, the kind of road that gives the mind nothing to hold onto. No switchbacks. No creek crossings. No rocks to navigate or hills to climb. Just asphalt and sky and the rattle of shopping cart wheels and a steady rhythm of walking that required no thought. When the machinery has nothing to process, it idles. When it idles, the things it's been holding back seep through.
+Highway 71 stretched north in a straight line, flat, featureless, the kind of road that gives the mind nothing to hold onto. No switchbacks. No creek crossings. No rocks to navigate or hills to climb. Just asphalt and sky, the rattle of shopping cart wheels and a steady rhythm of walking that required no thought. When the machinery has nothing to process, it idles. When it idles, the things it's been holding back seep through.
 
 I was tired. Not the productive tiredness of trail days. This was cumulative. Built in layers like sediment: weeks of insufficient food on top of blisters that had healed and re-opened and healed again on top of a month of sleeping on the ground on top of three hundred people shredded on razor wire on top of everything else. Everything else being: a woman in blue scrubs in a hospital parking lot in Clarksville, standing with bare feet and nothing behind her eyes. My mother. I'd opened that sealed envelope standing in an insurance office parking lot with fifty pounds of camping gear on my back, and had been carrying it open ever since. Visible, unbearable, following me through sixty miles of trail and thirty miles of highway like a weight heavier than the pack.
 
-I have gone back through all of this and I do not think about my father once. Not on any page. He is alive somewhere or he is standing in a lot somewhere and in six weeks I did not spend a minute on it. I noticed that a long time afterward and waited to feel something about it and did not. He left when I was ten and my mother took her name back and stumbled over it on her own voicemail for four years, and the arithmetic on that was finished before any of this started, and I am not going to run it again here.
+I have gone back through all of this and I do not think about my father once, on any page. He is alive somewhere or he is standing in a lot somewhere and in six weeks I did not spend a minute on it. I noticed that a long time afterward and waited to feel something about it and did not. He left when I was ten and my mother took her name back and stumbled over it on her own voicemail for four years, and the arithmetic on that was finished before any of this started, and I am not going to run it again here.
 
 The analytical part of me had been carrying it, taking the unbearable thing and converting it into data, filing it, processing it into something manageable. Running nonstop since Clarksville. Since I saw her face and Marcus put his hand on my shoulder and said *keep moving*, and my legs kept moving, and the words were data and the container held.
 
@@ -20,7 +20,9 @@ Not dramatically. Just a quiet failure, like a generator running out of fuel. On
 
 I stopped on the highway. The group moved on for a few steps. Sienna noticed first. She always noticed first.
 
-I was standing on the asphalt and I was not moving because there was nowhere to move to. Every direction was away from her. The distance that mattered was temporal, irreversible. Between a kitchen where she poured coffee and a parking lot where she stood with bare feet. No amount of walking would close it.
+I was standing on the asphalt and not moving, because there was nowhere to move to. Every direction was away from her.
+
+Between a kitchen where she poured coffee and a parking lot where she stood with bare feet. No amount of walking was going to close it.
 
 "Nate," Sienna said.
 
@@ -30,7 +32,7 @@ I didn't say anything. The highway said it for me, stretching in both directions
 
 Sienna took my hand.
 
-She had never done this before. In five weeks of proximity and argument and whatever we were becoming, she had touched my elbow twice and my arm once, each time brief and functional. This was different. Her fingers between my fingers. Her grip firm and warm. She was holding me in the world by the specific physical fact of her hand.
+She had never done this before. In five weeks of proximity, of argument, of whatever we were becoming, she had touched my elbow twice and my arm once, each time brief and functional. This was different. Her fingers between my fingers. Her grip firm and warm. She was holding me in the world by the specific physical fact of her hand.
 
 We stood there. On the highway. Five minutes or five hours.
 
@@ -38,7 +40,7 @@ Then we walked on. Because walking was the only verb left.
 
 ---
 
-I didn't write in the journal that night. I sat by the fire at the roadside camp and said nothing and ate nothing and everyone left me alone because they understood. Caleb brought me the wooden beagle and put it in my lap without a word and went back to Marcus's side.
+I didn't write in the journal that night. I sat by the fire at the roadside camp, said nothing, ate nothing. Everyone left me alone because they understood. Caleb brought me the wooden beagle and put it in my lap without a word and went back to Marcus's side.
 
 Two days later I opened the notebook.
 

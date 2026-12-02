@@ -16,7 +16,7 @@ Jim came through with Caleb. Caleb sat beside me and leaned against my arm and s
 
 What Caleb doesn't know is that he cries in his sleep. Every night. Small, hitching sounds. He never remembers in the morning. Jim holds him through it, one hand on Caleb's back, not waking him, because waking him would mean explaining and explaining would mean making it real. The mercy, for now, is that Caleb's grief lives only in his sleep where he can't see it. None of us mention it. We lie in our sleeping bags and listen to a seven-year-old cry for parents he hasn't talked about since Week Two and we say nothing.
 
-These are the moments that don't make the journal entries. The tea. The rock. The sound of Ruth turning pages. They happened between the crises the way grass grows between stones. The version of this story that only contains fear and strategy and running is not the true version. The true version has chamomile tea in it. The true version has a seven-year-old showing you a rock.
+These are the moments that don't make the journal entries. The tea. The rock. The sound of Ruth turning pages.
 
 Dale was sitting across from me at the fire, carving. The turtle was nearly finished: the hexagonal plates of the shell emerging with clean, precise strokes. His hands were steady. They'd been steady for days now, the withdrawal broken back around the tenth day on the trail, but I was only now seeing it properly because I'd been inside my own weather system and had stopped noticing anything outside it.
 
@@ -56,7 +56,7 @@ Jim, sitting with Caleb on the guardrail: "Dale, that's the best sermon I've eve
 
 "That's also what faith is."
 
-Dale looked at Jim. Two men who had spent their lives in folding chairs — one in church basements, one in meeting rooms — who had arrived at the same discipline from opposite directions. The practice was the same. The names were different.
+Dale looked at Jim for a while. Two men who had spent their lives in folding chairs.
 
 "Yeah," Dale said. "I guess it is."
 
@@ -84,7 +84,7 @@ Dale looked at Jim. Two men who had spent their lives in folding chairs — one 
 
 ---
 
-After the stop, Dale walked near the front, pushing one of the shopping carts. His pace was steady: the walk of a man who had come through the worst of it and was standing on the other side. The road descended through the last of the switchbacks toward the broad plateau where Fayetteville sat. Maria walked behind him, and I noticed that she wasn't walking behind him to support him. He was setting the pace and she was following it. The dynamic between them had shifted from "managing the addict" to "walking with the man," and neither of them acknowledged it.
+After the stop, Dale walked near the front, pushing one of the shopping carts. His pace was steady: the walk of a man who had come through the worst of it and was standing on the other side. The road descended through the last of the switchbacks toward the broad plateau where Fayetteville sat. Maria walked behind him. He was setting the pace and she was following it, and neither of them said anything about it, and it had been the other way around for six years.
 
 Marcus, walking beside me, said quietly: "He's tougher than he looks."
 
@@ -96,7 +96,25 @@ Marcus, walking beside me, said quietly: "He's tougher than he looks."
 
 "Don't tell me that either. I have a reputation."
 
-We walked. The highway curved through the last of the hills. Through the trees I could see the terrain flattening ahead: the outskirts of something, the edge of a city, buildings and fields and the built-up sprawl of a college town.
+We walked. The highway curved through the last of the hills. Through the trees I could see the terrain flattening ahead: the outskirts of something, the edge of a city, buildings and fields, the built-up sprawl of a college town.
+
+We had her most nights on the road north. Eight-forty, give or take, for as long as the batteries held out, and Marcus rationed those the way Maria rationed everything else.
+
+Four nights after the roadblock, she read this:
+
+*"Alton Frye.*
+
+*"Nineteen years of the bookmobile through three counties, and that vehicle was too hot in July and too cold in February and it smelled like paper and diesel and the pine cleaner he used on the shelves on Sunday nights when nobody made him.*
+
+*"He kept a box under the desk that was not county property. Paperbacks with the covers off. He would look at a child for a second and reach down without looking and come up with the right one, and he would not write it in the log, because the log went to the county and the county would have wanted it back.*
+
+*"He had a route and he kept to it. Second Tuesday at the crossroads by the Baptist church, eleven to two, and if you were late he was still there at two-fifteen with the engine off and the door open and his feet up, reading, and he would not mention that you were late.*
+
+*"He gave away books he was not allowed to give away, for nineteen years, to children whose names are not written anywhere.*
+
+*"Alton Frye."*
+
+I sat outside the firelight and listened to a woman I will never meet build a room around a man who gave away books, and I did not write down one word of it, and I could not have told you at the time why not.
 
 "Fayetteville," Marcus said, reading a road sign. "Ten miles."
 

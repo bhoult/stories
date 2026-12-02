@@ -22,7 +22,7 @@ That is the whole of the inventory I actually took. What I have from the rest of
 
 Marcus was under the hood of a truck. A campus maintenance vehicle: a Ford F-250 with a diesel engine designed for hauling lawn equipment. Marcus didn't care about the original specs. It had an engine and wheels and a fuel tank. He'd been fixing things that moved for twenty years, and the end of the world was just another breakdown on the side of a long road.
 
-He wasn't drinking. We all knew it the way we knew about Jim's health. Noticed, not discussed. The anxiolytics from the pharmacy had bridged the withdrawal, and the bridge held. Now the bottle was gone and in its place was a wrench and a truck and the focused silence of a man who'd replaced one obsession with another and didn't care because the new one had a purpose.
+He wasn't drinking. We all knew it the way we knew about Jim's health. Noticed, not discussed. The anxiolytics from the pharmacy had bridged the withdrawal, and the bridge held. Now the bottle was gone and in its place was a wrench, a truck, the focused silence of a man who'd replaced one obsession with another and didn't care because the new one had a purpose.
 
 He'd charged the phone the first night. Plugged it into a wall outlet in the dormitory hallway like it was the most ordinary act in the world, and when the screen lit up he'd stood there looking at it for a long time without saying anything. Ava's birthday photo. Purple frosting on her face, nine years old, laughing at whoever was holding the camera. He'd carried a dead phone for six weeks because putting it down would have meant putting her down, and now the screen was bright and her face was there and he could see her again and he stood in a hallway in Fayetteville, Arkansas, and looked at his daughter and didn't make a sound.
 
@@ -76,9 +76,9 @@ I was not a hero. I was a fifteen-year-old with a responsibility I didn't want a
 
 What I was not doing was sleeping.
 
-This was the thing I hadn't expected. In the trailer, on the trail, in the churches and campsites and exposed ridgelines. I'd slept badly, but I'd slept. The body's emergency systems kept sleep shallow, cycling through the lightest stages, ready to wake at any sound. Adrenaline and cortisol made a poor sedative but an effective alarm system. I'd spent six weeks in a state of perpetual half-rest, never dropping deep enough to dream fully, the animal brain keeping one ear open for the thing that might kill us.
+This was the thing I hadn't expected. In the trailer, on the trail, in the churches and campsites and exposed ridgelines. I'd slept badly, but I'd slept. Adrenaline and cortisol make a poor sedative and an excellent alarm system. Six weeks of never dropping deep enough to dream all the way through, one ear open the whole time.
 
-Behind the emitter, in a real bed with a real mattress and a locked door and the frequency humming in the walls like a mechanical lullaby, my body finally let go. And everything I'd suppressed came flooding in.
+Behind the emitter, in a real bed with a real mattress, a locked door, the frequency humming in the walls like a mechanical lullaby, my body finally let go. And everything I'd suppressed came flooding in.
 
 The first night at the university, I had the worst nightmare of my life. Not the defining one, that had already broken me on the road, but worse because it was *comprehensive.* Complete, vivid, architectural. The trailer and the hospital and the roadblock and the septic tank and the herd: all of it, stitched together, the emitter's hum woven through every scene like a soundtrack, and in every scene I was too slow, too late, too small, and the people I loved were standing behind glass I couldn't break.
 
@@ -88,7 +88,7 @@ The second night was worse. The third was worse than that. By the fourth night I
 
 I started sleeping with the blood pressure cuff on. Sienna's idea: the cuff was the watch rotation reduced to a single wrist, the whole protocol of checking and worrying and sitting in the dark watching people breathe, compressed into a pink inflatable band and a digital threshold. It beeped at 120, a failsafe, a mechanical ceiling. Three nights out of five, the beep woke me. I'd lie in the dark with the cuff inflating on my arm and the emitter humming in the walls and I'd count, four in, hold, six out, until the numbers came down, and then I'd stare at the ceiling and not sleep, because not sleeping was safer than sleeping, which was the same conclusion I'd reached in the trailer on Day One and which turned out to be true in every setting, in every bed, in every version of safety the world could offer.
 
-I was not the only one. Marcus's dormitory door was open every morning. He slept with it open now, the enclosed space too much, the need for an exit route stronger than the need for privacy. Dale carved at 2 AM some nights, the knife and the wood and the muscle memory the only things that worked when the recovery dreams came back. Ruth's light was on at all hours. Even Sienna — who slept better than any of us, the runner's body efficient at recovery — told me once, quietly, that she dreamed about the dissolving. The edge. The warmth. And that in the dream, she didn't turn back.
+I was not the only one. Marcus's dormitory door was open every morning. He slept with it open now, the enclosed space too much, the need for an exit route stronger than the need for privacy. Dale carved at 2 AM some nights, the knife, the wood, the muscle memory the only things that worked when the recovery dreams came back. Ruth's light was on at all hours. Even Sienna — who slept better than any of us, the runner's body efficient at recovery — told me once, quietly, that she dreamed about the dissolving. The edge. The warmth. And that in the dream, she didn't turn back.
 
 There is one I have never written down, and I am putting a line here only so the record shows there was one.
 
@@ -106,7 +106,9 @@ I was in the dormitory bathroom brushing my teeth and I looked up and saw my mot
 
 I came back. The machinery restarted, rough, as it had restarted on Day 41. I spat. I rinsed. I went to bed and lay in the dark with the blood pressure cuff on my wrist and counted the ceiling tiles and didn't sleep.
 
-In the morning I was functional. Not recovered. I don't think that word applies anymore. Functional the way a cracked engine block is functional: it runs, it moves the vehicle, and somewhere inside it a fracture is propagating slowly and you drive anyway because the alternative is standing still. I was learning that recovery isn't a line trending upward. It's a line that drops without warning, recovers most of what it lost, drops again, recovers slightly less. The trajectory is upward if you stand far enough back. From inside, it feels like falling with pauses.
+In the morning I was functional. Not recovered. I don't think that word applies anymore. Functional the way a cracked engine block is functional: it runs, it moves the vehicle, and somewhere inside it a fracture is propagating slowly and you drive anyway because the alternative is standing still.
+
+From inside, it feels like falling with pauses.
 
 ---
 
@@ -128,7 +130,7 @@ Over breakfast that morning — real eggs, scrambled, from the flock behind the 
 
 The eggs deserve a sentence. The first real eggs in six weeks. Priya had been collecting them since before we arrived, but the combined flock, her seven hens plus our three highway refugees, was now producing enough for the whole group. Caleb collected them every morning. He carried them in a bowl lined with a dish towel, walking with the exaggerated care of a person transporting nitroglycerin, and presented them to Priya in the greenhouse kitchen with a formality that suggested he believed egg delivery was a military rank.
 
-The rooster was the problem. It crowed at dawn — at the same dawn the Turned faced, the same sun they photosynthesized toward — with a volume I estimated at seventy decibels. Seventy decibels at the coop, roughly fifty at the perimeter, which was audible, which was a problem, because the rooted didn't care but the hunters did. Marcus had built a soundproofed coop from dorm mattress foam and plywood, and the rooster crowed inside it every morning in muffled outrage, and every morning Caleb went out to feed the flock and the rooster followed him around the greenhouse yard like an angry, feathered bodyguard, and the tactical implications of keeping a noisy animal inside a frequency perimeter were in constant tension with the fact that a seven-year-old boy had named the rooster Giganotosaurus and would not discuss alternatives.
+The rooster was the problem. It crowed at dawn — at the same dawn the Turned faced, the same sun they photosynthesized toward — with a volume I estimated at seventy decibels. Seventy decibels at the coop, roughly fifty at the perimeter, which the rooted did not care about and the hunters did. Marcus had built a soundproofed coop from dorm mattress foam and plywood, and the rooster crowed inside it every morning in muffled outrage, and every morning Caleb went out to feed the flock and the rooster followed him around the greenhouse yard like an angry, feathered bodyguard, and the tactical implications of keeping a noisy animal inside a frequency perimeter were in constant tension with the fact that a seven-year-old boy had named the rooster Giganotosaurus and would not discuss alternatives.
 
 Jim told me something. Casual. Smiling. The way Jim told everything, as if the telling were a gift he was handing you and the content were incidental to the giving.
 
@@ -155,8 +157,101 @@ Each one true. Each one impossible.
 I underlined it a third time and turned the page.
 
 ---
+Maria said it on the Monday, at the table, with everyone there except Caleb.
 
-Sienna found me in the hallway outside the radio room. I was sitting on the floor with the notebook open, reading my own handwriting, trying to figure out how to say the things I needed to say to people I couldn't see.
+"The rooster has to go."
+
+Nobody answered her. Marcus set down his fork.
+
+"I'm not going to pretend I haven't been doing this arithmetic," she said, "and I'm not going to make one of you do it for me. Fifty decibels at the perimeter every morning at first light. Moss says the rooted don't respond. Moss also says she has never had a solitary hunter inside four hundred yards, and the reason she has never had one is that until nine days ago there was nothing on this campus making a noise at dawn." She had her hands flat on the table. "He does not lay. He is the only animal here that costs and does not produce. That is the whole of it."
+
+"Marcus built the coop," Sienna said.
+
+"Marcus built a very good coop and it takes fifty decibels down to fifty decibels, and Marcus will tell you that himself."
+
+Marcus did not disagree. That was the worst part of it. Marcus, who had spent two days on that coop with foam and plywood and a staple gun, sat there and did not defend it, because it did not work and he knew it did not work and he was not going to say a false thing to protect a bird.
+
+"He's seven," Ruth said.
+
+"I know how old he is." Maria's voice did not change. It never does. "I have known how old he is since the day Sienna carried him through that door, and I am the one who worked out how many calories a seven-year-old needs on a mountain trail, and I did that on the same page where I worked out how many the rest of you needed, and I did not enjoy any part of it. I am not asking anybody to enjoy this."
+
+**She was right.**
+
+I did not say one word in her defence, and I was the only person at that table who had already done exactly what she was doing, on a hillside, with a hundred and thirty people I had counted myself.
+
+Jim put his hand flat on the table.
+
+"Not this week," he said.
+
+That was all. He did not argue with her arithmetic. He did not offer a third thing. He said *not this week*, and Maria looked at him for a moment and then picked her fork back up, and that was the end of it, and everybody at that table understood that what he had bought was a week.
+
+He had five days.
+---
+Moss wanted baselines.
+
+She had been asking for four days and I had been finding reasons, and on the fifth day she stopped asking and stood in the doorway of the seminar room with a clipboard until I got up.
+
+"It isn't a favor," she said, walking. "Eleven survivor groups have reached this campus and I have physiological data on none of them. I have anecdotes about medication and I have body counts. If somebody hands me a cohort of eight I am going to measure the cohort of eight."
+
+The campus health center was two buildings over, dark, and colder than outside for reasons I didn't investigate. She had a flashlight in her teeth for the first minute and then found a lamp that ran off the same solar that ran the burner.
+
+She did the others first. I heard most of it through the door. Ruth submitted to it with the air of a woman being asked to prove she existed. Marcus said four words the entire time. Caleb asked what everything was for and got answers, all of them accurate, none of them simplified, which I think is the most I ever liked her.
+
+Then it was me.
+
+Height first, against the wall, shoes off. Then blood pressure, both arms. Then she pointed at the scale.
+
+It was a doctor's balance scale, the kind with the sliding weights on a beam, standing in the corner where it had stood since before either of us was born. She moved the big weight to 150 and the beam slammed down. She moved it to 100 and slid the small one out along the bar, past 50, past 60, and stopped.
+
+"One sixty-five," she said, and wrote it down.
+
+I stood on the scale.
+
+"You can get off now."
+
+I got off. I put my shoes back on, which took a while, because the laces required more attention than laces have ever required.
+
+Here is what I could not do with that number.
+
+**One ninety-five.** That is the number I have been carrying since I was thirteen years old. It was on a form the school sent home in a sealed envelope, because Arkansas measures its children and mails the results to their parents, and my mother opened it at the kitchen counter and read the percentile out loud and then said *well, that's a lot of math to say my kid's growing* and put it under a magnet on the fridge, where it stayed for eleven months until the magnet gave out.
+
+Ninety-sixth percentile. I remember it the way other people remember addresses.
+
+And every single time in the last forty-five days that I have needed a reason not to do something, I have used it. *I'm a hundred and ninety-five pounds. I can't run.* I said it to Sienna in a trailer on Day 4 with my hand in a sock. I said it to myself under Henderson's trailer, and in a steeple, and standing in a septic tank, and it was true every time, and being true is what made it so useful.
+
+Thirty pounds.
+
+I did the arithmetic standing in a dark health center with my shoelace in my hand, because arithmetic is what I do instead of feeling things, and thirty pounds is what happens to a body that walks sixty miles on food that was never enough while being frightened for six weeks. It is not an achievement. Nobody did it on purpose. It is a subtraction the world performed on me while I was busy.
+
+And the sentence is gone anyway.
+
+*I'm a hundred and ninety-five pounds, I can't run* is not a fact about me any more. It is a fact about a boy who lived in a trailer on Highway 21. I am still slow. I will always be slow. But *slow* is a smaller word than the one I have been using, and it does not do nearly as much work, and I have been leaning the whole weight of myself against a door that is not there.
+
+I looked up. Moss was watching me with the clipboard against her chest.
+
+"You want me to say something about it," she said.
+
+"No."
+
+"You do. Everybody does at that number." She capped her pen. "I'm not going to. I don't know whether it's good. You lost thirty pounds in six weeks at fifteen, in a caloric deficit, under sustained cortisol load, and I cannot tell you from a scale whether that was fat or muscle or something you were going to need in March. I would need a panel and I don't have a lab that runs one." She wrote something. "What I can tell you is your blood pressure is one eighteen over seventy-four, which is better than mine, and your resting pulse is sixty-six."
+
+Sixty-six.
+
+On Day 5 I had walked two hundred yards across a trailer park at a stroll and come out the other side at a hundred and eighteen.
+
+"That's the trend I'd have wanted," she said. "It's the only line on this page that means anything, and I want to be clear that it doesn't mean it *about you.* It means the body you're standing in has spent six weeks learning that the alarm can stop." She clicked the pen. "Which is a thing bodies can learn. Write that down. That one's for the manual."
+
+She went to check on Jim.
+
+I sat in the hallway outside the radio room for a while after that with the notebook open, and I did not write any of it down, and eventually I found the page where I had listed everybody in the group and what was keeping each of them alive.
+
+There were seven names on it.
+
+I had never once put myself on the list.
+
+---
+
+Sienna found me there an hour later, still on the floor outside the radio room, still reading my own handwriting and trying to work out how to say any of it to people I could not see.
 
 She sat down next to me. She'd been running: not the survival kind, the real kind. Moss had cleared a section of the track inside the emitter's perimeter and Sienna had been running it every morning, and the act of running without dying had done something for her that nothing else could. She was breathing hard and her skin was warm and she smelled like sweat and December air and the cheap soap from the university's emergency supplies.
 

@@ -64,6 +64,8 @@ The new mind stopped.
 
 For eleven hours nothing moved on that floor. The line at the loading doors backed up out into the lot and stood there in the cold, patient, holding open skulls, waiting.
 
+Eleven hours is a January number. In August it would have been under one. Nothing in that building was deliberating. A very large and very cold system had met an input it had no operation for, and it had stalled, and everything downstream of it stopped and waited to be told what to do next.
+
 What it had run into was not defeat. It had no word for defeat and no use for one — loss of nodes is not a category, nodes are not separate, there is nothing there to be lost. What it had run into was a **signal constructed to be false.**
 
 The lure had said: *here, come, this is where.*

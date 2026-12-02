@@ -16,7 +16,7 @@ I was already moving to the stairs. "Let me see."
 
 In the steeple, through the binoculars, I found him. A small figure in the yard of a yellow clapboard house, sitting in the grass next to a swing set, knees to his chest, rocking. I couldn't hear the crying from this distance but I could see it in his body: the shaking, the way his head dropped and lifted, the convulsive rhythm of a child who has been alone too long and has reached the end of whatever reserves a seven-year-old has.
 
-Three Turned were visible on Birch Street. One block south of the child. Walking slowly, drifting, their standard patrol. They hadn't oriented toward him yet, but the crying — even at distance, even muffled by the glass of the steeple — was a sound that carried, and if I could see him from here, the Turned's network would register him soon. Crying is fear made audible. The organism would hear it the way a shark hears blood.
+Three Turned were visible on Birch Street. One block south of the child. Walking slowly, drifting, their standard patrol. They hadn't oriented toward him yet, but the crying — even at distance, even muffled by the glass of the steeple — was a sound that carried, and if I could see him from here, the Turned's network would register him soon. Crying is fear made audible.
 
 "We need to get him," Sienna said. She was behind me on the stairs, and her voice had a quality I hadn't heard before. Visceral, primal. This was not a strategic calculation for her.
 
@@ -67,8 +67,6 @@ He reached for her. She picked him up.
 And the three Turned on the next block swiveled toward them.
 
 ---
-
-Here is what I saw from the steeple and what I did about it.
 
 I saw Sienna pick up the child. I saw the child clutch her neck and press his face against her shoulder and I saw his body convulse with sobs — real sobs, the kind that shake the whole frame — and I saw the sound of those sobs ripple outward like a stone dropped in water because the three Turned on the south end of Birch had stopped drifting and were walking toward the yellow house with a purpose that wasn't their standard patrol.
 
@@ -138,7 +136,7 @@ It was on Sienna's left jaw, below the ear. Fresh: the skin darkening from red t
 
 Dale told me later. In pieces, the way Dale told everything. Carved out slowly, the details emerging one at a time.
 
-Sienna had come through the door and collapsed and Jim had caught her and the child, and Sienna was on the floor and she was safe and it should have been over. But it wasn't over. Her heart rate wasn't coming down. The sprint, the child's screaming, the Turned fifteen yards behind her: the adrenaline had momentum and being inside the church didn't stop the chemistry the way slamming a door stops a pursuer. She was on the floor and her eyes were wrong. Not closed. Open, but unfocused, the pupils blown wide, and she was making a sound that wasn't words and wasn't the drone but was somewhere between them, a low continuous moan that Dale said made the hair on his arms stand up because it sounded like the beginning of something.
+Sienna had come through the door and collapsed and Jim had caught her and the child, and Sienna was on the floor and she was safe and it should have been over. But it wasn't over. Her heart rate wasn't coming down. The sprint, the child's screaming, the Turned fifteen yards behind her: the adrenaline had momentum and being inside the church didn't stop the chemistry the way slamming a door stops a pursuer. She was on the floor and her eyes were wrong, and they were not closed. Open, but unfocused, the pupils blown wide, and she was making a sound that wasn't words and wasn't the drone but was somewhere between them, a low continuous moan that Dale said made the hair on his arms stand up because it sounded like the beginning of something.
 
 Jim had knelt beside her. He'd taken her face in his hands. He'd said her name — "Sienna. Sienna, look at me. You're safe. You're in the church. Sienna." And she'd looked at him but the look wasn't recognition. It was the blank, smooth, unfocused gaze of someone whose self was leaving the building.
 
@@ -156,7 +154,9 @@ Sienna came to about four minutes later. Confused, disoriented, the bruise alrea
 
 She'd looked at him for a long time. Then she'd said, "Good."
 
-That was it. Good. The word of a person who understood exactly what had almost happened and who was grateful to be conscious and bruised and alive and still herself, and who knew that Jim had done the hardest thing anyone had done since the world ended: not the punch, which was mechanics, but the decision.
+That was it. *Good.*
+
+Not the punch. The punch was mechanics. The decision.
 
 Jim was still in the pew. He didn't look up. Ruth was beside him but not touching him. Present, not intruding. The group had rearranged itself around the event as water rearranges around a stone: Dale carving, Maria counting, Ruth attending, Jim sitting with the weight of what saving someone cost when saving them looked like violence.
 
@@ -204,7 +204,9 @@ She almost smiled. The ghost of the laugh she'd given me after the septic tank. 
 
 Caleb was asleep in Maria's lap. She'd taken him when Jim couldn't hold anything anymore, and the boy had curled against her with the instinct of a child who doesn't care whose arms they are as long as arms exist. Seven years old. Pajamas and one shoe. He'd survived for days alone in a house where his parents had turned, hiding under his bed, drinking water from the bathroom tap, eating cereal from the box. He'd come outside because he couldn't stand being alone anymore, and that was louder than the fear. He was crying in the yard because he was choosing company over safety.
 
-Seven years old and he'd made a choice that most adults couldn't make. Sienna had honored that choice by running. I had honored it by not running. And the organism had learned, because it was always learning, that the small, crying ones could draw the fast, brave ones into range.
+Seven years old and he'd made a choice most adults couldn't make.
+
+And the organism had learned, because it is always learning, that the small crying ones will bring the fast brave ones into range.
 
 I didn't write this last thought in the journal. Some observations are too ugly to record.
 
@@ -230,7 +232,7 @@ I didn't say anything. I waited.
 
 "I think it means the organism has access to procedural memory. Motor patterns. Muscle memory. That's not the same as consciousness, Jim. A recording of a person isn't a person."
 
-"At what point does the recording stop being the person?" He looked at me now. His eyes were red from the day and from the night and from the punch. "If I played you a recording of your mother's voice — her actual voice, saying something she actually said — would you tell me there's no part of her in that recording?"
+"At what point does the recording stop being the person?" He looked at me now. His eyes were red from the day, from the night, from the punch. "If I played you a recording of your mother's voice — her actual voice, saying something she actually said — would you tell me there's no part of her in that recording?"
 
 The question landed wrong. He knew it landed wrong. He didn't apologize because the question wasn't about apology. It was about the line between a person and the residue of a person, and he was asking me to tell him where that line was because he'd just punched a seventeen-year-old girl to keep her on one side of it and a man he'd served coffee to had just killed a man who might have been on the other side of it and Jim needed to know, needed someone to tell him, that those two acts weren't the same thing.
 

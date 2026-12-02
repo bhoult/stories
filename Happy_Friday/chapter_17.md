@@ -2,7 +2,7 @@
 
 The day after the Lyles, we held a meeting that lasted four hours and resolved almost nothing, because the apocalypse has not simplified human social dynamics even slightly.
 
-The meeting was in the basement. Eight people around a folding table: Jim at the head because he was the pastor and it was his church and some structures persist even when the world they were built for doesn't. Ruth to his right, Bible on the table in front of her like a gavel. Marcus to his left, flask in his jacket but not out. He hadn't drunk in two days, the pharmacy's anxiolytics replacing the bourbon in a transition Maria had orchestrated whether Marcus wanted her to or not. Dale and Maria together, Dale's hands empty because he'd left the carving in the sanctuary with Caleb, who was building a small zoo of wooden animals on a pew. Caleb had two jobs now: the zoo and the chickens. We'd found them three days after Sienna brought him in: three hens in a backyard coop two houses down on Birch, alive and indignant, surviving on weeds and beetles and the grit of animals too stupid to know the world had ended. Caleb fed them every morning — scraps from the pantry, water from the rain barrel — with the solemn focus of a surgeon. He'd named them Triceratops, Steggy, and Rex. The names were non-negotiable. The chickens did not care what they were called. They cared about the scraps. Caleb cared about being needed by something that wasn't afraid of him, and the chickens provided this because chickens are afraid of everything except the person holding food.
+The meeting was in the basement. Eight people around a folding table: Jim at the head because he was the pastor and it was his church and some structures persist even when the world they were built for doesn't. Ruth to his right, Bible on the table in front of her like a gavel. Marcus to his left, flask in his jacket but not out. He hadn't drunk in two days, the pharmacy's anxiolytics replacing the bourbon in a transition Maria had orchestrated whether Marcus wanted her to or not. Dale and Maria together, Dale's hands empty because he'd left the carving in the sanctuary with Caleb, who was building a small zoo of wooden animals on a pew. Caleb had two jobs now: the zoo and the chickens. We'd found them three days after Sienna brought him in: three hens in a backyard coop two houses down on Birch, alive and indignant, surviving on weeds, on beetles, on the grit of animals too stupid to know the world had ended. Caleb fed them every morning — scraps from the pantry, water from the rain barrel — with the solemn focus of a surgeon. He'd named them Triceratops, Steggy, and Rex. The names were non-negotiable. The chickens did not care what they were called. They cared about the scraps. Caleb cared about being needed by something that wasn't afraid of him, and the chickens provided this because chickens are afraid of everything except the person holding food.
 
 I had, briefly, tried to discuss the chickens' tactical applications with Sienna. The organism responded to sound; chickens produced sound involuntarily and at volume; therefore, a chicken released at a strategic distance could function as an auditory decoy, drawing Turned attention while —
 
@@ -54,7 +54,7 @@ I turned another page.
 
 The table was quiet.
 
-"A stray. Tabby. It had been living in the dumpster enclosure. She cornered it — methodically, between the dumpster and the fence — and she killed it and she ate it. Not frenzied. Not the swarm behavior. Hunting. A single Turned individual solving a caloric problem." I paused. "The cat scratched her. Clawed her arm, deep. And when it scratched her, she made the bark, and the Carhartt man, fifty yards away, turned and started walking toward her. She'd been attacked and the sound came out like a reflex. Like a dinner bell and a distress call at once. He arrived, saw the cat was dead, and went back to his patrol. But the implication,"
+"A stray. Tabby. It had been living in the dumpster enclosure. She cornered it — methodically, between the dumpster and the fence — and she killed it and she ate it, and not in the frenzy. Hunting. A single Turned individual solving a caloric problem." I paused. "The cat scratched her. Clawed her arm, deep. And when it scratched her, she made the bark, and the Carhartt man, fifty yards away, turned and started walking toward her. She'd been attacked and the sound came out like a reflex. Like a dinner bell and a distress call at once. He arrived, saw the cat was dead, and went back to his patrol. But the implication,"
 
 "If you fight one of them," Sienna said, "the sound brings more."
 
@@ -124,7 +124,7 @@ We'd been talking about hunting in the abstract. Steeple observations, patrol pa
 
 "The approach triggers the shift," I said. "If you're walking toward one with intent — with a rope, a net, anything that signals 'I'm here to interact with you' — it reads the approach the same way it read Marcus. The organism doesn't distinguish between killing intent and capturing intent. It distinguishes between passive proximity and deliberate approach."
 
-"So we can't kill them and we can't catch them," Ruth said. "What exactly can we do?"
+"So we cannot kill them and we cannot catch them," Ruth said, and did not ask the next part, because it was sitting on the table where anyone could pick it up.
 
 Maria leaned forward. Her voice had the quality it got when she'd finished calculating and was about to deliver the answer. "We can use them."
 
@@ -132,9 +132,9 @@ The table was quiet.
 
 "Every behavior they have is a response to a stimulus. Herding responds to human proximity and fear. Hunting responds to the bark and to deliberate approach. Swarming responds to density. Every response is predictable. Every predictable response is a lever." She looked around the room. "The question isn't 'can we kill them.' The question is 'can we make their own behavior work against them.' Craig tried to fight them with guns and the fighting is what killed him. But what if you didn't fight? What if you just... arranged the furniture?"
 
-The room was processing this, shifting from "can we destroy them?" to "can we redirect them?" Maria had arrived at the same place I'd reached in the steeple, watching the roof come down. Different direction: behavioral engineering instead of physics.
+Maria had walked to the same place I'd got to in the steeple watching a roof come down, and she'd come at it from the other side — furniture instead of physics.
 
-"She's right," I said. "The organism is predictable. It responds to stimulus the way a machine responds to inputs. If we map the inputs — sound triggers herding attraction, deliberate approach triggers hunting, density triggers swarming — then we can manipulate the outputs. We don't need to be stronger than them. We need to be smarter about where we put them."
+"She's right," I said. "We don't have to be stronger than them. We have to be smarter about where we put them."
 
 Jim looked at me. He didn't say anything. But I could see him holding two things at once: the grief for what we were discussing and the recognition that discussing it might be the thing that kept his congregation alive.
 
@@ -144,11 +144,11 @@ We moved on. We formalized four protocols. Four, not three. The first was the qu
 
 The second was newcomer verification. If we encountered survivors on the trail. Jim's coffee method, refined. The first gate was conversation at distance. Twenty feet, no closer. Sienna's rooftop experiment had proved the Turned couldn't sustain real dialogue; they produced fragments, habitual phrases from their old lives, but couldn't track context or generate novel responses. Three questions was usually enough. If the person answered like a person — tracking the thread, responding to content, adjusting tone — you moved to gate two: fine motor tasks up close. Sipping from a cup, adjusting grip as the liquid cooled, the micro-corrections that degraded in Turned. Two gates. Anyone who cleared both was probably still a person.
 
-The third was the watch rotation callback. "The watch rotation is the most important job we have," Jim said, "and nobody wants to do it because nobody wants to be the person who has to decide, in the dark, whether the person in the next pew is still a person." On the trail, with no basement and no walls, the watch would be even more critical. We'd sleep in shifts. The watcher would have the cuff and a flashlight and the worst job in the world.
+The third was the watch rotation callback. "The watch rotation is the most important job we have," Jim said, "and nobody wants to do it because nobody wants to be the person who has to decide, in the dark, whether the person in the next pew is still a person." On the trail, with no basement and no walls, the watch would be even more critical. We'd sleep in shifts. The watcher would have the cuff, a flashlight, the worst job in the world.
 
 The fourth was distraction doctrine. I laid out what we knew by type: "Herding Turned respond to sound and light. Any stimulus that might mean a panicking human. A continuous noise draws them and holds their attention for thirty seconds to a minute. Hunters are harder. Directed, problem-solving, noise works only briefly because they're already locked on a target. And swarmers —" I stopped. Everyone at the table had heard the roar. I didn't need to explain what came after it. "Swarmers are beyond distraction. Beyond everything. You saw what they did to a brick house with a man with a rifle inside it. The only distraction protocol for a swarm is *don't be there.*" The hand-crank radio would travel with us. Standard procedure for any high-risk movement: position a noise source away from the group's path before proceeding.
 
-The loops intersected and diverged and re-intersected and at one point Ruth and Maria had a disagreement about food rationing that was actually a disagreement about whether leaving was an act of courage or an abandonment of everything they'd built, and at another point Dale said "I'll go wherever you need me to go" in a voice that was so flat and so steady that I realized he was already grieving his Suboxone and had made his peace with whatever came after, and that Dale's version of bravery was quieter and harder than any version I'd encountered.
+The loops intersected and diverged and re-intersected and at one point Ruth and Maria had a disagreement about food rationing that was actually a disagreement about whether leaving was an act of courage or an abandonment of everything they'd built, and at another point Dale said "I'll go wherever you need me to go" in a voice so flat and so steady that I understood he had already buried the next three weeks and did not intend to discuss it.
 
 Jim hated leaving.
 
@@ -210,7 +210,7 @@ I sat in the steeple and I didn't move and I didn't make a sound because the thi
 
 The cold settled over me. Below, the Turned shifted in the parking lot, restless, hungry, learning. Twenty-three of them now. Twenty-three and counting.
 
-In three days we'd leave this church and walk sixty miles through the worst terrain in the state: a seventy-two-year-old woman, a seven-year-old boy, a man in withdrawal, a pastor whose faith was cracking, a truck driver who missed his daughter, a girl who ran toward crying children, and me: a hundred and eighty pounds, winded on stairs, capable of looking at a house full of dead people and calculating the load-bearing capacity of a gravel cliff.
+In three days we'd leave this church and walk sixty miles through the worst terrain in the state: a seventy-two-year-old woman, a seven-year-old boy, a man in withdrawal, a pastor whose faith was cracking, a truck driver who missed his daughter, a girl who ran toward crying children, and me: a hundred and ninety-five pounds, winded on stairs, capable of looking at a house full of dead people and calculating the load-bearing capacity of a gravel cliff.
 
 This was the team. God help us.
 ---

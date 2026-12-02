@@ -38,13 +38,13 @@ Then me.
 
 I was last because I was slowest. Physics. Going uphill on legs that had never climbed anything steeper than the stairs to the school library, with thirty-two pounds of pack shifting on my back like a drunk passenger. The hip belt dug into the tops of my hip bones: a grinding pressure that started as discomfort and became pain within the first half mile. The shoulder straps pulled backward, hauling at my collarbones, making me lean forward on the uphills until my center of gravity was somewhere in front of my knees and every step felt like catching a fall.
 
-Jim caught up with me on the second switchback. He was breathing hard — seventy-three years old, bad knees, carrying twenty pounds — but he was walking with the economy of a man who'd done this before. He had. Fort Benning, 1971. He'd never talked much about the Army, but the trail brought it out of him the way the church had brought out his faith: automatically, without thinking.
+Jim caught up with me on the second switchback. He was breathing hard — seventy-three years old, bad knees, carrying twenty pounds against the fifteen Maria had allocated him, which nobody had mentioned and everybody had noticed — but he was walking with the economy of a man who'd done this before. He had. Fort Benning, 1971. He'd never talked much about the Army, but the trail brought it out of him the way the church had brought out his faith: automatically, without thinking.
 
 "Stop," he said. He put his hands on my pack and pulled it upward, cinching the hip belt tighter, transferring the weight from my shoulders to my hips. "The shoulders carry the pack. The hips carry the weight. If your collarbones hurt, your belt's too loose." He adjusted the sternum strap, I hadn't even known what it was for, and the pack settled against my back like it had been redesigned. It wasn't comfortable. But it was possible in a way it hadn't been thirty seconds earlier.
 
 "Shorter steps on the uphills," he said. "You're reaching. Every long step costs you twice. Once for the reach, once for the lift. Short steps, flat feet, let the legs push, not pull." He demonstrated: the short, shuffling gait that looked slow but covered ground, the feet landing flat rather than heel-first, the knees never fully extending. Military pace. I'd thought he was walking slowly because he was old. He was walking slowly because he knew how.
 
-He fell back to Ruth without saying anything else. The advice was delivered the way Jim delivered everything. Briefly, practically, without suggesting he expected gratitude. My back was still soaked. The pack still trapped heat against my spine and the sweat had nowhere to go and by the next switchback my shirt was plastered to my skin and the shirt was rubbing against the pack frame in a way that would, by nightfall, produce a raw stripe across both shoulder blades that would hurt for five days. But the hip belt carried the weight now instead of my collarbones, and the short steps cost less than the long ones, and the difference between Jim's advice and no advice was the difference between making the ridgeline and not.
+He fell back to Ruth without saying anything else. The advice was delivered the way Jim delivered everything. Briefly, practically, without suggesting he expected gratitude. My back was still soaked. The pack still trapped heat against my spine and the sweat had nowhere to go and by the next switchback my shirt was plastered to my skin and the shirt was rubbing against the pack frame in a way that would, by nightfall, produce a raw stripe across both shoulder blades that would hurt for five days. But the belt carried it now instead of my collarbones, and thirty seconds of a seventy-three-year-old's attention was the difference between making that ridgeline and not.
 
 By the first switchback I was breathing hard. By the second I was sweating through my shirt despite the cold. By the third I was making sounds that were technically breathing but sounded more like a large animal being slowly inflated. And somewhere around the third switchback my inner thighs began to chafe: the fabric of my jeans, damp with sweat, grinding against skin with every step, a specific humiliation I was not going to mention to anyone, least of all Sienna, who was walking thirty yards ahead with the easy stride of a person whose body was designed for this.
 
@@ -86,7 +86,7 @@ He assigned them personalities. Steggy was scared of heights. Rex was brave but 
 
 "It's very big," Triceratops said, in Caleb's voice. "We should eat something."
 
-Dale, walking beside him, shaking, withdrawing, carving a fox from cedar with hands that wouldn't stay still. Dale listened to every word and didn't say anything because he understood that the boy was doing the same thing he was doing with the knife. Holding something. Making it matter. Keeping his hands busy so the rest of him could survive the walk.
+Dale, walking beside him, shaking, withdrawing, carving a fox from cedar with hands that wouldn't stay still. Dale listened to every word of it and said nothing, because the boy was doing exactly what he was doing with the knife.
 
 Dale's hands were shaking. Not the cold: the Suboxone. He'd taken his last dose that morning. The withdrawal wouldn't hit fully for another twelve to twenty-four hours, but the edge of it was there: a tremor in the fingers, a tightness in the jaw. He carved as he walked, and the carving was a little rougher than usual, the strokes a little less controlled, and I watched him from behind, measuring, cataloguing, unable to help.
 
@@ -96,7 +96,7 @@ On the last rock scramble before the ridge, Marcus stopped and cut a length of r
 
 "Walking stick," he said. "Use it."
 
-Within an hour everyone had one. Marcus cut them from cane and small hardwood saplings, sizing each to the user. The difference was immediate: a third point of contact on the rocky sections, something to brace against on the steep descents, a way to test footing before committing weight. I hadn't known I needed one until I had it. Then I couldn't imagine walking without it.
+Within an hour everyone had one. Marcus cut them from cane and small hardwood saplings, sizing each to the user. I hadn't known I needed one until I had it. Then I couldn't imagine walking without it.
 
 We made the ridgeline by late afternoon. Seven hours for three miles. In the old world, an hour's walk. In this world, an odyssey.
 
@@ -134,7 +134,7 @@ We went through everything. The psychology of discarding was harder than the wei
 
 We left the shovel. The extra water containers. The second pot. The heavy cans. We ate what we could that night, added them to the stew, forced ourselves full. Two of the three tents went; we'd keep one for Ruth and Caleb and sleep under tarps. The redundant paracord. A bag of tools nobody had used. By the time we were done, the discard pile looked like a yard sale on a sandstone shelf, and the packs were five pounds lighter, and five pounds was the difference between arriving and not.
 
-"All you think about when you're walking is food," Marcus said, watching the pile. "All you think about when you're resting is gear. What you can drop. What you don't need. That's hiking. That's the whole thing."
+"Walking, all you think about is food," Marcus said, watching the pile. "Resting, all you think about is gear. What you can drop. What you don't need." He shrugged. "That's it. That's the whole trip."
 
 Jim held a prayer. Short: "Thank you for this day. Thank you for these legs. Particularly Ruth's, which performed heroically."
 
@@ -164,7 +164,7 @@ I almost told her. Almost said: *I'm angry all the time and the anger is the onl
 
 "I'm tired," I said. "First day."
 
-She studied me. Then she let it go: not because she believed me, but because she understood that pushing wouldn't work. Not tonight. She settled her head back against my shoulder and stayed.
+She studied me. Then she let it go: not because she believed me, but because she understood that pushing wouldn't work tonight. She settled her head back against my shoulder and stayed.
 
 I was sitting on a rock in the Boston Mountains at eleven o'clock at night with a girl's head on my shoulder and the Milky Way overhead and I was happy. Briefly, illogically happy. The anger was still there underneath, patient and dense. The happiness passed. The anger didn't. Both things on the record.
 
@@ -192,7 +192,7 @@ This was not the same day. This day had a hill and the hill had a top and I was 
 
 Sienna was a few feet away, not speaking. The wind was cool — the sun low, starting its slide toward the ridgeline — and on the distant horizon, past the last visible ridge, lightning flashed. Silent. Too far for thunder. Just light, pulsing in the clouds, the sky doing something vast and indifferent to our presence.
 
-I knew I would remember this moment for the rest of my life. Standing on a sandstone ridge in the Ozarks, breathing hard, sweat cooling on my back, Sienna a few feet away just breathing, lightning on the horizon and the wind in the last of the oak leaves and the trail behind us and the trail ahead and the silence that wasn't empty but full. Full of the specific, unrepeatable fact of being alive in a place I had earned the right to stand.
+Sandstone ridge in the Ozarks, breathing hard, sweat cooling on my back, Sienna a few feet away just breathing, lightning on the horizon and the wind in the last of the oak leaves and the trail behind us and the trail ahead, and the silence that wasn't empty but full. Full of the specific, unrepeatable fact of being alive in a place I had earned the right to stand.
 
 I didn't say any of this. Neither did she. We stood there until Marcus called up from the switchback below, and then we kept walking.
 
@@ -208,7 +208,9 @@ We didn't discuss it. We didn't ration. We stood in the greenhouse and ate. Marc
 
 I picked up a cantaloupe. It was heavy, cool from the shade, the rind rough under my fingers. I cut it open and the smell hit me — sweet, dense, the smell of something alive and ripe and real — and I ate it standing in the corner of the greenhouse with my back to the group because my hands were shaking and I didn't want anyone to see.
 
-The juice ran down my chin. I was crying. Not from grief, not from anger. From cantaloupe. From the sweetness of it, the coolness, the way it tasted like something that had been made specifically for this moment by whatever force arranges the universe. I had never tasted anything this good. I would never taste anything this good again. No billionaire, no celebrity chef, no president or king would ever taste what I was tasting, because this couldn't be bought. It had to be earned. It had to be earned by standing in sewage expecting to die, by hauling a hundred and eighty pounds over thousands of feet of elevation change, by eating freeze-dried beef stew that tasted like salted regret for three days straight. The capacity to appreciate this cantaloupe, cool, sweet, perfect, was not because it was the best cantaloupe ever grown. It was because I had earned the tongue to taste it.
+The juice ran down my chin. I was crying. Not from grief, not from anger. From cantaloupe. From the sweetness of it, the coolness, the way it tasted like something that had been made specifically for this moment by whatever force arranges the universe. No billionaire, no chef, no president was going to taste what I was tasting, because it could not be bought. It had to be paid for in a septic tank and six hundred vertical feet and three days of freeze-dried beef stew that tasted like salted regret.
+
+It was not the best cantaloupe ever grown. I had earned the tongue to taste it.
 
 I did not even like cantaloupe.
 
